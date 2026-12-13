@@ -84,7 +84,7 @@ namespace {
         }
 
         auto output = create(argv[3]);
-        const oracle::Analysis analysis;
+        oracle::Analysis analysis;
         std::string line;
 
         while (std::getline(manifest, line)) {

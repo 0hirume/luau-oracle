@@ -1,6 +1,5 @@
 #include "record.hpp"
 
-#include "Luau/Linter.h"
 #include "collector.hpp"
 #include "format.hpp"
 #include "mutations.hpp"
@@ -8,7 +7,7 @@
 #include "tokens.hpp"
 
 namespace oracle {
-    void record(std::ostream &output, const Input &input, const Analysis &analysis) {
+    void record(std::ostream &output, const Input &input, Analysis &analysis) {
         Luau::Allocator allocator;
         Luau::AstNameTable names(allocator);
         const auto result = parse(input.source, names, allocator);
@@ -45,19 +44,7 @@ namespace oracle {
             output << "name " << location << "\n";
         }
 
-        Luau::LintOptions options;
-        options.warningMask = ~0ull;
-        options.disableWarning(Luau::LintWarning::Code_DeprecatedApi);
-        options.disableWarning(Luau::LintWarning::Code_TableOperations);
-
-        for (const auto &warning : Luau::lint(
-                 result.root,
-                 names,
-                 analysis.frontend.globals.globalScope,
-                 &analysis.module,
-                 result.hotcomments,
-                 options
-             )) {
+        for (const auto &warning : analysis.lint(input)) {
             output << "lint " << Luau::LintWarning::getName(warning.code) << " " << range(warning.location) << "\n";
         }
 

@@ -1,7 +1,7 @@
 #ifndef LUAU_ORACLE_NATIVE_MUTATIONS
 #define LUAU_ORACLE_NATIVE_MUTATIONS
 
-#include "record.hpp"
+#include "input.hpp"
 #include "tokens.hpp"
 
 #include <ostream>

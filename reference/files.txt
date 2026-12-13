@@ -822,6 +822,7 @@ name 8:24 8:26
 name 8:8 8:10
 name 9:13 9:15
 name 9:2 9:8
+lint TableOperations 10:37 10:41
 end
 input conformance/assert.luau#delete-13
 mutation conformance/assert.luau delete 193 194
@@ -32171,6 +32172,7 @@ lint LocalShadow 264:25 264:26
 lint SameLineStatement 264:31 264:101
 lint LocalShadow 267:25 267:26
 lint SameLineStatement 267:31 267:79
+lint DeprecatedApi 272:14 272:24
 lint ImplicitReturn 275:8 275:38
 lint LocalShadow 279:25 279:26
 lint SameLineStatement 279:32 279:77
@@ -32367,7 +32369,6 @@ lint LocalShadow 591:25 591:26
 lint SameLineStatement 591:44 591:83
 lint LocalShadow 592:25 592:26
 lint SameLineStatement 592:44 592:53
-lint UnknownGlobal 595:33 595:43
 lint LocalUnused 603:10 603:12
 lint LocalUnused 603:14 603:16
 lint LocalUnused 603:18 603:20
@@ -32390,8 +32391,6 @@ lint LocalShadow 679:10 679:11
 lint LocalShadow 695:10 695:11
 lint LocalShadow 714:10 714:11
 lint LocalShadow 733:10 733:11
-lint UnknownGlobal 766:7 766:17
-lint UnknownGlobal 768:31 768:41
 lint SameLineStatement 801:40 801:54
 lint SameLineStatement 802:40 802:73
 lint SameLineStatement 805:62 805:76
@@ -61098,45 +61097,8 @@ name 99:29 99:30
 name 99:8 99:11
 name 9:15 9:17
 name 9:9 9:14
-lint UnknownGlobal 16:23 16:45
-lint UnknownGlobal 40:29 40:51
-lint UnknownGlobal 46:23 46:45
-lint UnknownGlobal 65:29 65:51
-lint UnknownGlobal 72:23 72:45
-lint UnknownGlobal 88:29 88:51
-lint UnknownGlobal 94:23 94:45
-lint UnknownGlobal 116:29 116:51
-lint UnknownGlobal 124:23 124:45
-lint UnknownGlobal 146:29 146:51
-lint UnknownGlobal 160:23 160:45
-lint UnknownGlobal 170:29 170:51
-lint UnknownGlobal 190:23 190:45
-lint UnknownGlobal 204:29 204:51
-lint UnknownGlobal 210:23 210:45
-lint UnknownGlobal 243:29 243:51
-lint UnknownGlobal 258:23 258:45
+lint TableOperations 12:45 12:49
 lint LocalUnused 342:8 342:10
-lint UnknownGlobal 346:29 346:51
-lint UnknownGlobal 352:23 352:45
-lint UnknownGlobal 424:29 424:51
-lint UnknownGlobal 430:23 430:45
-lint UnknownGlobal 481:29 481:51
-lint UnknownGlobal 487:23 487:45
-lint UnknownGlobal 538:29 538:51
-lint UnknownGlobal 544:23 544:45
-lint UnknownGlobal 561:29 561:51
-lint UnknownGlobal 583:23 583:45
-lint UnknownGlobal 620:29 620:51
-lint UnknownGlobal 626:23 626:45
-lint UnknownGlobal 653:29 653:51
-lint UnknownGlobal 672:23 672:45
-lint UnknownGlobal 697:29 697:51
-lint UnknownGlobal 703:23 703:45
-lint UnknownGlobal 725:29 725:51
-lint UnknownGlobal 731:23 731:45
-lint UnknownGlobal 800:29 800:51
-lint UnknownGlobal 806:23 806:45
-lint UnknownGlobal 879:29 879:51
 end
 input conformance/buffers.luau#delete-606
 mutation conformance/buffers.luau delete 2203 2205
@@ -65744,21 +65706,21 @@ lint LocalShadow 51:6 51:7
 lint LocalShadow 54:0 54:8
 lint DuplicateFunction 61:9 61:10
 lint LocalShadow 61:13 61:14
-lint UnknownGlobal 72:16 72:26
-lint UnknownGlobal 76:7 76:17
-lint UnknownGlobal 77:4 77:14
-lint UnknownGlobal 83:24 83:28
 lint UnreachableCode 83:24 83:32
-lint UnknownGlobal 84:23 84:27
 lint DuplicateFunction 106:9 106:13
 lint LocalShadow 109:0 109:8
 lint LocalShadow 120:12 120:13
+lint DeprecatedApi 127:7 127:17
+lint DeprecatedApi 129:7 129:17
 lint LocalShadow 148:24 148:25
 lint LocalShadow 157:14 157:15
 lint LocalShadow 169:17 169:18
 lint LocalShadow 169:22 169:23
 lint LocalShadow 183:18 183:19
+lint DeprecatedApi 185:11 185:21
 lint ImplicitReturn 187:2 187:5
+lint DeprecatedApi 191:9 191:19
+lint DeprecatedApi 191:27 191:37
 lint DuplicateFunction 197:9 197:10
 lint LocalShadow 198:17 198:18
 lint LocalShadow 200:6 200:7
@@ -65766,8 +65728,6 @@ lint LocalShadow 200:8 200:9
 lint UninitializedLocal 225:36 225:37
 lint LocalShadow 235:6 235:7
 lint LocalUnused 236:6 236:7
-lint UnknownGlobal 247:7 247:19
-lint UnknownGlobal 257:7 257:19
 end
 input conformance/calls.luau#delete-123
 mutation conformance/calls.luau delete 748 753
@@ -92987,10 +92947,7 @@ name 98:18 98:19
 name 9:6 9:7
 lint LocalShadow 8:8 8:9
 lint LocalShadow 10:10 10:11
-lint UnknownGlobal 16:2 16:16
-lint UnknownGlobal 20:2 20:16
 lint LocalUnused 30:8 30:9
-lint UnknownGlobal 36:0 36:14
 lint LocalShadow 59:28 59:29
 lint DuplicateFunction 91:9 91:10
 lint LocalShadow 95:10 95:11
@@ -93002,11 +92959,16 @@ lint LocalShadow 137:6 137:7
 lint LocalShadow 140:8 140:9
 lint LocalShadow 151:19 151:20
 lint LocalShadow 160:6 160:7
-lint UnknownGlobal 173:17 173:27
+lint DeprecatedApi 169:2 169:15
+lint DeprecatedApi 171:9 171:19
+lint DeprecatedApi 172:9 172:19
 lint LocalShadow 178:6 178:7
 lint LocalShadow 180:6 180:7
 lint LocalShadow 180:8 180:9
+lint DeprecatedApi 187:9 187:19
+lint DeprecatedApi 187:27 187:37
 lint DuplicateFunction 194:9 194:12
+lint DeprecatedApi 198:10 198:20
 lint LocalShadow 207:6 207:7
 lint LocalShadow 207:8 207:9
 lint LocalShadow 207:10 207:11
@@ -93016,18 +92978,19 @@ lint LocalShadow 242:6 242:7
 lint LocalShadow 243:4 243:5
 lint LocalShadow 266:6 266:7
 lint LocalShadow 267:6 267:7
+lint DeprecatedApi 275:7 275:17
+lint DeprecatedApi 275:33 275:43
 lint DuplicateFunction 279:9 279:12
 lint LocalShadow 291:6 291:7
 lint LocalShadow 291:8 291:9
 lint LocalShadow 314:6 314:7
 lint LocalShadow 323:6 323:7
 lint LocalShadow 334:6 334:7
-lint UnknownGlobal 337:0 337:14
 lint LocalShadow 352:6 352:7
 lint LocalShadow 352:8 352:9
 lint LocalShadow 358:6 358:7
 lint LocalUnused 374:12 374:13
-lint UnknownGlobal 384:14 384:24
+lint DeprecatedApi 383:23 383:33
 lint LocalUnused 394:8 394:9
 lint UninitializedLocal 396:6 396:8
 lint UninitializedLocal 396:11 396:13
@@ -97602,7 +97565,6 @@ lint LocalShadow 135:6 135:7
 lint LocalShadow 135:8 135:9
 lint DuplicateFunction 138:9 138:10
 lint DuplicateFunction 140:9 140:10
-lint UnknownGlobal 154:6 154:16
 lint DuplicateFunction 157:9 157:10
 lint LocalShadow 157:16 157:17
 lint LocalShadow 161:16 161:17
@@ -97618,7 +97580,6 @@ lint DuplicateFunction 203:9 203:10
 lint LocalShadow 203:11 203:12
 lint LocalShadow 203:14 203:15
 lint LocalShadow 216:6 216:7
-lint UnknownGlobal 233:9 233:19
 lint ComparisonPrecedence 234:26 234:38
 lint ComparisonPrecedence 234:43 234:55
 lint LocalShadow 248:25 248:26
@@ -109495,16 +109456,12 @@ lint LocalShadow 157:8 157:9
 lint LocalShadow 180:6 180:7
 lint LocalShadow 189:6 189:7
 lint LocalShadow 200:6 200:7
-lint UnknownGlobal 203:0 203:14
-lint UnknownGlobal 204:15 204:20
 lint LocalShadow 219:6 219:8
 lint LocalShadow 220:6 220:7
 lint LocalShadow 220:8 220:9
 lint LocalShadow 220:10 220:11
-lint UnknownGlobal 243:7 243:19
 lint LocalShadow 251:6 251:7
 lint LocalUnused 266:12 266:13
-lint UnknownGlobal 273:7 273:19
 lint LocalUnused 275:8 275:9
 lint LocalShadow 279:10 279:11
 lint LocalShadow 285:10 285:11
@@ -109577,7 +109534,6 @@ lint LocalShadow 763:17 763:18
 lint LocalShadow 769:10 769:11
 lint LocalShadow 769:13 769:14
 lint LocalShadow 866:10 866:13
-lint UnknownGlobal 873:32 873:41
 lint LocalShadow 875:10 875:12
 lint LocalShadow 876:10 876:11
 lint LocalShadow 876:13 876:14
@@ -111523,16 +111479,6 @@ name 99:11 99:12
 name 99:4 99:10
 name 9:15 9:21
 name 9:8 9:14
-lint UnknownGlobal 21:22 21:32
-lint UnknownGlobal 38:17 38:27
-lint UnknownGlobal 53:4 53:14
-lint UnknownGlobal 56:17 56:27
-lint UnknownGlobal 74:17 74:27
-lint UnknownGlobal 95:4 95:14
-lint UnknownGlobal 97:17 97:27
-lint UnknownGlobal 114:17 114:27
-lint UnknownGlobal 134:17 134:27
-lint UnknownGlobal 156:17 156:27
 end
 input conformance/coroutinehost.luau#delete-50
 mutation conformance/coroutinehost.luau delete 380 386
@@ -112575,8 +112521,6 @@ name 6:12 6:13
 name 6:8 6:9
 name 9:9 9:12
 lint LocalUnused 14:7 14:10
-lint UnknownGlobal 48:4 48:15
-lint UnknownGlobal 56:4 56:15
 end
 input conformance/coverage.luau#delete-27
 mutation conformance/coverage.luau delete 221 226
@@ -116535,63 +116479,20 @@ name 96:4 96:10
 name 97:11 97:12
 name 97:4 97:10
 name 99:8 99:9
-lint UnknownGlobal 26:30 26:41
-lint UnknownGlobal 33:30 33:44
-lint UnknownGlobal 42:30 42:44
-lint UnknownGlobal 51:30 51:58
-lint UnknownGlobal 60:30 60:58
-lint UnknownGlobal 68:30 68:58
+lint TableOperations 7:39 7:43
+lint TableOperations 21:39 21:43
 lint LocalShadow 100:14 100:15
 lint LocalShadow 100:17 100:18
 lint LocalShadow 105:10 105:11
 lint LocalShadow 105:13 105:14
 lint LocalShadow 108:10 108:11
 lint LocalShadow 108:13 108:14
-lint UnknownGlobal 119:17 119:32
-lint UnknownGlobal 120:17 120:43
-lint UnknownGlobal 121:17 121:40
-lint UnknownGlobal 122:17 122:39
-lint UnknownGlobal 123:17 123:41
 lint LocalShadow 136:14 136:15
 lint LocalShadow 136:17 136:18
 lint LocalShadow 141:10 141:11
 lint LocalShadow 141:13 141:14
 lint LocalShadow 144:10 144:11
 lint LocalShadow 144:13 144:14
-lint UnknownGlobal 149:22 149:37
-lint UnknownGlobal 150:22 150:48
-lint UnknownGlobal 151:22 151:45
-lint UnknownGlobal 152:22 152:44
-lint UnknownGlobal 153:22 153:46
-lint UnknownGlobal 167:22 167:37
-lint UnknownGlobal 168:22 168:48
-lint UnknownGlobal 169:22 169:45
-lint UnknownGlobal 170:22 170:44
-lint UnknownGlobal 171:22 171:46
-lint UnknownGlobal 185:23 185:38
-lint UnknownGlobal 186:23 186:49
-lint UnknownGlobal 187:23 187:46
-lint UnknownGlobal 188:23 188:45
-lint UnknownGlobal 189:23 189:47
-lint UnknownGlobal 199:29 199:51
-lint UnknownGlobal 200:29 200:53
-lint UnknownGlobal 203:7 203:19
-lint UnknownGlobal 209:35 209:57
-lint UnknownGlobal 243:7 243:20
-lint UnknownGlobal 244:13 244:26
-lint UnknownGlobal 246:7 246:20
-lint UnknownGlobal 247:13 247:26
-lint UnknownGlobal 250:50 250:63
-lint UnknownGlobal 257:50 257:63
-lint UnknownGlobal 264:50 264:63
-lint UnknownGlobal 271:50 271:63
-lint UnknownGlobal 278:50 278:63
-lint UnknownGlobal 286:50 286:63
-lint UnknownGlobal 294:50 294:63
-lint UnknownGlobal 302:50 302:63
-lint UnknownGlobal 310:50 310:64
-lint UnknownGlobal 316:7 316:21
-lint UnknownGlobal 319:50 319:64
 end
 input conformance/cyield.luau#delete-103
 mutation conformance/cyield.luau delete 514 515
@@ -123670,16 +123571,7 @@ name 92:3 92:8
 name 97:0 97:10
 name 99:0 99:5
 name 99:6 99:20
-lint UnknownGlobal 10:0 10:10
-lint UnknownGlobal 14:0 14:10
-lint UnknownGlobal 24:0 24:10
-lint UnknownGlobal 42:0 42:10
 lint LocalShadow 44:6 44:8
-lint UnknownGlobal 51:0 51:10
-lint UnknownGlobal 52:0 52:10
-lint UnknownGlobal 59:3 59:13
-lint UnknownGlobal 80:0 80:10
-lint UnknownGlobal 86:21 86:25
 lint UnreachableCode 88:2 88:30
 lint LocalUnused 88:8 88:10
 lint LocalUnused 88:12 88:14
@@ -123687,12 +123579,6 @@ lint LocalUnused 88:16 88:18
 lint LocalUnused 88:20 88:22
 lint LocalUnused 88:24 88:26
 lint LocalUnused 88:28 88:30
-lint UnknownGlobal 97:0 97:10
-lint UnknownGlobal 120:0 120:10
-lint UnknownGlobal 121:0 121:10
-lint UnknownGlobal 122:0 122:10
-lint UnknownGlobal 144:0 144:10
-lint UnknownGlobal 145:0 145:10
 end
 input conformance/debugger.luau#delete-31
 mutation conformance/debugger.luau delete 287 289
@@ -129004,40 +128890,26 @@ name 89:0 89:12
 name 8:14 8:18
 name 8:24 8:27
 name 94:0 94:12
-lint UnknownGlobal 5:17 5:27
 lint LocalShadow 7:14 7:17
 lint LocalUnused 119:8 119:11
-lint UnknownGlobal 119:24 119:34
 lint LocalUnused 156:8 156:10
-lint UnknownGlobal 242:7 242:19
 lint LocalShadow 285:10 285:11
 lint DuplicateFunction 295:9 295:10
-lint UnknownGlobal 309:7 309:8
-lint UnknownGlobal 309:16 309:17
-lint UnknownGlobal 321:23 321:35
 lint LocalShadow 324:8 324:9
 lint LocalUnused 324:10 324:11
-lint UnknownGlobal 324:14 324:24
 lint LocalShadow 348:6 348:7
 lint LocalUnused 348:8 348:9
-lint UnknownGlobal 348:12 348:22
 lint LocalShadow 358:6 358:7
 lint LocalShadow 358:8 358:9
-lint UnknownGlobal 358:12 358:22
-lint UnknownGlobal 370:10 370:14
-lint UnknownGlobal 373:10 373:14
 lint LocalShadow 383:6 383:7
 lint LocalShadow 383:8 383:9
-lint UnknownGlobal 383:12 383:22
 lint LocalShadow 386:6 386:7
 lint LocalShadow 386:8 386:9
-lint UnknownGlobal 386:12 386:22
 lint LocalShadow 389:6 389:7
 lint LocalShadow 389:8 389:9
-lint UnknownGlobal 389:12 389:22
 lint LocalShadow 392:6 392:7
 lint LocalShadow 392:8 392:9
-lint UnknownGlobal 392:12 392:22
+lint TableOperations 398:45 398:49
 lint SameLineStatement 408:37 408:47
 lint SameLineStatement 409:37 409:47
 lint SameLineStatement 411:37 411:54
@@ -138156,7 +138028,6 @@ name 9:23 9:34
 name 9:6 9:18
 lint LocalShadow 10:40 10:41
 lint LocalShadow 27:6 27:7
-lint UnknownGlobal 46:0 46:14
 lint DuplicateFunction 49:9 49:10
 lint LocalShadow 63:8 63:9
 lint LocalShadow 76:8 76:9
@@ -138164,7 +138035,6 @@ lint DuplicateFunction 88:9 88:10
 lint LocalShadow 92:8 92:9
 lint DuplicateFunction 102:9 102:10
 lint GlobalUsedAsLocal 103:24 103:27
-lint UnknownGlobal 149:2 149:16
 lint LocalShadow 156:12 156:13
 lint LocalShadow 183:19 183:20
 lint LocalShadow 259:14 259:15
@@ -138200,6 +138070,8 @@ lint SameLineStatement 459:36 459:43
 lint SameLineStatement 460:36 460:43
 lint GlobalUsedAsLocal 471:2 471:3
 lint GlobalUsedAsLocal 471:10 471:11
+lint DeprecatedApi 474:2 474:44
+lint DeprecatedApi 484:15 484:25
 end
 input conformance/events.luau#delete-249
 mutation conformance/events.luau delete 1154 1155
@@ -144197,91 +144069,53 @@ name 98:20 98:27
 name 98:7 98:14
 name 99:0 99:6
 name 99:7 99:14
-lint UnknownGlobal 4:0 4:14
 lint LocalUnused 16:8 16:9
-lint UnknownGlobal 39:4 39:14
-lint UnknownGlobal 40:11 40:15
 lint LocalUnused 48:9 48:10
-lint UnknownGlobal 78:2 78:16
-lint UnknownGlobal 79:2 79:16
 lint LocalShadow 80:8 80:9
 lint LocalShadow 81:8 81:9
 lint LocalShadow 82:6 82:7
 lint LocalShadow 88:8 88:9
 lint LocalShadow 89:8 89:9
-lint UnknownGlobal 92:8 92:22
 lint LocalUnused 105:8 105:9
-lint UnknownGlobal 106:2 106:16
-lint UnknownGlobal 107:2 107:16
 lint LocalShadow 108:8 108:9
-lint UnknownGlobal 114:2 114:16
 lint LocalShadow 125:4 125:5
 lint LocalShadow 127:4 127:5
 lint LocalShadow 129:4 129:5
-lint UnknownGlobal 132:2 132:16
-lint UnknownGlobal 135:0 135:14
 lint LocalShadow 137:4 137:5
 lint LocalShadow 138:4 138:5
 lint LocalShadow 144:4 144:5
 lint LocalShadow 147:4 147:5
 lint LocalShadow 148:4 148:5
 lint LocalShadow 148:21 148:22
-lint UnknownGlobal 149:0 149:14
 lint LocalShadow 150:6 150:7
 lint LocalShadow 151:4 151:5
-lint UnknownGlobal 156:0 156:14
 lint LocalShadow 160:4 160:5
 lint LocalShadow 161:4 161:5
 lint LocalShadow 164:4 164:5
-lint UnknownGlobal 165:0 165:14
 lint LocalShadow 166:6 166:7
 lint LocalShadow 167:4 167:5
 lint LocalShadow 171:6 171:7
-lint UnknownGlobal 182:0 182:14
 lint LocalShadow 184:6 184:7
 lint LocalShadow 185:4 185:5
-lint UnknownGlobal 193:0 193:14
 lint LocalShadow 198:4 198:5
-lint UnknownGlobal 199:0 199:14
 lint LocalShadow 210:8 210:9
 lint LocalShadow 213:8 213:9
-lint UnknownGlobal 215:4 215:23
-lint UnknownGlobal 216:4 216:18
-lint UnknownGlobal 217:4 217:23
 lint LocalShadow 219:8 219:9
 lint LocalShadow 227:8 227:9
-lint UnknownGlobal 230:4 230:23
-lint UnknownGlobal 231:4 231:18
-lint UnknownGlobal 232:4 232:23
 lint LocalShadow 237:21 237:22
-lint UnknownGlobal 240:4 240:23
-lint UnknownGlobal 241:4 241:18
-lint UnknownGlobal 242:4 242:23
-lint UnknownGlobal 247:2 247:16
 lint LocalShadow 249:6 249:7
 lint LocalShadow 251:55 251:56
-lint UnknownGlobal 252:21 252:35
-lint UnknownGlobal 256:10 256:24
-lint UnknownGlobal 263:14 263:24
 lint LocalShadow 266:10 266:11
 lint LocalShadow 266:13 266:14
-lint UnknownGlobal 273:0 273:14
 lint LocalUnused 275:6 275:7
 lint LocalShadow 276:6 276:7
 lint LocalShadow 277:4 277:5
 lint LocalShadow 279:19 279:20
 lint LocalShadow 280:4 280:5
 lint LocalShadow 281:4 281:5
-lint UnknownGlobal 291:0 291:14
-lint UnknownGlobal 292:0 292:14
 lint LocalShadow 296:6 296:7
-lint UnknownGlobal 299:0 299:14
 lint LocalShadow 301:6 301:7
-lint UnknownGlobal 308:0 308:14
-lint UnknownGlobal 315:0 315:14
 lint LocalShadow 320:8 320:9
-lint UnknownGlobal 324:2 324:16
-lint UnknownGlobal 346:2 346:16
 lint LocalUnused 354:24 354:28
 lint LocalShadow 356:8 356:9
 lint UnbalancedAssignment 362:4 362:40
@@ -144289,9 +144123,7 @@ lint LocalUnused 362:10 362:11
 lint LocalShadow 371:8 371:9
 lint LocalShadow 381:6 381:7
 lint LocalShadow 396:6 396:7
-lint UnknownGlobal 400:2 400:16
 lint LocalShadow 406:6 406:7
-lint UnknownGlobal 423:2 423:16
 end
 input conformance/gc.luau#delete-140
 mutation conformance/gc.luau delete 854 855
@@ -156888,7 +156720,6 @@ lint ImplicitReturn 70:45 70:75
 lint LocalShadow 308:8 308:10
 lint LocalShadow 308:12 308:15
 lint LocalUnused 418:14 418:17
-lint UnknownGlobal 431:13 431:30
 lint LocalShadow 465:8 465:10
 lint LocalShadow 465:12 465:15
 lint LocalShadow 467:8 467:10
@@ -156898,10 +156729,8 @@ lint LocalShadow 469:12 469:15
 lint LocalShadow 492:8 492:10
 lint LocalShadow 494:8 494:10
 lint LocalShadow 519:8 519:10
-lint UnknownGlobal 555:7 555:19
 lint SameLineStatement 580:42 580:52
 lint SameLineStatement 581:48 581:57
-lint UnknownGlobal 586:7 586:29
 end
 input conformance/iter.luau#delete-179
 mutation conformance/iter.luau delete 774 780
@@ -157287,6 +157116,7 @@ name 7:2 7:5
 name 7:6 7:12
 name 8:2 8:5
 name 8:6 8:10
+lint DeprecatedApi 5:14 5:24
 lint LocalShadow 13:8 13:10
 lint LocalShadow 13:12 13:15
 lint LocalShadow 16:8 16:10
@@ -159590,9 +159420,7 @@ lint LocalShadow 8:19 8:25
 lint LocalShadow 31:19 31:25
 lint LocalShadow 66:19 66:25
 lint LocalShadow 129:19 129:25
-lint UnknownGlobal 142:6 142:18
 lint LocalShadow 154:19 154:25
-lint UnknownGlobal 156:32 156:44
 lint FunctionUnused 168:9 168:27
 lint LocalUnused 177:18 177:19
 lint FunctionUnused 184:9 184:27
@@ -160499,7 +160327,6 @@ name 9:3 9:6
 name 9:47 9:48
 name 9:50 9:51
 name 9:9 9:21
-lint UnknownGlobal 50:0 50:14
 end
 input conformance/lazyload.luau#delete-23
 mutation conformance/lazyload.luau delete 391 392
@@ -161409,12 +161236,10 @@ name 97:0 97:4
 name 98:0 98:1
 name 99:0 99:1
 lint LocalShadow 4:25 4:26
-lint UnknownGlobal 4:42 4:52
 lint LocalUnused 118:8 118:12
 lint LocalUnused 118:14 118:16
 lint LocalShadow 146:6 146:7
 lint LocalShadow 151:11 151:12
-lint UnknownGlobal 158:14 158:24
 end
 input conformance/literals.luau#delete-22
 mutation conformance/literals.luau delete 464 465
@@ -163108,7 +162933,6 @@ lint LocalShadow 7:11 7:12
 lint LocalUnused 10:10 10:11
 lint LocalShadow 12:10 12:11
 lint LocalShadow 21:6 21:7
-lint UnknownGlobal 25:0 25:10
 lint LocalShadow 28:12 28:13
 lint LocalShadow 31:8 31:9
 lint LocalUnused 33:8 33:9
@@ -163122,18 +162946,12 @@ lint LocalShadow 59:33 59:34
 lint LocalUnused 63:8 63:9
 lint LocalShadow 63:10 63:11
 lint LocalShadow 68:17 68:18
-lint UnknownGlobal 75:9 75:19
+lint DeprecatedApi 68:29 68:49
 lint LocalShadow 79:6 79:7
-lint UnknownGlobal 79:24 79:34
+lint DeprecatedApi 82:0 82:13
+lint DeprecatedApi 84:0 84:21
 lint LocalUnused 89:6 89:7
-lint UnknownGlobal 93:11 93:21
-lint UnknownGlobal 97:11 97:21
-lint UnknownGlobal 100:11 100:21
-lint UnknownGlobal 112:2 112:16
 lint LocalShadow 113:8 113:9
-lint UnknownGlobal 116:12 116:20
-lint UnknownGlobal 119:2 119:16
-lint UnknownGlobal 121:14 121:22
 end
 input conformance/locals.luau#delete-44
 mutation conformance/locals.luau delete 387 389
@@ -175087,12 +174905,9 @@ lint LocalShadow 5:8 5:9
 lint LocalShadow 14:8 14:9
 lint IntegerParsing 63:7 63:24
 lint LocalShadow 65:13 65:14
-lint UnknownGlobal 85:8 85:11
-lint UnknownGlobal 85:16 85:19
 lint LocalShadow 94:8 94:9
 lint FunctionUnused 100:15 100:22
 lint LocalShadow 100:23 100:24
-lint UnknownGlobal 145:7 145:17
 lint LocalShadow 184:8 184:9
 lint LocalShadow 194:15 194:16
 lint LocalShadow 195:14 195:15
@@ -178856,6 +178671,9 @@ name 97:95 97:96
 name 98:2 98:5
 name 98:6 98:7
 name 9:6 9:10
+lint TableOperations 73:44 73:45
+lint TableOperations 78:91 78:92
+lint TableOperations 83:141 83:142
 end
 input conformance/move.luau#delete-123
 mutation conformance/move.luau delete 642 648
@@ -197852,13 +197670,11 @@ lint PlaceholderRead 232:12 232:13
 lint UnbalancedAssignment 234:2 234:18
 lint PlaceholderRead 234:12 234:13
 lint LocalShadow 240:8 240:9
-lint UnknownGlobal 240:12 240:14
 lint FunctionUnused 242:17 242:19
 lint PlaceholderRead 244:14 244:15
 lint PlaceholderRead 244:17 244:18
 lint PlaceholderRead 244:25 244:26
 lint PlaceholderRead 244:28 244:29
-lint UnknownGlobal 244:30 244:32
 lint PlaceholderRead 244:47 244:48
 lint PlaceholderRead 244:49 244:50
 lint PlaceholderRead 244:51 244:52
@@ -197871,7 +197687,6 @@ lint PlaceholderRead 244:81 244:82
 lint PlaceholderRead 244:87 244:88
 lint PlaceholderRead 244:91 244:92
 lint LocalShadow 251:8 251:9
-lint UnknownGlobal 251:12 251:16
 lint PlaceholderRead 252:10 252:11
 lint PlaceholderRead 252:14 252:15
 lint PlaceholderRead 252:42 252:43
@@ -197925,8 +197740,6 @@ lint GlobalUsedAsLocal 303:16 303:18
 lint GlobalUsedAsLocal 304:4 304:9
 lint LocalUnused 305:10 305:13
 lint LocalUnused 306:10 306:13
-lint UnknownGlobal 307:9 307:13
-lint UnknownGlobal 314:24 314:26
 lint LocalUnused 316:26 316:27
 lint LocalUnused 317:10 317:13
 lint LocalUnused 450:10 450:11
@@ -197937,16 +197750,8 @@ lint LocalUnused 450:22 450:23
 lint LocalUnused 450:25 450:26
 lint LocalUnused 450:28 450:29
 lint LocalUnused 467:8 467:10
-lint UnknownGlobal 593:9 593:18
-lint UnknownGlobal 602:9 602:18
-lint UnknownGlobal 679:9 679:18
 lint LocalUnused 719:8 719:9
-lint UnknownGlobal 782:9 782:18
-lint UnknownGlobal 801:9 801:18
-lint UnknownGlobal 825:9 825:18
-lint UnknownGlobal 870:9 870:18
 lint LocalUnused 944:10 944:15
-lint UnknownGlobal 947:18 947:28
 end
 input conformance/native.luau#delete-541
 mutation conformance/native.luau delete 1903 1908
@@ -198402,10 +198207,6 @@ name 9:25 9:26
 name 9:36 9:38
 name 9:39 9:40
 name 9:8 9:10
-lint UnknownGlobal 5:8 5:30
-lint UnknownGlobal 16:8 16:12
-lint UnknownGlobal 21:19 21:41
-lint UnknownGlobal 24:29 24:33
 end
 input conformance/native_atomic_calls.luau#delete-10
 mutation conformance/native_atomic_calls.luau delete 223 227
@@ -199707,17 +199508,7 @@ name 88:12 88:36
 name 88:7 88:11
 name 9:15 9:17
 name 9:9 9:14
-lint UnknownGlobal 16:19 16:28
-lint UnknownGlobal 24:9 24:18
-lint UnknownGlobal 32:9 32:18
-lint UnknownGlobal 41:9 41:18
-lint UnknownGlobal 49:48 49:57
-lint UnknownGlobal 50:49 50:58
-lint UnknownGlobal 51:45 51:54
-lint UnknownGlobal 52:49 52:58
-lint UnknownGlobal 53:45 53:54
-lint UnknownGlobal 54:45 54:54
-lint UnknownGlobal 55:49 55:58
+lint TableOperations 12:37 12:41
 end
 input conformance/native_types.luau#delete-34
 mutation conformance/native_types.luau delete 286 289
@@ -200680,13 +200471,8 @@ name 9:41 9:42
 name 9:44 9:48
 name 9:51 9:55
 lint FunctionUnused 3:9 3:14
+lint TableOperations 6:44 6:48
 lint LocalShadow 17:7 17:8
-lint UnknownGlobal 22:16 22:20
-lint UnknownGlobal 23:16 23:20
-lint UnknownGlobal 24:16 24:20
-lint UnknownGlobal 39:3 39:7
-lint UnknownGlobal 41:19 41:25
-lint UnknownGlobal 41:78 41:82
 end
 input conformance/native_userdata.luau#delete-24
 mutation conformance/native_userdata.luau delete 208 211
@@ -207346,14 +207132,11 @@ lint SameLineStatement 117:127 117:139
 lint SameLineStatement 118:161 118:173
 lint SameLineStatement 121:162 121:174
 lint GlobalUsedAsLocal 131:10 131:15
-lint UnknownGlobal 139:39 139:47
 lint LocalShadow 142:7 142:9
-lint UnknownGlobal 151:1 151:12
 lint GlobalUsedAsLocal 156:10 156:17
 lint GlobalUsedAsLocal 160:10 160:25
 lint GlobalUsedAsLocal 211:10 211:19
 lint GlobalUsedAsLocal 214:10 214:24
-lint UnknownGlobal 309:7 309:19
 end
 input conformance/pcall.luau#delete-192
 mutation conformance/pcall.luau delete 779 781
@@ -215014,7 +214797,6 @@ lint FormatString 135:32 135:38
 lint FormatString 136:33 136:39
 lint DuplicateFunction 151:9 151:10
 lint LocalShadow 155:25 155:26
-lint UnknownGlobal 155:35 155:45
 lint LocalShadow 172:21 172:22
 lint LocalShadow 181:6 181:7
 lint LocalShadow 202:6 202:7
@@ -215024,6 +214806,7 @@ lint LocalShadow 224:47 224:48
 lint LocalShadow 229:23 229:24
 lint LocalShadow 229:29 229:30
 lint LocalShadow 278:6 278:7
+lint DeprecatedApi 292:7 292:17
 lint LocalShadow 320:9 320:10
 lint LocalShadow 325:6 325:7
 lint LocalShadow 326:4 326:5
@@ -217691,15 +217474,8 @@ lint FunctionUnused 107:9 107:14
 lint FunctionUnused 128:9 128:14
 lint FunctionUnused 153:9 153:14
 lint FunctionUnused 179:9 179:14
-lint UnknownGlobal 183:29 183:33
-lint UnknownGlobal 199:16 199:20
 lint FunctionUnused 211:9 211:14
-lint UnknownGlobal 215:29 215:33
 lint FunctionUnused 237:9 237:14
-lint UnknownGlobal 241:29 241:33
-lint UnknownGlobal 242:29 242:35
-lint UnknownGlobal 242:84 242:88
-lint UnknownGlobal 245:34 245:38
 lint FunctionUnused 265:9 265:15
 end
 input conformance/promotion.luau#delete-73
@@ -220559,12 +220335,11 @@ name 99:6 99:7
 lint LocalShadow 8:6 8:7
 lint LocalShadow 33:53 33:54
 lint LocalShadow 45:16 45:17
+lint DeprecatedApi 47:8 47:18
 lint LocalShadow 62:4 62:5
 lint LocalShadow 77:4 77:5
 lint LocalShadow 90:4 90:5
 lint LocalShadow 95:4 95:5
-lint UnknownGlobal 103:10 103:20
-lint UnknownGlobal 104:10 104:24
 lint LocalShadow 109:23 109:24
 lint LocalShadow 111:4 111:5
 end
@@ -222228,7 +222003,6 @@ name 5:34 5:38
 name 5:40 5:45
 name 5:8 5:14
 name 9:0 9:8
-lint UnknownGlobal 29:16 29:25
 end
 input conformance/stringinterp.luau#delete-19
 mutation conformance/stringinterp.luau delete 87 93
@@ -228305,7 +228079,6 @@ name 98:48 98:49
 name 98:55 98:56
 name 9:0 9:6
 lint LocalShadow 178:7 178:8
-lint UnknownGlobal 189:7 189:17
 lint LocalShadow 195:6 195:7
 lint LocalShadow 212:23 212:24
 end
@@ -243298,21 +243071,19 @@ name 999:11 999:12
 name 999:2 999:8
 name 999:9 999:10
 name 9:6 9:7
-lint UnknownGlobal 21:3 21:4
+lint TableOperations 17:9 17:11
 lint LocalShadow 27:20 27:21
 lint LocalShadow 33:19 33:20
-lint UnknownGlobal 34:16 34:17
 lint LocalShadow 40:6 40:7
 lint LocalShadow 43:8 43:9
-lint UnknownGlobal 50:15 50:16
 lint LocalShadow 58:6 58:9
 lint LocalShadow 62:8 62:9
-lint UnknownGlobal 64:14 64:24
 lint LocalShadow 73:6 73:7
 lint LocalShadow 76:8 76:9
 lint LocalShadow 88:6 88:9
 lint LocalShadow 91:8 91:9
 lint LocalShadow 103:8 103:9
+lint TableOperations 106:11 106:13
 lint LocalShadow 112:8 112:9
 lint LocalShadow 127:8 127:9
 lint LocalShadow 145:8 145:9
@@ -243323,13 +243094,20 @@ lint LocalShadow 182:10 182:11
 lint ImplicitReturn 188:2 188:5
 lint LocalShadow 192:6 192:7
 lint LocalShadow 192:8 192:9
+lint DeprecatedApi 204:7 204:20
 lint LocalShadow 204:35 204:36
 lint ImplicitReturn 204:38 204:65
+lint DeprecatedApi 205:7 205:20
 lint LocalShadow 205:35 205:36
 lint ImplicitReturn 205:38 205:65
+lint DeprecatedApi 206:0 206:13
+lint DeprecatedApi 208:0 208:14
 lint LocalShadow 209:6 209:7
+lint DeprecatedApi 210:0 210:14
 lint LocalShadow 210:35 210:36
+lint DeprecatedApi 215:0 215:14
 lint LocalShadow 215:30 215:31
+lint DeprecatedApi 216:7 216:21
 lint LocalShadow 216:51 216:52
 lint ImplicitReturn 217:9 217:34
 lint LocalShadow 240:6 240:7
@@ -243338,22 +243116,30 @@ lint LocalShadow 254:6 254:7
 lint LocalShadow 254:8 254:9
 lint LocalShadow 255:6 255:7
 lint LocalShadow 255:8 255:9
-lint UnknownGlobal 260:4 260:18
 lint LocalShadow 264:15 264:18
 lint LocalShadow 267:8 267:9
 lint GlobalUsedAsLocal 271:26 271:29
 lint GlobalUsedAsLocal 273:2 273:4
 lint LocalShadow 281:8 281:9
+lint DeprecatedApi 282:2 282:15
 lint LocalShadow 282:31 282:32
 lint LocalShadow 283:8 283:9
 lint LocalShadow 284:8 284:9
 lint LocalShadow 286:13 286:14
 lint LocalShadow 287:8 287:9
 lint LocalShadow 288:8 288:9
+lint DeprecatedApi 297:7 297:17
+lint DeprecatedApi 298:7 298:17
+lint DeprecatedApi 299:7 299:17
 lint LocalShadow 301:8 301:9
+lint DeprecatedApi 303:9 303:19
+lint DeprecatedApi 321:9 321:19
 lint LocalShadow 330:6 330:7
 lint LocalShadow 331:7 331:8
-lint UnknownGlobal 335:2 335:16
+lint DeprecatedApi 344:18 344:28
+lint DeprecatedApi 361:22 361:32
+lint DeprecatedApi 376:7 376:17
+lint TableOperations 381:16 381:17
 lint LocalShadow 400:8 400:9
 lint LocalShadow 419:25 419:26
 lint LocalShadow 442:25 442:26
@@ -243365,22 +243151,16 @@ lint LocalShadow 519:8 519:9
 lint LocalShadow 528:8 528:9
 lint LocalShadow 569:8 569:9
 lint LocalShadow 591:10 591:11
-lint UnknownGlobal 594:11 594:12
 lint LocalShadow 631:8 631:9
 lint LocalUnused 695:12 695:15
 lint LocalShadow 697:10 697:11
 lint LocalUnused 699:10 699:12
 lint LocalUnused 700:10 700:12
-lint UnknownGlobal 710:6 710:13
-lint UnknownGlobal 711:6 711:13
 lint LocalShadow 714:10 714:11
-lint UnknownGlobal 726:26 726:33
 lint LocalShadow 736:40 736:41
 lint LocalShadow 754:11 754:12
 lint LocalShadow 765:8 765:9
-lint UnknownGlobal 775:4 775:18
 lint LocalShadow 804:10 804:11
-lint UnknownGlobal 818:4 818:11
 lint LocalShadow 857:8 857:9
 lint TableLiteral 857:20 857:21
 lint TableLiteral 857:39 857:40
@@ -243403,20 +243183,10 @@ lint LocalShadow 980:8 980:9
 lint LocalShadow 989:8 989:9
 lint DuplicateCondition 990:15 990:16
 lint LocalShadow 996:8 996:9
-lint UnknownGlobal 1012:2 1012:16
-lint UnknownGlobal 1028:2 1028:16
 lint LocalShadow 1033:8 1033:9
-lint UnknownGlobal 1039:2 1039:20
-lint UnknownGlobal 1041:2 1041:20
 lint LocalShadow 1066:8 1066:9
-lint UnknownGlobal 1074:2 1074:20
-lint UnknownGlobal 1076:2 1076:20
 lint LocalShadow 1090:8 1090:9
-lint UnknownGlobal 1095:2 1095:20
-lint UnknownGlobal 1097:2 1097:20
 lint LocalShadow 1100:8 1100:9
-lint UnknownGlobal 1104:2 1104:20
-lint UnknownGlobal 1106:2 1106:20
 end
 input conformance/tables.luau#delete-416
 mutation conformance/tables.luau delete 1703 1704
@@ -251155,7 +250925,6 @@ name 56:20 56:22
 name 56:24 56:31
 name 56:33 56:37
 name 56:7 56:19
-lint UnknownGlobal 56:33 56:37
 end
 input conformance/types.luau#delete-13
 mutation conformance/types.luau delete 303 304
@@ -255777,43 +255546,12 @@ name 99:6 99:10
 name 9:0 9:6
 name 9:7 9:8
 name 9:9 9:10
-lint UnknownGlobal 8:10 8:14
-lint UnknownGlobal 24:12 24:18
-lint UnknownGlobal 24:71 24:75
-lint UnknownGlobal 44:9 44:13
-lint UnknownGlobal 54:10 54:14
-lint UnknownGlobal 55:10 55:14
-lint UnknownGlobal 117:17 117:21
-lint UnknownGlobal 129:11 129:15
-lint UnknownGlobal 140:15 140:19
-lint UnknownGlobal 140:27 140:31
-lint UnknownGlobal 143:13 143:19
-lint UnknownGlobal 143:68 143:72
-lint UnknownGlobal 150:30 150:34
-lint UnknownGlobal 166:27 166:31
-lint UnknownGlobal 174:27 174:31
-lint UnknownGlobal 192:17 192:21
-lint UnknownGlobal 193:17 193:21
-lint UnknownGlobal 194:24 194:28
-lint UnknownGlobal 198:14 198:18
 lint LocalShadow 202:10 202:11
-lint UnknownGlobal 202:14 202:18
-lint UnknownGlobal 208:19 208:23
-lint UnknownGlobal 208:31 208:35
-lint UnknownGlobal 209:19 209:23
-lint UnknownGlobal 209:31 209:35
-lint UnknownGlobal 210:26 210:30
-lint UnknownGlobal 210:38 210:42
 lint LocalShadow 215:10 215:11
-lint UnknownGlobal 215:14 215:18
 lint LocalShadow 221:10 221:11
 lint LocalShadow 221:13 221:14
 lint LocalShadow 221:16 221:17
 lint LocalShadow 231:10 231:11
-lint UnknownGlobal 231:14 231:18
-lint UnknownGlobal 235:21 235:25
-lint UnknownGlobal 251:17 251:21
-lint UnknownGlobal 258:17 258:21
 lint LocalShadow 290:10 290:12
 lint LocalShadow 300:10 300:12
 lint LocalShadow 300:14 300:19
@@ -256827,65 +256565,6 @@ name 6:7 6:12
 name 7:0 7:6
 name 7:19 7:24
 name 7:7 7:12
-lint UnknownGlobal 6:7 6:12
-lint UnknownGlobal 6:19 6:24
-lint UnknownGlobal 7:7 7:12
-lint UnknownGlobal 7:19 7:24
-lint UnknownGlobal 10:12 10:17
-lint UnknownGlobal 10:23 10:28
-lint UnknownGlobal 11:7 11:12
-lint UnknownGlobal 11:18 11:23
-lint UnknownGlobal 12:7 12:12
-lint UnknownGlobal 12:19 12:24
-lint UnknownGlobal 13:7 13:12
-lint UnknownGlobal 13:19 13:24
-lint UnknownGlobal 16:8 16:13
-lint UnknownGlobal 16:20 16:25
-lint UnknownGlobal 18:7 18:12
-lint UnknownGlobal 18:18 18:23
-lint UnknownGlobal 18:30 18:35
-lint UnknownGlobal 19:7 19:12
-lint UnknownGlobal 19:18 19:23
-lint UnknownGlobal 19:30 19:35
-lint UnknownGlobal 20:7 20:12
-lint UnknownGlobal 20:18 20:23
-lint UnknownGlobal 20:30 20:35
-lint UnknownGlobal 21:7 21:12
-lint UnknownGlobal 21:18 21:23
-lint UnknownGlobal 21:30 21:35
-lint UnknownGlobal 22:7 22:12
-lint UnknownGlobal 22:18 22:23
-lint UnknownGlobal 22:30 22:35
-lint UnknownGlobal 23:7 23:12
-lint UnknownGlobal 23:18 23:23
-lint UnknownGlobal 23:30 23:35
-lint UnknownGlobal 25:7 25:12
-lint UnknownGlobal 25:23 25:28
-lint UnknownGlobal 26:7 26:12
-lint UnknownGlobal 26:23 26:28
-lint UnknownGlobal 27:7 27:12
-lint UnknownGlobal 27:23 27:28
-lint UnknownGlobal 28:7 28:12
-lint UnknownGlobal 28:23 28:28
-lint UnknownGlobal 29:7 29:12
-lint UnknownGlobal 29:23 29:28
-lint UnknownGlobal 30:7 30:12
-lint UnknownGlobal 30:23 30:28
-lint UnknownGlobal 33:7 33:12
-lint UnknownGlobal 33:18 33:23
-lint UnknownGlobal 33:30 33:35
-lint UnknownGlobal 34:7 34:12
-lint UnknownGlobal 34:19 34:24
-lint UnknownGlobal 34:31 34:36
-lint UnknownGlobal 35:7 35:12
-lint UnknownGlobal 35:19 35:24
-lint UnknownGlobal 35:31 35:36
-lint UnknownGlobal 36:7 36:12
-lint UnknownGlobal 36:20 36:25
-lint UnknownGlobal 36:32 36:37
-lint UnknownGlobal 39:16 39:21
-lint UnknownGlobal 43:12 43:17
-lint UnknownGlobal 47:14 47:19
 end
 input conformance/userdata.luau#delete-25
 mutation conformance/userdata.luau delete 254 255
@@ -260695,7 +260374,6 @@ name 95:2 95:7
 name 96:2 96:7
 name 98:2 98:7
 name 99:2 99:7
-lint UnknownGlobal 25:16 25:26
 lint LocalShadow 82:6 82:7
 lint LocalShadow 150:8 150:9
 lint LocalShadow 151:8 151:9
@@ -263754,6 +263432,7 @@ name 9:8 9:11
 lint LocalShadow 8:11 8:12
 lint LocalShadow 9:8 9:11
 lint LocalShadow 20:8 20:9
+lint DeprecatedApi 20:25 20:35
 lint LocalShadow 28:23 28:24
 lint LocalShadow 43:6 43:7
 lint LocalShadow 44:6 44:7
@@ -263761,12 +263440,10 @@ lint LocalShadow 53:8 53:11
 lint LocalShadow 60:9 60:10
 lint DuplicateFunction 63:9 63:10
 lint DuplicateFunction 88:9 88:10
-lint UnknownGlobal 90:9 90:12
 lint LocalShadow 92:10 92:11
 lint LocalShadow 92:16 92:17
+lint DeprecatedApi 109:7 109:17
 lint LocalShadow 121:10 121:11
-lint UnknownGlobal 154:4 154:14
-lint UnknownGlobal 159:4 159:14
 end
 input conformance/vararg.luau#delete-84
 mutation conformance/vararg.luau delete 475 478
@@ -268825,11 +268502,11 @@ name 9:17 9:20
 name 9:21 9:25
 name 9:45 9:48
 name 9:8 9:11
+lint TableOperations 9:44 9:48
 lint SameLineStatement 134:37 134:68
 lint SameLineStatement 135:37 135:68
 lint SameLineStatement 136:37 136:68
 lint SameLineStatement 137:37 137:75
-lint UnknownGlobal 191:7 191:29
 end
 input conformance/vector.luau#delete-153
 mutation conformance/vector.luau delete 657 659
@@ -279241,8 +278918,7 @@ name 9:15 9:17
 name 9:9 9:14
 lint LocalUnused 3:38 3:39
 lint SameLineStatement 3:80 3:88
-lint UnknownGlobal 20:15 20:37
-lint UnknownGlobal 280:7 280:29
+lint TableOperations 12:47 12:51
 end
 input conformance/vector_library.luau#delete-310
 mutation conformance/vector_library.luau delete 1348 1349
@@ -282442,10 +282118,6 @@ name 7:20 7:24
 name 8:13 8:19
 name 8:8 8:12
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 6:6 6:13
-lint UnknownGlobal 6:22 6:26
-lint UnknownGlobal 8:8 8:12
 end
 input golden/analysis/classes/class_is_not_subtype_of_superclass.luau
 accepted
@@ -282491,10 +282163,6 @@ name 5:17 5:21
 name 5:25 5:30
 name 5:6 5:8
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 1:11 1:15
-lint UnknownGlobal 3:6 3:11
-lint UnknownGlobal 3:20 3:24
-lint UnknownGlobal 5:25 5:30
 end
 input golden/analysis/classes/class_object_read_through_unresolved_superclass.luau
 accepted
@@ -282599,10 +282267,6 @@ name 9:16 9:19
 name 9:20 9:27
 name 9:6 9:13
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:9
-lint UnknownGlobal 2:18 2:34
-lint UnknownGlobal 8:12 8:15
-lint UnknownGlobal 9:16 9:19
 end
 input golden/analysis/classes/class_object_reads_inherited_methods.luau
 accepted
@@ -282853,13 +282517,6 @@ name 3:31 3:37
 name 7:13 7:23
 name 7:27 7:33
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 16:6 16:13
-lint UnknownGlobal 16:22 16:26
-lint UnknownGlobal 22:10 22:17
-lint UnknownGlobal 23:10 23:17
-lint UnknownGlobal 24:10 24:17
-lint UnknownGlobal 25:10 25:17
 end
 input golden/analysis/classes/class_object_reads_inherited_methods_cross_module/exports_a_class.luau
 accepted
@@ -283069,11 +282726,6 @@ name 9:18 9:28
 name 9:29 9:30
 name 9:6 9:7
 lint CommentDirective 0:0 0:146
-lint UnknownGlobal 4:6 4:13
-lint UnknownGlobal 7:10 7:17
-lint UnknownGlobal 8:10 8:17
-lint UnknownGlobal 9:10 9:17
-lint UnknownGlobal 16:17 16:24
 end
 input golden/analysis/classes/class_object_reads_methods_inherited_through_two_levels.luau
 accepted
@@ -283395,16 +283047,6 @@ name 7:13 7:20
 name 7:21 7:25
 name 7:28 7:34
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:12
-lint UnknownGlobal 16:11 16:12
-lint UnknownGlobal 16:21 16:22
-lint UnknownGlobal 26:6 26:7
-lint UnknownGlobal 26:16 26:17
-lint UnknownGlobal 29:10 29:11
-lint UnknownGlobal 30:10 30:11
-lint UnknownGlobal 31:10 31:11
-lint UnknownGlobal 32:10 32:11
-lint UnknownGlobal 33:11 33:12
 end
 input golden/analysis/classes/class_shadowed_in_nested_block_is_not_a_duplicate.luau
 accepted
@@ -283557,9 +283199,6 @@ name 6:13 6:17
 name 6:20 6:24
 name 6:8 6:12
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:17
-lint UnknownGlobal 10:6 10:9
-lint UnknownGlobal 10:18 10:24
 end
 input golden/analysis/classes/class_with_private_fields_must_define_constructor.luau
 accepted
@@ -283614,8 +283253,6 @@ name 8:11 8:16
 name 8:19 8:24
 name 8:6 8:8
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 8:11 8:16
 end
 input golden/analysis/classes/compatible_method_override_is_allowed.luau
 accepted
@@ -283808,9 +283445,6 @@ name 7:26 7:27
 name 7:29 7:35
 name 7:38 7:44
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 12:6 12:14
-lint UnknownGlobal 12:23 12:27
 end
 input golden/analysis/classes/constructor_is_allowed_when_no_ancestor_has_one.luau
 accepted
@@ -283922,16 +283556,6 @@ name 6:26 6:30
 name 9:19 9:25
 name 9:6 9:10
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 6:11 6:17
-lint UnknownGlobal 6:26 6:30
-lint UnknownGlobal 9:6 9:10
-lint UnknownGlobal 9:19 9:25
-lint UnknownGlobal 12:6 12:26
-lint UnknownGlobal 12:35 12:39
-lint UnknownGlobal 16:11 16:26
-lint UnknownGlobal 20:6 20:30
-lint UnknownGlobal 20:39 20:54
 end
 input golden/analysis/classes/cross_module_extension/cross_module_extension.luau
 accepted
@@ -284030,8 +283654,6 @@ name 6:8 6:12
 name 7:13 7:21
 name 7:8 7:12
 lint CommentDirective 0:0 0:148
-lint UnknownGlobal 4:6 4:13
-lint UnknownGlobal 11:10 11:17
 end
 input golden/analysis/classes/cross_module_extension/exports_a_class.luau
 accepted
@@ -284166,8 +283788,6 @@ name 6:8 6:12
 name 7:13 7:21
 name 7:8 7:12
 lint CommentDirective 0:0 0:146
-lint UnknownGlobal 4:6 4:13
-lint UnknownGlobal 11:10 11:17
 end
 input golden/analysis/classes/cyclic_inheritance.luau
 accepted
@@ -284205,9 +283825,7 @@ name 2:21 2:22
 name 5:11 5:12
 name 5:21 5:22
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:12
 lint UninitializedLocal 2:21 2:22
-lint UnknownGlobal 5:21 5:22
 end
 input golden/analysis/classes/dup_classes_in_nested_block_do_not_affect_shadowed_class.luau
 accepted
@@ -284363,10 +283981,6 @@ name 9:15 9:21
 name 9:24 9:29
 name 9:6 9:13
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 1:6 1:11
-lint UnknownGlobal 4:23 4:28
-lint UnknownGlobal 6:6 6:11
-lint UnknownGlobal 9:24 9:29
 end
 input golden/analysis/classes/duplicate_local_class_definitions_are_any.luau
 accepted
@@ -284468,9 +284082,6 @@ name 5:6 5:7
 name 7:18 7:19
 name 7:6 7:9
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:9
-lint UnknownGlobal 5:10 5:13
-lint UnknownGlobal 7:6 7:9
 end
 input golden/analysis/classes/extend_undefined_class.luau
 accepted
@@ -284500,8 +284111,6 @@ name 2:6 2:9
 name 3:13 3:19
 name 3:20 3:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:9
-lint UnknownGlobal 2:18 2:34
 end
 input golden/analysis/classes/extend_undefined_class_from_nonexistent_module.luau
 accepted
@@ -284535,8 +284144,6 @@ name 2:6 2:9
 name 3:13 3:19
 name 3:20 3:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:9
-lint UnknownGlobal 2:18 2:22
 end
 input golden/analysis/classes/extends_non_class_is_an_error.luau
 accepted
@@ -284590,7 +284197,6 @@ name 4:6 4:9
 name 5:13 5:19
 name 5:20 5:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 4:6 4:9
 end
 input golden/analysis/classes/extends_non_open_class_is_an_error.luau
 accepted
@@ -284638,9 +284244,6 @@ name 6:6 6:9
 name 7:13 7:19
 name 7:20 7:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:12
-lint UnknownGlobal 6:6 6:9
-lint UnknownGlobal 6:18 6:24
 end
 input golden/analysis/classes/global_class_and_type_functions.luau
 accepted
@@ -284720,9 +284323,6 @@ name 2:10 2:11
 name 5:14 5:15
 name 6:10 6:11
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:10 2:11
-lint UnknownGlobal 6:10 6:11
-lint UnknownGlobal 15:10 15:11
 end
 input golden/analysis/classes/incompatible_method_override_is_an_error.luau
 accepted
@@ -284877,13 +284477,6 @@ name 9:26 9:27
 name 9:29 9:35
 name 9:43 9:49
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 8:6 8:11
-lint UnknownGlobal 8:20 8:24
-lint UnknownGlobal 14:11 14:19
-lint UnknownGlobal 14:28 14:32
-lint UnknownGlobal 16:6 16:16
-lint UnknownGlobal 16:25 16:33
 end
 input golden/analysis/classes/incompatible_static_method_override_is_an_error.luau
 accepted
@@ -285107,9 +284700,6 @@ name 7:34 7:35
 name 7:37 7:43
 name 7:46 7:52
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 16:6 16:14
-lint UnknownGlobal 16:23 16:27
 end
 input golden/analysis/classes/index_class_object_reads_inherited_methods.luau
 accepted
@@ -285324,9 +284914,6 @@ name 9:13 9:21
 name 9:25 9:31
 name 9:34 9:40
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 14:6 14:13
-lint UnknownGlobal 14:22 14:26
 end
 input golden/analysis/classes/keyof_class_object_includes_inherited_methods.luau
 accepted
@@ -285468,9 +285055,6 @@ name 9:13 9:23
 name 9:24 9:28
 name 9:31 9:37
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 14:6 14:13
-lint UnknownGlobal 14:22 14:26
 end
 input golden/analysis/classes/local_class_duplicating_global_class_is_any.luau
 accepted
@@ -285533,8 +285117,6 @@ name 9:15 9:21
 name 9:24 9:29
 name 9:6 9:13
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 1:6 1:11
-lint UnknownGlobal 4:23 4:28
 lint LocalShadow 6:12 6:17
 end
 input golden/analysis/classes/missing_constructor_when_ancestor_defines_one_is_an_error.luau
@@ -285622,15 +285204,6 @@ name 6:26 6:30
 name 9:19 9:25
 name 9:6 9:10
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 6:11 6:17
-lint UnknownGlobal 6:26 6:30
-lint UnknownGlobal 9:6 9:10
-lint UnknownGlobal 9:19 9:25
-lint UnknownGlobal 12:11 12:21
-lint UnknownGlobal 12:30 12:34
-lint UnknownGlobal 16:6 16:20
-lint UnknownGlobal 16:29 16:39
 end
 input golden/analysis/classes/missing_constructor_when_superclass_defines_one_errors.luau
 accepted
@@ -285708,9 +285281,6 @@ name 6:13 6:17
 name 6:20 6:24
 name 6:8 6:12
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:17
-lint UnknownGlobal 10:6 10:9
-lint UnknownGlobal 10:18 10:24
 end
 input golden/analysis/classes/overriding_eq_when_superclass_defines_it_is_an_error.luau
 accepted
@@ -285793,9 +285363,6 @@ name 9:24 9:29
 name 9:31 9:41
 name 9:44 9:51
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:16
-lint UnknownGlobal 8:6 8:16
-lint UnknownGlobal 8:25 8:30
 end
 input golden/analysis/classes/overriding_props_is_illegal.luau
 accepted
@@ -285882,13 +285449,6 @@ name 8:14 8:20
 name 9:11 9:12
 name 9:14 9:20
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:16
-lint UnknownGlobal 7:6 7:12
-lint UnknownGlobal 7:21 7:26
-lint UnknownGlobal 12:11 12:21
-lint UnknownGlobal 12:30 12:35
-lint UnknownGlobal 14:6 14:24
-lint UnknownGlobal 14:33 14:43
 end
 input golden/analysis/classes/pass_self_to_super_constructor_in_later_position.luau
 accepted
@@ -285962,10 +285522,6 @@ name 8:20 8:24
 name 8:26 8:30
 name 8:8 8:12
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 6:6 6:13
-lint UnknownGlobal 6:22 6:26
-lint UnknownGlobal 8:8 8:12
 end
 input golden/analysis/classes/private_access_of_another_class_instance_is_an_error.luau
 accepted
@@ -286098,8 +285654,6 @@ name 9:20 9:24
 name 9:26 9:31
 name 9:33 9:39
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:12
-lint UnknownGlobal 14:6 14:11
 end
 input golden/analysis/classes/private_access_of_another_class_object_is_an_error.luau
 accepted
@@ -286226,10 +285780,6 @@ name 9:20 9:24
 name 9:26 9:31
 name 9:33 9:39
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:12
-lint UnknownGlobal 6:15 6:21
-lint UnknownGlobal 14:6 14:11
-lint UnknownGlobal 18:24 18:30
 end
 input golden/analysis/classes/private_access_of_base_field_on_derived_instance_inside_base_method.luau
 accepted
@@ -286465,10 +286015,6 @@ name 6:8 6:12
 name 9:13 9:20
 name 9:21 9:25
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 10:36 10:40
-lint UnknownGlobal 12:16 12:20
-lint UnknownGlobal 28:0 28:4
 end
 input golden/analysis/classes/private_access_of_enclosing_class_instance.luau
 accepted
@@ -286720,10 +286266,6 @@ name 9:20 9:24
 name 9:26 9:31
 name 9:33 9:39
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 14:15 14:20
-lint UnknownGlobal 26:10 26:15
-lint UnknownGlobal 26:26 26:31
 end
 input golden/analysis/classes/private_access_of_enclosing_class_object.luau
 accepted
@@ -286945,9 +286487,6 @@ name 7:29 7:30
 name 7:33 7:34
 name 7:37 7:38
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:9
-lint UnknownGlobal 16:15 16:18
-lint UnknownGlobal 20:19 20:22
 end
 input golden/analysis/classes/private_access_of_intersection_normalizing_to_enclosing_class_instance.luau
 accepted
@@ -287141,10 +286680,6 @@ name 7:13 7:19
 name 7:22 7:27
 name 7:8 7:12
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 3:6 3:11
-lint UnknownGlobal 19:10 19:15
-lint UnknownGlobal 20:28 20:33
-lint UnknownGlobal 21:35 21:40
 end
 input golden/analysis/classes/private_access_of_nested_class_outside_inner.luau
 accepted
@@ -287391,9 +286926,6 @@ name 9:21 9:25
 name 9:27 9:32
 name 9:34 9:39
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 16:0 16:5
-lint UnknownGlobal 16:17 16:22
 end
 input golden/analysis/classes/private_access_of_nonexistent_field_outside_method_body_is_an_error.luau
 accepted
@@ -287536,10 +287068,6 @@ name 9:20 9:24
 name 9:26 9:31
 name 9:33 9:39
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 6:15 6:20
-lint UnknownGlobal 14:10 14:15
-lint UnknownGlobal 17:11 17:16
 end
 input golden/analysis/classes/private_access_of_outer_class_from_nested_class.luau
 accepted
@@ -287860,10 +287388,6 @@ name 6:20 6:25
 name 9:21 9:27
 name 9:31 9:36
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 10:15 10:20
-lint UnknownGlobal 26:37 26:42
-lint UnknownGlobal 35:14 35:19
 end
 input golden/analysis/classes/private_access_of_shadowed_base_field_on_derived_instance_in_base_method.luau
 accepted
@@ -288127,10 +287651,6 @@ name 6:8 6:12
 name 9:13 9:20
 name 9:21 9:25
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 10:36 10:40
-lint UnknownGlobal 14:16 14:20
-lint UnknownGlobal 31:0 31:4
 end
 input golden/analysis/classes/private_access_of_table_field_inside_method_is_an_error.luau
 accepted
@@ -288269,9 +287789,6 @@ name 8:18 8:22
 name 9:14 9:15
 name 9:20 9:22
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 7:6 7:12
-lint UnknownGlobal 18:0 18:6
-lint UnknownGlobal 19:0 19:6
 end
 input golden/analysis/classes/private_access_of_undefined_name_on_any_is_an_error.luau
 accepted
@@ -288396,7 +287913,6 @@ name 7:19 7:22
 name 9:13 9:19
 name 9:20 9:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 6:6 6:11
 end
 input golden/analysis/classes/private_access_of_value_not_known_to_be_enclosing_class_instance.luau
 accepted
@@ -288658,11 +288174,6 @@ name 9:13 9:27
 name 9:28 9:32
 name 9:34 9:39
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 22:10 22:15
-lint UnknownGlobal 23:6 23:11
-lint UnknownGlobal 24:6 24:11
-lint UnknownGlobal 25:6 25:11
 end
 input golden/analysis/classes/private_access_on_any_of_enclosing_class_private_name.luau
 accepted
@@ -288749,8 +288260,6 @@ name 7:20 7:24
 name 8:13 8:18
 name 8:8 8:12
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 4:6 4:11
-lint UnknownGlobal 16:0 16:5
 end
 input golden/analysis/classes/private_access_on_refined_instance.luau
 accepted
@@ -288923,9 +288432,6 @@ name 9:20 9:24
 name 9:26 9:31
 name 9:35 9:41
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:12
-lint UnknownGlobal 6:6 6:11
-lint UnknownGlobal 19:34 19:40
 end
 input golden/analysis/classes/private_access_on_table_does_not_infer_public_field_type.luau
 accepted
@@ -289056,7 +288562,6 @@ name 8:42 8:48
 name 9:15 9:16
 name 9:17 9:19
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:12
 end
 input golden/analysis/classes/private_access_on_unannotated_value_does_not_extend_its_type.luau
 accepted
@@ -289189,9 +288694,6 @@ name 9:13 9:20
 name 9:21 9:25
 name 9:27 9:32
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 15:10 15:15
-lint UnknownGlobal 15:27 15:32
 end
 input golden/analysis/classes/private_access_outside_method_body_is_an_error.luau
 accepted
@@ -289311,10 +288813,6 @@ name 9:20 9:24
 name 9:26 9:27
 name 9:29 9:35
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 6:15 6:20
-lint UnknownGlobal 14:10 14:15
-lint UnknownGlobal 16:16 16:21
 end
 input golden/analysis/classes/private_access_result_is_not_reused_for_public_access.luau
 accepted
@@ -289455,8 +288953,6 @@ name 8:13 8:19
 name 8:22 8:27
 name 8:8 8:12
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 4:6 4:11
-lint UnknownGlobal 22:32 22:37
 end
 input golden/analysis/classes/private_field_access_flows_into_inferred_return_type.luau
 accepted
@@ -289572,8 +289068,6 @@ name 6:8 6:12
 name 9:13 9:18
 name 9:19 9:23
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 14:10 14:15
 end
 input golden/analysis/classes/private_field_read_on_other_instance_has_declared_type.luau
 accepted
@@ -289669,7 +289163,6 @@ name 9:21 9:25
 name 9:27 9:32
 name 9:34 9:39
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
 end
 input golden/analysis/classes/private_field_read_on_self_has_declared_type.luau
 accepted
@@ -289790,7 +289283,6 @@ name 9:17 9:28
 name 9:36 9:40
 name 9:41 9:47
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
 end
 input golden/analysis/classes/private_method_call_on_self_has_declared_return_type.luau
 accepted
@@ -289912,7 +289404,6 @@ name 9:20 9:24
 name 9:26 9:31
 name 9:33 9:39
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
 end
 input golden/analysis/classes/private_method_read_from_class_object_has_function_type.luau
 accepted
@@ -290092,8 +289583,6 @@ name 9:34 9:41
 name 9:43 9:49
 name 9:52 9:57
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
-lint UnknownGlobal 10:15 10:20
 end
 input golden/analysis/classes/private_method_write_on_derived_instance_inside_base_method.luau
 accepted
@@ -290293,9 +289782,6 @@ name 9:29 9:36
 name 9:37 9:41
 name 9:44 9:50
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 8:36 8:40
-lint UnknownGlobal 28:1 28:5
 end
 input golden/analysis/classes/private_methods_do_not_affect_default_constructor.luau
 accepted
@@ -290422,12 +289908,6 @@ name 8:14 8:20
 name 9:21 9:23
 name 9:24 9:28
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:17
-lint UnknownGlobal 7:6 7:16
-lint UnknownGlobal 12:11 12:22
-lint UnknownGlobal 13:11 13:21
-lint UnknownGlobal 14:11 14:22
-lint UnknownGlobal 15:11 15:21
 end
 input golden/analysis/classes/private_prop_assignment_of_wrong_type_is_an_error.luau
 accepted
@@ -290656,9 +290136,6 @@ name 8:13 8:21
 name 8:24 8:31
 name 8:8 8:12
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:13
-lint UnknownGlobal 23:10 23:17
-lint UnknownGlobal 25:8 25:15
 end
 input golden/analysis/classes/private_prop_assignment_of_wrong_type_through_optional_receiver.luau
 accepted
@@ -290752,7 +290229,6 @@ name 6:8 6:12
 name 9:13 9:18
 name 9:19 9:23
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:11
 end
 input golden/analysis/classes/private_static_method_call_has_declared_return_type.luau
 accepted
@@ -290885,8 +290361,6 @@ name 9:20 9:24
 name 9:26 9:27
 name 9:29 9:35
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:9
-lint UnknownGlobal 6:15 6:18
 end
 input golden/analysis/classes/read_self_before_super_constructor_is_an_error.luau
 accepted
@@ -290993,10 +290467,6 @@ name 8:6 8:13
 name 9:13 9:19
 name 9:20 9:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 8:6 8:13
-lint UnknownGlobal 8:22 8:26
-lint UnknownGlobal 11:8 11:12
 end
 input golden/analysis/classes/sqrt_cyclically_inherits_sqrt.luau
 accepted
@@ -291015,8 +290485,6 @@ binding global 2:19 2:23
 name 2:19 2:23
 name 2:6 2:10
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:10
-lint UnknownGlobal 2:19 2:23
 end
 input golden/analysis/classes/subclass_instance_is_subtype_of_superclass.luau
 accepted
@@ -291092,10 +290560,6 @@ name 6:6 6:9
 name 7:13 7:19
 name 7:20 7:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:17
-lint UnknownGlobal 6:6 6:9
-lint UnknownGlobal 6:18 6:24
-lint UnknownGlobal 10:10 10:13
 lint LocalUnused 11:6 11:7
 end
 input golden/analysis/classes/superclass_instance_is_not_subtype_of_subclass.luau
@@ -291172,10 +290636,6 @@ name 6:6 6:9
 name 7:13 7:19
 name 7:20 7:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:17
-lint UnknownGlobal 6:6 6:9
-lint UnknownGlobal 6:18 6:24
-lint UnknownGlobal 10:10 10:16
 lint LocalUnused 11:6 11:7
 end
 input golden/analysis/classes/write_self_before_super_constructor_is_an_error.luau
@@ -291275,10 +290735,6 @@ name 8:6 8:13
 name 9:13 9:19
 name 9:20 9:24
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:11 2:15
-lint UnknownGlobal 8:6 8:13
-lint UnknownGlobal 8:22 8:26
-lint UnknownGlobal 11:8 11:12
 end
 input golden/analysis/classes/write_to_private_method_is_an_error.luau
 accepted
@@ -291353,8 +290809,6 @@ name 7:15 7:22
 name 7:34 7:38
 name 7:8 7:14
 lint CommentDirective 0:0 0:89
-lint UnknownGlobal 2:6 2:12
-lint UnknownGlobal 7:8 7:14
 end
 input golden/analysis/functions/function_decl_non_self_sealed_overwrite.luau
 accepted
@@ -292570,7 +292024,6 @@ name 1:17 1:18
 name 1:20 1:21
 name 1:4 1:16
 lint CommentDirective 0:0 0:47
-lint UnknownGlobal 1:20 1:21
 end
 input golden/analysis/fuzzer/setmetatable_with_only_call_arg.luau
 accepted
@@ -295435,7 +294888,6 @@ name 8:47 8:48
 name 8:51 8:52
 name 9:11 9:12
 name 9:13 9:18
-lint UnknownGlobal 16:27 16:39
 end
 input golden/analysis/generics/generic_identity.luau
 accepted
@@ -298046,7 +297498,6 @@ name 5:4 5:9
 name 7:0 7:5
 name 7:6 7:7
 lint LocalShadow 1:12 1:13
-lint UnknownGlobal 7:6 7:7
 end
 input golden/analysis/refinements/while_local_narrows_to_truthy.luau
 accepted
@@ -319411,8 +318862,6 @@ name 8:21 8:26
 name 8:28 8:34
 name 8:39 8:42
 name 9:11 9:16
-lint UnknownGlobal 5:11 5:16
-lint UnknownGlobal 5:27 5:32
 end
 input golden/analysis/user-defined-type-functions/error_handling_pcall.luau
 accepted
@@ -319615,10 +319064,6 @@ name 9:15 9:20
 name 9:21 9:32
 name 9:34 9:39
 name 9:4 9:10
-lint UnknownGlobal 9:21 9:32
-lint UnknownGlobal 10:22 10:33
-lint UnknownGlobal 13:11 13:16
-lint UnknownGlobal 13:32 13:37
 end
 input golden/analysis/user-defined-type-functions/function_methods.luau
 accepted
@@ -319894,12 +319339,6 @@ name 9:16 9:21
 name 9:22 9:28
 name 9:29 9:39
 name 9:41 9:50
-lint UnknownGlobal 1:18 1:23
-lint UnknownGlobal 2:26 2:31
-lint UnknownGlobal 2:40 2:45
-lint UnknownGlobal 3:26 3:31
-lint UnknownGlobal 12:15 12:20
-lint UnknownGlobal 14:11 14:16
 end
 input golden/analysis/user-defined-type-functions/intersection_methods.luau
 accepted
@@ -320267,19 +319706,6 @@ name 9:18 9:23
 name 9:24 9:38
 name 9:39 9:44
 name 9:46 9:52
-lint UnknownGlobal 1:18 1:23
-lint UnknownGlobal 2:22 2:27
-lint UnknownGlobal 2:50 2:55
-lint UnknownGlobal 3:22 3:27
-lint UnknownGlobal 3:49 3:54
-lint UnknownGlobal 5:19 5:24
-lint UnknownGlobal 6:23 6:28
-lint UnknownGlobal 6:51 6:56
-lint UnknownGlobal 7:23 7:28
-lint UnknownGlobal 7:50 7:55
-lint UnknownGlobal 9:18 9:23
-lint UnknownGlobal 15:15 15:20
-lint UnknownGlobal 17:11 17:16
 end
 input golden/analysis/user-defined-type-functions/issubtypeof_errors.luau
 accepted
@@ -320695,7 +320121,6 @@ name 8:33 8:34
 name 8:36 8:42
 name 8:45 8:51
 name 8:5 8:23
-lint UnknownGlobal 1:11 1:16
 end
 input golden/analysis/user-defined-type-functions/negation.luau
 accepted
@@ -320749,7 +320174,6 @@ name 1:17 1:27
 name 1:28 1:30
 name 4:6 4:7
 name 4:9 4:15
-lint UnknownGlobal 1:11 1:16
 lint LocalUnused 4:6 4:7
 end
 input golden/analysis/user-defined-type-functions/no_globals_in_type_funs.luau
@@ -320886,8 +320310,6 @@ name 4:21 4:26
 name 4:28 4:42
 name 4:47 4:52
 name 5:11 5:16
-lint UnknownGlobal 1:11 1:16
-lint UnknownGlobal 1:26 1:31
 end
 input golden/analysis/user-defined-type-functions/optionify.luau
 accepted
@@ -321078,8 +320500,6 @@ name 5:64 5:69
 name 5:70 5:79
 name 5:8 5:17
 name 7:11 7:20
-lint UnknownGlobal 5:35 5:40
-lint UnknownGlobal 5:64 5:69
 end
 input golden/analysis/user-defined-type-functions/oss_2599_generic_unbox.luau
 accepted
@@ -321586,12 +321006,6 @@ name 8:14 8:23
 name 9:10 9:15
 name 9:18 9:23
 name 9:24 9:30
-lint UnknownGlobal 1:18 1:23
-lint UnknownGlobal 5:11 5:16
-lint UnknownGlobal 9:18 9:23
-lint UnknownGlobal 13:11 13:16
-lint UnknownGlobal 17:18 17:23
-lint UnknownGlobal 21:11 21:16
 end
 input golden/analysis/user-defined-type-functions/table_methods.luau
 accepted
@@ -321970,19 +321384,6 @@ name 9:10 9:21
 name 9:22 9:27
 name 9:28 9:37
 name 9:4 9:9
-lint UnknownGlobal 2:16 2:21
-lint UnknownGlobal 3:21 3:26
-lint UnknownGlobal 4:22 4:27
-lint UnknownGlobal 6:18 6:23
-lint UnknownGlobal 7:22 7:27
-lint UnknownGlobal 7:49 7:54
-lint UnknownGlobal 8:22 8:27
-lint UnknownGlobal 8:49 8:54
-lint UnknownGlobal 9:22 9:27
-lint UnknownGlobal 11:19 11:24
-lint UnknownGlobal 17:26 17:31
-lint UnknownGlobal 17:41 17:46
-lint UnknownGlobal 20:11 20:16
 end
 input golden/analysis/user-defined-type-functions/type_alias_call.luau
 accepted
@@ -322115,7 +321516,6 @@ name 7:6 7:12
 name 9:0 9:6
 name 9:24 9:30
 name 9:7 9:12
-lint UnknownGlobal 3:11 3:19
 end
 input golden/analysis/user-defined-type-functions/type_alias_reduction.luau
 accepted
@@ -322239,7 +321639,6 @@ name 7:6 7:12
 name 9:0 9:6
 name 9:22 9:28
 name 9:7 9:12
-lint UnknownGlobal 3:11 3:19
 end
 input golden/analysis/user-defined-type-functions/typecheck_failure.luau
 accepted
@@ -322272,7 +321671,6 @@ binding global 1:11 1:16
 name 0:14 0:21
 name 1:11 1:16
 name 1:17 1:26
-lint UnknownGlobal 1:11 1:16
 end
 input golden/analysis/user-defined-type-functions/udtf_no_shared_state.luau
 accepted
@@ -322442,8 +321840,6 @@ name 2:8 2:12
 name 4:8 4:12
 name 7:11 7:15
 lint GlobalUsedAsLocal 1:11 1:15
-lint UnknownGlobal 11:11 11:16
-lint UnknownGlobal 11:55 11:58
 end
 input golden/analysis/user-defined-type-functions/union_methods.luau
 accepted
@@ -322642,12 +322038,6 @@ name 7:35 7:41
 name 7:42 7:52
 name 9:11 9:16
 name 9:17 9:23
-lint UnknownGlobal 1:18 1:23
-lint UnknownGlobal 1:32 1:37
-lint UnknownGlobal 1:46 1:51
-lint UnknownGlobal 1:60 1:65
-lint UnknownGlobal 7:15 7:20
-lint UnknownGlobal 9:11 9:16
 end
 input golden/analysis/user-defined-type-functions/user_error.luau
 accepted
@@ -322882,8 +322272,6 @@ name 8:13 8:14
 name 8:7 8:12
 lint CommentDirective 0:0 0:12
 lint CommentDirective 1:0 1:89
-lint UnknownGlobal 3:6 3:11
-lint UnknownGlobal 7:14 7:19
 end
 input golden/meta/multifile/helper.luau
 accepted
@@ -325494,8 +324882,6 @@ name 8:13 8:16
 name 8:25 8:31
 name 9:11 9:16
 name 9:18 9:24
-lint UnknownGlobal 0:11 0:17
-lint UnknownGlobal 8:25 8:31
 end
 input require/without_config/export_keyword/export_class_multi_level.luau
 accepted
@@ -332775,7 +332161,6 @@ name 0:6 0:12
 name 1:0 1:6
 name 1:8 1:14
 name 2:7 2:13
-lint UnknownGlobal 0:15 0:27
 end
 input require/without_config/types/boolean.luau
 accepted
