@@ -7,9 +7,40 @@ const SOURCES: string = $REFERENCE | path join sources
 const UPSTREAM: string = $ROOT | path join vendor luau tests
 const SNIPPET: string = '(?s)R"(?<delimiter>[A-Za-z_]*)\((?<body>.*?)\)\k<delimiter>"'
 
+def --env developer []: nothing -> nothing {
+    if $nu.os-info.name != windows {
+        return
+    }
+
+    let installer: path = $env | get 'ProgramFiles(x86)' | path join 'Microsoft Visual Studio' Installer vswhere.exe
+
+    let tools: string = (
+        ^$installer -latest -products '*' -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+        | str trim
+    )
+
+    assert ($tools | is-not-empty) "Visual Studio C++ build tools are not installed"
+
+    cmd /d /c ($tools | path join VC Auxiliary Build vcvars64.bat) >nul '&&' set
+    | lines
+    | parse '{name}={value}'
+    | where name not-in [PWD FILE_PWD CURRENT_FILE]
+    | transpose --header-row --as-record
+    | load-env
+}
+
 def build []: nothing -> nothing {
-    cmake -S $ROOT -B $BUILD -DCMAKE_BUILD_TYPE=Release
-    cmake --build $BUILD --config Release --target oracle
+    developer
+
+    let compilers: record<C: string, CXX: string> = if $nu.os-info.name == windows {
+        let compiler: string = (clang -print-prog-name=clang-cl | str trim) + .exe
+        {C: $compiler, CXX: $compiler}
+    } else {
+        {C: clang, CXX: clang++}
+    }
+
+    cmake -S $ROOT -B $BUILD -G Ninja -DCMAKE_BUILD_TYPE=Release $"-DCMAKE_C_COMPILER=($compilers.C)" $"-DCMAKE_CXX_COMPILER=($compilers.CXX)"
+    cmake --build $BUILD --target oracle
 }
 
 def files []: nothing -> list<record<name: string, mode: string>> {
