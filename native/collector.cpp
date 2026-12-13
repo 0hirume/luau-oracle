@@ -3,78 +3,76 @@
 #include "format.hpp"
 
 #include <cstring>
+#include <unordered_map>
 
 namespace oracle {
     namespace {
-        const char *kind(Luau::AstNode *node) {
-#define KIND(Type)                                                                                                     \
-    if (node->is<Luau::Type>()) {                                                                                      \
-        return #Type;                                                                                                  \
-    }
+        const char *kind(const Luau::AstNode *node) {
+            static const std::unordered_map<int, const char *> kinds{
+                {Luau::AstAttr::ClassIndex(), "AstAttr"},
+                {Luau::AstExprBinary::ClassIndex(), "AstExprBinary"},
+                {Luau::AstExprCall::ClassIndex(), "AstExprCall"},
+                {Luau::AstExprConstantBool::ClassIndex(), "AstExprConstantBool"},
+                {Luau::AstExprConstantNil::ClassIndex(), "AstExprConstantNil"},
+                {Luau::AstExprConstantNumber::ClassIndex(), "AstExprConstantNumber"},
+                {Luau::AstExprConstantString::ClassIndex(), "AstExprConstantString"},
+                {Luau::AstExprError::ClassIndex(), "AstExprError"},
+                {Luau::AstExprFunction::ClassIndex(), "AstExprFunction"},
+                {Luau::AstExprGlobal::ClassIndex(), "AstExprGlobal"},
+                {Luau::AstExprGroup::ClassIndex(), "AstExprGroup"},
+                {Luau::AstExprIfElse::ClassIndex(), "AstExprIfElse"},
+                {Luau::AstExprIndexExpr::ClassIndex(), "AstExprIndexExpr"},
+                {Luau::AstExprIndexName::ClassIndex(), "AstExprIndexName"},
+                {Luau::AstExprInstantiate::ClassIndex(), "AstExprInstantiate"},
+                {Luau::AstExprInterpString::ClassIndex(), "AstExprInterpString"},
+                {Luau::AstExprLocal::ClassIndex(), "AstExprLocal"},
+                {Luau::AstExprTable::ClassIndex(), "AstExprTable"},
+                {Luau::AstExprTypeAssertion::ClassIndex(), "AstExprTypeAssertion"},
+                {Luau::AstExprUnary::ClassIndex(), "AstExprUnary"},
+                {Luau::AstExprVarargs::ClassIndex(), "AstExprVarargs"},
+                {Luau::AstGenericType::ClassIndex(), "AstGenericType"},
+                {Luau::AstGenericTypePack::ClassIndex(), "AstGenericTypePack"},
+                {Luau::AstStatAssign::ClassIndex(), "AstStatAssign"},
+                {Luau::AstStatBlock::ClassIndex(), "AstStatBlock"},
+                {Luau::AstStatBreak::ClassIndex(), "AstStatBreak"},
+                {Luau::AstStatClass::ClassIndex(), "AstStatClass"},
+                {Luau::AstStatCompoundAssign::ClassIndex(), "AstStatCompoundAssign"},
+                {Luau::AstStatContinue::ClassIndex(), "AstStatContinue"},
+                {Luau::AstStatDeclareExternType::ClassIndex(), "AstStatDeclareExternType"},
+                {Luau::AstStatDeclareFunction::ClassIndex(), "AstStatDeclareFunction"},
+                {Luau::AstStatDeclareGlobal::ClassIndex(), "AstStatDeclareGlobal"},
+                {Luau::AstStatError::ClassIndex(), "AstStatError"},
+                {Luau::AstStatExpr::ClassIndex(), "AstStatExpr"},
+                {Luau::AstStatFor::ClassIndex(), "AstStatFor"},
+                {Luau::AstStatForIn::ClassIndex(), "AstStatForIn"},
+                {Luau::AstStatFunction::ClassIndex(), "AstStatFunction"},
+                {Luau::AstStatIf::ClassIndex(), "AstStatIf"},
+                {Luau::AstStatLocal::ClassIndex(), "AstStatLocal"},
+                {Luau::AstStatLocalFunction::ClassIndex(), "AstStatLocalFunction"},
+                {Luau::AstStatRepeat::ClassIndex(), "AstStatRepeat"},
+                {Luau::AstStatReturn::ClassIndex(), "AstStatReturn"},
+                {Luau::AstStatTypeAlias::ClassIndex(), "AstStatTypeAlias"},
+                {Luau::AstStatTypeFunction::ClassIndex(), "AstStatTypeFunction"},
+                {Luau::AstStatWhile::ClassIndex(), "AstStatWhile"},
+                {Luau::AstTypeError::ClassIndex(), "AstTypeError"},
+                {Luau::AstTypeFunction::ClassIndex(), "AstTypeFunction"},
+                {Luau::AstTypeGroup::ClassIndex(), "AstTypeGroup"},
+                {Luau::AstTypeIntersection::ClassIndex(), "AstTypeIntersection"},
+                {Luau::AstTypeOptional::ClassIndex(), "AstTypeOptional"},
+                {Luau::AstTypePackExplicit::ClassIndex(), "AstTypePackExplicit"},
+                {Luau::AstTypePackGeneric::ClassIndex(), "AstTypePackGeneric"},
+                {Luau::AstTypePackVariadic::ClassIndex(), "AstTypePackVariadic"},
+                {Luau::AstTypeReference::ClassIndex(), "AstTypeReference"},
+                {Luau::AstTypeSingletonBool::ClassIndex(), "AstTypeSingletonBool"},
+                {Luau::AstTypeSingletonString::ClassIndex(), "AstTypeSingletonString"},
+                {Luau::AstTypeTable::ClassIndex(), "AstTypeTable"},
+                {Luau::AstTypeTypeof::ClassIndex(), "AstTypeTypeof"},
+                {Luau::AstTypeUnion::ClassIndex(), "AstTypeUnion"},
+            };
 
-            KIND(AstAttr)
-            KIND(AstExprBinary)
-            KIND(AstExprCall)
-            KIND(AstExprConstantBool)
-            KIND(AstExprConstantNil)
-            KIND(AstExprConstantNumber)
-            KIND(AstExprConstantString)
-            KIND(AstExprError)
-            KIND(AstExprFunction)
-            KIND(AstExprGlobal)
-            KIND(AstExprGroup)
-            KIND(AstExprIfElse)
-            KIND(AstExprIndexExpr)
-            KIND(AstExprIndexName)
-            KIND(AstExprInstantiate)
-            KIND(AstExprInterpString)
-            KIND(AstExprLocal)
-            KIND(AstExprTable)
-            KIND(AstExprTypeAssertion)
-            KIND(AstExprUnary)
-            KIND(AstExprVarargs)
-            KIND(AstGenericType)
-            KIND(AstGenericTypePack)
-            KIND(AstStatAssign)
-            KIND(AstStatBlock)
-            KIND(AstStatBreak)
-            KIND(AstStatClass)
-            KIND(AstStatCompoundAssign)
-            KIND(AstStatContinue)
-            KIND(AstStatDeclareExternType)
-            KIND(AstStatDeclareFunction)
-            KIND(AstStatDeclareGlobal)
-            KIND(AstStatError)
-            KIND(AstStatExpr)
-            KIND(AstStatFor)
-            KIND(AstStatForIn)
-            KIND(AstStatFunction)
-            KIND(AstStatIf)
-            KIND(AstStatLocal)
-            KIND(AstStatLocalFunction)
-            KIND(AstStatRepeat)
-            KIND(AstStatReturn)
-            KIND(AstStatTypeAlias)
-            KIND(AstStatTypeFunction)
-            KIND(AstStatWhile)
-            KIND(AstTypeError)
-            KIND(AstTypeFunction)
-            KIND(AstTypeGroup)
-            KIND(AstTypeIntersection)
-            KIND(AstTypeOptional)
-            KIND(AstTypePackExplicit)
-            KIND(AstTypePackGeneric)
-            KIND(AstTypePackVariadic)
-            KIND(AstTypeReference)
-            KIND(AstTypeSingletonBool)
-            KIND(AstTypeSingletonString)
-            KIND(AstTypeTable)
-            KIND(AstTypeTypeof)
-            KIND(AstTypeUnion)
+            const auto found = kinds.find(node->classIndex);
 
-#undef KIND
-
-            return "AstUnknown";
+            return found == kinds.end() ? "AstUnknown" : found->second;
         }
     }
 
