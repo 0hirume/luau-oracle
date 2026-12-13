@@ -1,0 +1,1 @@
+ if math.abs(raySlope) < .01 then return 0 end 

@@ -1,0 +1,7 @@
+
+DUPCLOSURE R0 K0 ['caller']
+DUPCLOSURE R1 K1 ['callback']
+GETIMPORT R2 3 [print]
+LOADN R3 6
+CALL R2 1 0
+RETURN R0 0

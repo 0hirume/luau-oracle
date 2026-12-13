@@ -1,0 +1,9 @@
+
+R0: number [argument]
+R1: number from 0 to 4
+MOVE R1 R0
+JUMPIFNOT R1 L0
+ADD R2 R1 R1
+RETURN R2 1
+L0: LOADN R1 0
+RETURN R1 1

@@ -1,0 +1,1 @@
+ local s="\a\b\f\n\r\t\v\'\"\\" 

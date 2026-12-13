@@ -1,0 +1,1 @@
+Expected this to be 'number', but got 'setmetatable<{ a: number }, { ma: boolean }>'

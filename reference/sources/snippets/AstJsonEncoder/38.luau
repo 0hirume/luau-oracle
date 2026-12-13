@@ -1,0 +1,1 @@
+{"type":"AstStatWhile","location":"0,0 - 0,24","condition":{"type":"AstExprGlobal","location":"0,16 - 0,17","global":"y"},"body":{"type":"AstStatBlock","location":"0,20 - 0,21","hasEnd":true,"body":[]},"hasDo":true,"conditionLocal":{"luauType":null,"name":"x","isConst":true,"type":"AstLocal","location":"0,12 - 0,13"}}

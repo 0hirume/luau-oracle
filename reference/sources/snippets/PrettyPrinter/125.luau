@@ -1,0 +1,1 @@
+ type Foo<X   = string, Z... = ...any> = string 

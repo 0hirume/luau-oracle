@@ -1,0 +1,5 @@
+
+local function setxy(a: Point)
+    a.x = 3
+    a.y = 4
+end

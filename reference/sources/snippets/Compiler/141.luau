@@ -1,0 +1,3 @@
+
+LOADK R0 K0 [3, 6, 11, 5]
+RETURN R0 1

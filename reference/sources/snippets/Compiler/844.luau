@@ -1,0 +1,9 @@
+
+GETGLOBAL R1 K0 ['print']
+LOADK R2 K1 ['Point(x = %*, y = %*)']
+GETTABLEKS R4 R0 K2 ['x']
+GETTABLEKS R5 R0 K3 ['y']
+NAMECALL R2 R2 K4 ['format']
+CALL R2 3 1
+CALLFB R1 1 0 [0]
+RETURN R0 0

@@ -1,0 +1,1 @@
+__init must have at least one parameter.

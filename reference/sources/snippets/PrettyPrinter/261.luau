@@ -1,0 +1,1 @@
+ type a = "hello world" 

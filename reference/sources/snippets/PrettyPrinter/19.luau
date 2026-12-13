@@ -1,0 +1,1 @@
+while const item = next() do process(item) end

@@ -1,0 +1,1 @@
+Table type '{ ["\n"]: number }' not compatible with type '{ ["<>"]: number }' because the former is missing field '<>'

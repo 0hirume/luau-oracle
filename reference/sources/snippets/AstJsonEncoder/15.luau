@@ -1,0 +1,1 @@
+{"type":"AstExprGlobal","location":"0,0 - 0,0","global":"print"}

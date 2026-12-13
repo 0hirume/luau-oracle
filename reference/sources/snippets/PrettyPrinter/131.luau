@@ -1,0 +1,1 @@
+ local t={['foo']='bar',quux=42} 

@@ -1,0 +1,21 @@
+
+local 0 (i): reg 3, start pc 8 line 3, end pc 54547 line 20002
+local 1 (sum): reg 0, start pc 2 line 2, end pc 54551 line 20004
+R3: number from 2 to 54548
+R0: number from 1 to 54552
+LOADN R0 0
+LOADN R3 1
+LOADN R1 3
+LOADN R2 1
+JUMP L1
+L0: JUMPX L14545
+L1: FORNPREP R1 L0
+L2: ADD R0 R0 R3
+LOADK R4 K0 [150000]
+JUMP L4
+L3: JUMPX L14545
+L4: JUMPIFLT R4 R0 L3
+ADD R0 R0 R3
+LOADK R4 K0 [150000]
+JUMP L6
+L5: JUMPX L14545

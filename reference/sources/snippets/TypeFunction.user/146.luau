@@ -1,0 +1,1 @@
+{ a: (string, "x" | "y") -> number, b: string }

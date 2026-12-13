@@ -1,0 +1,3 @@
+
+GETIMPORT R0 1 [a]
+RETURN R0 1

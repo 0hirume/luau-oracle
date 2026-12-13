@@ -1,0 +1,21 @@
+
+GETIMPORT R0 1 [print]
+CALL R0 0 0
+GETIMPORT R0 3 [Game.print]
+CALL R0 0 0
+GETIMPORT R0 5 [Workspace.print]
+CALL R0 0 0
+GETIMPORT R0 7 [_G]
+GETTABLEKS R0 R0 K0 ['print']
+CALL R0 0 0
+GETIMPORT R0 9 [game.print]
+CALL R0 0 0
+GETIMPORT R0 11 [plugin.print]
+CALL R0 0 0
+GETIMPORT R0 13 [script.print]
+CALL R0 0 0
+GETIMPORT R0 15 [shared.print]
+CALL R0 0 0
+GETIMPORT R0 17 [workspace.print]
+CALL R0 0 0
+RETURN R0 0

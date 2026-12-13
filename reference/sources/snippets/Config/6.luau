@@ -1,0 +1,1 @@
+{"lint": {"LocalShadow": true, "*": false}}

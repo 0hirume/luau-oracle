@@ -1,0 +1,1 @@
+while local item = next() do process(item) end

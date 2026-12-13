@@ -1,0 +1,8 @@
+
+bb_0:
+   STORE_DOUBLE R0, 2
+   STORE_DOUBLE R0, nan
+   STORE_DOUBLE R0, 2
+   STORE_DOUBLE R0, nan
+   RETURN 0u
+

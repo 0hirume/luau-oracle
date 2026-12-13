@@ -1,0 +1,3 @@
+
+local x = ...
+return if x then 1 elseif local b = x then b elseif x then 3 else 0

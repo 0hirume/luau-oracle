@@ -1,0 +1,3 @@
+
+local x = ...
+return if local a = x then a elseif local b = x then b elseif const c = x then c else nil

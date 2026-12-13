@@ -1,0 +1,6 @@
+
+bb_0:
+   ADJUST_STACK_TO_REG R1, 1i
+   STORE_SPLIT_TVALUE R1, tnumber, 1
+   RETURN R1, 1i
+

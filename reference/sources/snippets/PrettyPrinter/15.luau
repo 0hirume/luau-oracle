@@ -1,0 +1,1 @@
+if ready then start() elseif local hit = raycast() then use(hit) end

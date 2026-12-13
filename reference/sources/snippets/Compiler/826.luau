@@ -1,0 +1,3 @@
+
+LOADK R0 K0 ['a']
+RETURN R0 1

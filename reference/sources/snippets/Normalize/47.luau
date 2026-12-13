@@ -1,0 +1,3 @@
+
+        number & Not<Not<any>>
+    

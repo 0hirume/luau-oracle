@@ -1,0 +1,3 @@
+
+        local a: A<number>
+    

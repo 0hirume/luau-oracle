@@ -1,0 +1,1 @@
+Expected this to be 'number', but got 'X & Y & Z'; none of the intersection parts are compatible

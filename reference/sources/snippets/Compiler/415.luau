@@ -1,0 +1,4 @@
+
+LOADK R0 K0 [1, 1, 1]
+LOADK R1 K1 [0, 0, 0]
+RETURN R0 2

@@ -1,0 +1,3 @@
+
+DUPCLOSURE R0 K0 ['foo']
+RETURN R0 0

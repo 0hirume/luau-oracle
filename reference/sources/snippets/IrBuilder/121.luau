@@ -1,0 +1,9 @@
+
+bb_0:
+   %0 = LOAD_POINTER R0
+   STORE_POINTER R1, %0
+   STORE_TAG R1, tstring
+   STORE_POINTER R2, %0
+   STORE_TAG R2, tstring
+   RETURN R1, 1i
+

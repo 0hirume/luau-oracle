@@ -1,0 +1,1 @@
+local y = if const item = map[key] then item else none

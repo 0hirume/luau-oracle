@@ -1,0 +1,2 @@
+
+require(script.A).

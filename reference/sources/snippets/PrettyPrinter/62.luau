@@ -1,0 +1,1 @@
+ local p=function(o, m, g) return 77 end 

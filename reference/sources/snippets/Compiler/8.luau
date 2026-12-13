@@ -1,0 +1,6 @@
+
+GETIMPORT R0 2 [math.foo]
+GETIMPORT R1 4 [math.bar]
+CALL R1 0 -1
+CALL R0 -1 1
+RETURN R0 0

@@ -1,0 +1,3 @@
+
+SETTABLEKS R1 R0 K0 ['__tostring']
+RETURN R0 0

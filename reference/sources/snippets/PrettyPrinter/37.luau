@@ -1,0 +1,1 @@
+ local s= some_function() :: any+ something_else() :: number 

@@ -1,0 +1,1 @@
+type StringSet = { [string]: true }

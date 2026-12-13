@@ -1,0 +1,9 @@
+
+bb_0:
+   STORE_INT R0, 2i
+   %1 = LOAD_DOUBLE R0
+   STORE_DOUBLE R1, %1
+   %3 = LOAD_INT R1
+   STORE_INT R2, %3
+   RETURN 0u
+

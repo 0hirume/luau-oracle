@@ -1,0 +1,1 @@
+'fail' type function errored at runtime: fail:7: type.inner: cannot call inner method on non-negation type: `number` type

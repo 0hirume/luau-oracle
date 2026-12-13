@@ -1,0 +1,1 @@
+ local S='abcdef\n\f\a\020' 

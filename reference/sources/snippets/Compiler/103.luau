@@ -1,0 +1,4 @@
+
+GETIMPORT R1 2 [b]
+ORK R0 R1 K0 [true]
+RETURN R0 1

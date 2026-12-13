@@ -1,0 +1,1 @@
+Table type '{ path: string, type: "file" }' not compatible with type 'File' because the former is missing field 'name'

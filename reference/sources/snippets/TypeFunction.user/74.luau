@@ -1,0 +1,1 @@
+Redefinition of type 't0', previously defined at line 2

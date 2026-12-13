@@ -1,0 +1,1 @@
+if const item = map[key] then process(item) end

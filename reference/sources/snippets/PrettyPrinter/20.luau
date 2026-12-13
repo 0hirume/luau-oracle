@@ -1,0 +1,1 @@
+while const res : string = foo() do print(res) end

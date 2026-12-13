@@ -1,0 +1,1 @@
+ function p(o, m, g) return 77 end 

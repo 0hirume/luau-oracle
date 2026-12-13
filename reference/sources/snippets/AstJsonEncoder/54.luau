@@ -1,0 +1,1 @@
+type Action = { strings: "A" | "B" | "C", mixed: "This" | "That" | true }

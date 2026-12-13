@@ -1,0 +1,1 @@
+if local result = getValue() then use(result) end

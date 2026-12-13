@@ -1,0 +1,1 @@
+ local t={1, 2, 3, foo='bar', baz=99,[5.5]='five point five', 'end'} 

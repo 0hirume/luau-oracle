@@ -1,0 +1,1 @@
+<a, b...>((string) -> ("hello"?, b...), a) -> "hello"?

@@ -1,0 +1,1 @@
+ export   type function foo() end 

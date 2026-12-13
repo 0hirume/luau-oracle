@@ -1,0 +1,1 @@
+local y = if local result = getValue() then result else fallback

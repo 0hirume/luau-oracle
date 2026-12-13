@@ -1,0 +1,7 @@
+
+GETIMPORT R0 1 [select]
+LOADK R1 K2 ['#']
+GETIMPORT R2 4 [foo]
+CALL R2 0 -1
+CALL R0 -1 -1
+RETURN R0 -1

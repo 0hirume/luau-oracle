@@ -1,0 +1,1 @@
+while local res : string = foo() do print(res) end

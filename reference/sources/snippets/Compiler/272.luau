@@ -1,0 +1,31 @@
+
+R0: vector [argument]
+R1: mat3 [argument]
+R2: userdata [argument]
+U0: number
+R6: number from 1 to 10
+R3: vector from 0 to 34
+MUL R3 R0 R0
+LOADN R6 1
+LOADN R4 3
+LOADN R5 1
+FORNPREP R4 L1
+L0: GETIMPORT R7 1 [print]
+MOVE R8 R6
+CALLFB R7 1 0 [0]
+FORNLOOP R4 L0
+L1: GETIMPORT R4 1 [print]
+MUL R5 R0 R1
+CALLFB R4 1 0 [1]
+GETIMPORT R4 1 [print]
+MOVE R5 R2
+CALLFB R4 1 0 [2]
+GETIMPORT R4 1 [print]
+MOVE R5 R3
+CALLFB R4 1 0 [3]
+GETUPVAL R4 U0
+GETIMPORT R5 3 [a]
+ADD R4 R4 R5
+SETUPVAL R4 U0
+GETIMPORT R4 3 [a]
+RETURN R4 1

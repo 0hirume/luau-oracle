@@ -1,0 +1,3 @@
+
+LOADN R0 5
+RETURN R0 1

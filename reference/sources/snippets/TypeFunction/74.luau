@@ -1,0 +1,3 @@
+
+        type Identity = setmetatable<string, {}>
+    

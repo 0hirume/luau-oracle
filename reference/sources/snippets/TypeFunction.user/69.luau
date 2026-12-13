@@ -1,0 +1,1 @@
+'illegal' type function errored at runtime: illegal:3: this function is not supported in type functions

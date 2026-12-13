@@ -1,0 +1,5 @@
+
+GETUPVAL R0 U0
+LOADN R1 5
+SETTABLEKS R1 R0 K0 ['_tweakingTooltipFrame']
+RETURN R0 0

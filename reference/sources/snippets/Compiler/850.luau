@@ -1,0 +1,3 @@
+
+GETPRIVATEFIELD R1 R0 U0 0 [instance]
+RETURN R1 1

@@ -1,0 +1,1 @@
+ type Foo = (x:   string, y: number) -> () 

@@ -1,0 +1,1 @@
+__init's first parameter must be named 'self'.

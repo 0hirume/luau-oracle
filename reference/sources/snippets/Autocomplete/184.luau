@@ -1,0 +1,5 @@
+
+        declare y: {
+            x: number,
+        }
+    

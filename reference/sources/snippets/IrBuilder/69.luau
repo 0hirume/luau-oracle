@@ -1,0 +1,7 @@
+
+bb_0:
+   %0 = LOAD_DOUBLE R0
+   STORE_SPLIT_TVALUE R1, tnumber, %0
+   STORE_DOUBLE R2, %0
+   RETURN 0u
+

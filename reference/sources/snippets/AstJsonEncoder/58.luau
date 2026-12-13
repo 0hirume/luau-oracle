@@ -1,0 +1,1 @@
+type fun = (string, bool, named: number) -> ()

@@ -1,0 +1,5 @@
+
+            --!strict
+            local function () end
+            local function () end
+        

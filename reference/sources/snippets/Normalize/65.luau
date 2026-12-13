@@ -1,0 +1,1 @@
+{ read x: "hello" } & { read x: "world" }

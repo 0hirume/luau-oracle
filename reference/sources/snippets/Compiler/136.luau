@@ -1,0 +1,3 @@
+
+LOADK R0 K0 [-1, -2, -5]
+RETURN R0 1

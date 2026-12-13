@@ -1,0 +1,1 @@
+local y = if local res : string = foo() then res else bar

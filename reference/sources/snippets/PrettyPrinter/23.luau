@@ -1,0 +1,1 @@
+if cond then use() elseif local res : string = foo() then print(res) end

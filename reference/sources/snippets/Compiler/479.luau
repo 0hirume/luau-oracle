@@ -1,0 +1,6 @@
+
+DUPCLOSURE R0 K0 ['foo']
+GETIMPORT R2 3 [math.random]
+CALL R2 0 1
+MOVE R1 R2
+RETURN R1 1

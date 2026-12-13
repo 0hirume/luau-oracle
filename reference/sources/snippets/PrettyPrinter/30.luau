@@ -1,0 +1,1 @@
+local y = if ready then start elseif local hit = raycast() then hit else none

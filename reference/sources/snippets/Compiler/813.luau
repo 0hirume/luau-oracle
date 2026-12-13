@@ -1,0 +1,4 @@
+
+GETIMPORT R0 2 [b.test]
+LOADN R0 2
+RETURN R0 1

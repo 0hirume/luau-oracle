@@ -1,0 +1,1 @@
+if local xs : {number} = getList() then use(xs) end

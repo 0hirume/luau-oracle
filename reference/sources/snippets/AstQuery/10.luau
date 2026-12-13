@@ -1,0 +1,3 @@
+
+        Foo.new("asdf")
+    

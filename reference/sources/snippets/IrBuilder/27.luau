@@ -1,0 +1,6 @@
+
+bb_0:
+   %1 = LOAD_TVALUE R2
+   STORE_TVALUE R0, %1
+   RETURN 0u
+

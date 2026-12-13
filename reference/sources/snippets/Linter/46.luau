@@ -1,0 +1,3 @@
+
+--!nolint
+return foo

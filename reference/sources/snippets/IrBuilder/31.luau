@@ -1,0 +1,8 @@
+
+bb_0:
+   CHECK_SAFE_ENV
+   CHECK_GC
+   DO_LEN R1, R2
+   CHECK_SAFE_ENV
+   RETURN 0u
+

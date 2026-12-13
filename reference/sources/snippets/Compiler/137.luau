@@ -1,0 +1,7 @@
+
+LOADK R0 K0 [2, 4, 6]
+LOADK R1 K1 [2, 8, 24]
+LOADK R2 K2 [4, 8, 16]
+LOADK R4 K4 [1, 2, 3]
+MULK R3 R4 K3 [inf]
+RETURN R0 4

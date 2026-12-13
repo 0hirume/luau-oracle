@@ -1,0 +1,1 @@
+if local hit : Instance? = raycast() then use(hit) end

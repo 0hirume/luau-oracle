@@ -1,0 +1,8 @@
+
+bb_0:
+   STORE_INT R0, 0i
+   STORE_INT R1, 1i
+   STORE_INT R2, 1i
+   STORE_INT R3, 0i
+   RETURN R0, 4i
+

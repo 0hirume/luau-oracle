@@ -1,0 +1,4 @@
+
+        --!strict
+        local x = -"foo"
+    

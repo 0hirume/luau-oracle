@@ -1,0 +1,5 @@
+
+bb_0:
+   STORE_DOUBLE R0, 42
+   RETURN 0u
+

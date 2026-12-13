@@ -1,0 +1,1 @@
+local a = if true 1 else 2

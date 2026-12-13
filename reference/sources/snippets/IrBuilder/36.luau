@@ -1,0 +1,7 @@
+
+bb_0:
+   STORE_INT R0, 10i
+   STORE_DOUBLE R0, 0.5
+   STORE_INT R0, 10i
+   RETURN 0u
+

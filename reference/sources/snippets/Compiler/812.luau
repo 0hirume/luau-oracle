@@ -1,0 +1,3 @@
+
+GETIMPORT R0 2 [b.test]
+RETURN R0 0

@@ -1,0 +1,4 @@
+
+GETTABLEKS R1 R0 K0 ['__tostring']
+GETPRIVATEFIELD R2 R0 U0 0 [instance]
+RETURN R1 2

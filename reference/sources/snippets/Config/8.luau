@@ -1,0 +1,5 @@
+
+{
+    "lintErrors": true,
+    "typeErrors": false,
+}

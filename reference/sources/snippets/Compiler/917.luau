@@ -1,0 +1,4 @@
+
+DUPTABLE R0 2
+LOADK R1 K1 ['world']
+RETURN R1 1

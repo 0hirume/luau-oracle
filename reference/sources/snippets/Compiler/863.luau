@@ -1,0 +1,4 @@
+
+GETPRIVATEFIELD R1 R0 U0 0 [static] [namecall]
+CALL R1 1 -1
+RETURN R1 -1
