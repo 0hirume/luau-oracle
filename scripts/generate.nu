@@ -39,7 +39,7 @@ def build []: nothing -> nothing {
         {C: clang, CXX: clang++}
     }
 
-    cmake -S $ROOT -B $BUILD -G Ninja -DCMAKE_BUILD_TYPE=Release $"-DCMAKE_C_COMPILER=($compilers.C)" $"-DCMAKE_CXX_COMPILER=($compilers.CXX)"
+    cmake --fresh -S $ROOT -B $BUILD -G Ninja -DCMAKE_BUILD_TYPE=Release $"-DCMAKE_C_COMPILER=($compilers.C)" $"-DCMAKE_CXX_COMPILER=($compilers.CXX)"
     cmake --build $BUILD --target oracle
 }
 
