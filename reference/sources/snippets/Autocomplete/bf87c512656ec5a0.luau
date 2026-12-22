@@ -1,0 +1,1 @@
+local myLocal = 4; @1

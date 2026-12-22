@@ -1,0 +1,1 @@
+function abc(foo: string) end

@@ -1,0 +1,1 @@
+local a = nil    local b = 44    local c = 'lalala'    local d = true

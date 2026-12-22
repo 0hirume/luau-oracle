@@ -1,0 +1,1 @@
+while local x = y do end

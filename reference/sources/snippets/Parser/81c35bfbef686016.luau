@@ -1,0 +1,1 @@
+try (f or g)() catch e then end

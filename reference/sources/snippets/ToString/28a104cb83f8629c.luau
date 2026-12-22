@@ -1,0 +1,1 @@
+local a = 444    local b = a

@@ -1,0 +1,1 @@
+type T = ((number) -> (string | nil)) & ((string) -> ())

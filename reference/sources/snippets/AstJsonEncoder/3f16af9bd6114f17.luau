@@ -1,0 +1,1 @@
+if local x: number = y then end

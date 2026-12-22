@@ -1,0 +1,1 @@
+local x = string.char(1)

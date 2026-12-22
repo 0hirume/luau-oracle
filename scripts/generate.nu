@@ -5,7 +5,10 @@ const BUILD: string = $ROOT | path join build
 const REFERENCE: string = $ROOT | path join reference
 const SOURCES: string = $REFERENCE | path join sources
 const UPSTREAM: string = $ROOT | path join vendor luau tests
-const SNIPPET: string = '(?s)R"(?<delimiter>[A-Za-z_]*)\((?<body>.*?)\)\k<delimiter>"'
+const RAW: string = '(?s)R"(?<delimiter>[A-Za-z_]*)\((?<body>.*?)\)\k<delimiter>"'
+const QUOTED: string = '(?<![\w.>])(?:check|checkRecovery|checkWithOptions|columnOfEndBraceError|compile|compileFunction|compileFunction0|compileOrThrow|expectParseExpr|expectParseStatement|lint|matchParseError|matchParseErrorPrefix|parse|parseEx|tryParse)\(\s*(?:bcb,\s*)?(?<literals>"(?:[^"\\\n]|\\.)*"(?:\s*"(?:[^"\\\n]|\\.)*")*)\s*[,)]'
+const LITERAL: string = '"(?<body>(?:[^"\\\n]|\\.)*)"'
+const PIECE: string = '(?<plain>[^\\]+)|\\x(?<hexadecimal>[0-9A-Fa-f]{2})|\\(?<escape>.)'
 
 def --env developer []: nothing -> nothing {
     if $nu.os-info.name != windows {
@@ -57,6 +60,41 @@ def files []: nothing -> list<record<name: string, mode: string>> {
     }
 }
 
+def unescape []: string -> binary {
+    parse --regex $PIECE
+    | each {|piece|
+        if ($piece.plain | is-not-empty) {
+            $piece.plain | into binary
+        } else if ($piece.hexadecimal | is-not-empty) {
+            $piece.hexadecimal | decode hex
+        } else {
+            match $piece.escape {
+                "n" => 0x[0a]
+                "r" => 0x[0d]
+                "t" => 0x[09]
+                "v" => 0x[0b]
+                "\"" | "'" | "\\" => ($piece.escape | into binary)
+                _ => { error make {msg: $"unknown C++ escape \\($piece.escape)"} }
+            }
+        }
+    }
+    | bytes collect
+}
+
+def bodies []: string -> list<binary> {
+    let text: string = $in
+    let raw: list<binary> = $text | parse --regex $RAW | get body | each { into binary }
+
+    let quoted: list<binary> = (
+        $text
+        | parse --regex $QUOTED
+        | get literals
+        | each { parse --regex $LITERAL | get body | each { unescape } | bytes collect }
+    )
+
+    $raw ++ $quoted
+}
+
 def snippets []: nothing -> list<record<name: string, mode: string>> {
     let target: path = $SOURCES | path join snippets
 
@@ -67,8 +105,8 @@ def snippets []: nothing -> list<record<name: string, mode: string>> {
         let stem: string = $entry.name | path basename | str replace .test.cpp ""
 
         open --raw $entry.name
-        | parse --regex $SNIPPET
-        | get body
+        | decode utf-8
+        | bodies
         | each {|body| {stem: $stem body: $body} }
     }
     | flatten

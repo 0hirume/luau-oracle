@@ -1,0 +1,1 @@
+local function f<a...>(n: number, ...: a...): (a...) return ... end

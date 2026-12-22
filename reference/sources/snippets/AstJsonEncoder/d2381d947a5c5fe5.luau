@@ -1,0 +1,1 @@
+@checked function a(b) return c end
