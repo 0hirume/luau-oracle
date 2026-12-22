@@ -96,10 +96,8 @@ namespace oracle {
                 }
             }
         } else if (const auto *local = node->as<Luau::AstExprLocal>()) {
-            bindings.push_back("local " + range(local->location) + " " + range(local->local->location));
             name(local->location);
         } else if (const auto *global = node->as<Luau::AstExprGlobal>()) {
-            bindings.push_back("global " + range(global->location));
             name(global->location);
         } else if (const auto *statement = node->as<Luau::AstStatLocal>()) {
             for (const auto *variable : statement->vars) {
@@ -110,7 +108,6 @@ namespace oracle {
         } else if (const auto *function = node->as<Luau::AstExprFunction>()) {
             generics(function->generics, function->genericPacks);
             attributed(function->attributes);
-            implicit(function->self);
 
             for (const auto *argument : function->args) {
                 declare(argument);
@@ -282,14 +279,7 @@ namespace oracle {
 
     void Collector::declare(const Luau::AstLocal *local) {
         if (local) {
-            bindings.push_back("declare " + range(local->location));
             name(local->location);
-        }
-    }
-
-    void Collector::implicit(const Luau::AstLocal *local) {
-        if (local) {
-            bindings.push_back("implicit " + range(local->location));
         }
     }
 }

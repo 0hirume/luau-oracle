@@ -36,10 +36,6 @@ namespace oracle {
 
         collector.resolve(tokens);
 
-        for (const auto &binding : collector.bindings) {
-            output << "binding " << binding << "\n";
-        }
-
         for (const auto &location : collector.names) {
             output << "name " << location << "\n";
         }

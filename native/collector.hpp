@@ -14,7 +14,6 @@ namespace oracle {
         using Luau::AstVisitor::visit;
 
         std::vector<std::string> nodes;
-        std::vector<std::string> bindings;
         std::set<std::string> names;
 
         bool visit(Luau::AstType *node) override;
@@ -41,8 +40,6 @@ namespace oracle {
         void attributed(const Luau::AstArray<Luau::AstAttr *> &list);
 
         void declare(const Luau::AstLocal *local);
-
-        void implicit(const Luau::AstLocal *local);
     };
 }
 
