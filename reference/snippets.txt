@@ -197,6 +197,7 @@ rejected 0:0 Expected identifier when parsing expression, got '{'
 end
 input snippets/AstJsonEncoder/51.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 9:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 2:18 2:24
@@ -548,6 +549,7 @@ lint LocalUnused 1:14 1:15
 end
 input snippets/AstQuery/2.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:4
 node AstStatDeclareFunction 1:8 2:4
 node AstTypeFunction 1:37 1:51
@@ -592,6 +594,7 @@ name 1:8 1:15
 end
 input snippets/AstQuery/4.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:4
 node AstStatDeclareGlobal 1:8 1:64
 node AstTypeIntersection 1:21 1:64
@@ -644,6 +647,7 @@ name 1:8 1:11
 end
 input snippets/AstQuery/6.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 8:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeFunction 2:12 2:49
@@ -731,6 +735,7 @@ name 2:8 2:9
 end
 input snippets/AstQuery/8.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 9:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeFunction 2:12 2:49
@@ -802,6 +807,7 @@ name 7:23 7:26
 end
 input snippets/AstQuery/9.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareGlobal 1:8 3:9
 node AstTypeTable 1:21 3:9
@@ -845,6 +851,7 @@ name 1:8 1:11
 end
 input snippets/AstQuery/11.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareGlobal 1:8 3:9
 node AstTypeTable 1:21 3:9
@@ -918,6 +925,7 @@ name 2:8 2:9
 end
 input snippets/AstQuery/13.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 8:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeFunction 2:12 2:49
@@ -2413,6 +2421,7 @@ rejected 4:9 Attribute name is missing
 end
 input snippets/Autocomplete/184.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareGlobal 1:8 3:9
 node AstTypeTable 1:19 3:9
@@ -2855,6 +2864,7 @@ rejected 3:2 Expected identifier, got ''
 end
 input snippets/Autocomplete/220.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeFunction 2:12 2:38
@@ -2894,6 +2904,7 @@ rejected 2:14 Expected identifier, got ''
 end
 input snippets/Autocomplete/222.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeFunction 2:17 2:32
@@ -2944,6 +2955,7 @@ rejected 4:0 Attribute name is missing
 end
 input snippets/Autocomplete/231.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:4
 node AstStatDeclareFunction 1:8 2:4
 node AstTypeReference 1:39 1:45
@@ -3127,6 +3139,7 @@ rejected 2:10 Attribute name is missing
 end
 input snippets/Autocomplete/239.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:18 2:24
@@ -3509,6 +3522,7 @@ rejected 3:8 Expected identifier when parsing expression, got '\\'
 end
 input snippets/Autocomplete/307.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:4
 node AstStatDeclareFunction 2:8 3:4
 node AstTypePackExplicit 2:32 2:34
@@ -3528,6 +3542,7 @@ rejected 1:8 Attribute name is missing
 end
 input snippets/Autocomplete/309.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeFunction 3:12 3:34
@@ -3556,6 +3571,7 @@ rejected 2:10 Expected identifier, got ''
 end
 input snippets/Autocomplete/311.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 7:4
 node AstStatDeclareExternType 1:28 6:11
 node AstTypeFunction 3:12 3:47
@@ -3608,6 +3624,7 @@ name 5:36 5:42
 end
 input snippets/Autocomplete/312.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 6:4
 node AstStatDeclareExternType 1:28 5:11
 node AstTypeFunction 2:12 2:47
@@ -58621,6 +58638,7 @@ name 4:24 4:31
 end
 input snippets/FragmentAutocomplete/1.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:0
 node AstStatDeclareExternType 1:20 4:3
 node AstTypeFunction 2:4 2:44
@@ -98441,6 +98459,7 @@ name 4:15 4:22
 end
 input snippets/Linter/60.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:4
 node AstStatDeclareGlobal 1:8 1:27
 node AstTypeReference 1:21 1:27
@@ -101651,6 +101670,7 @@ lint DeprecatedApi 12:0 12:22
 end
 input snippets/Linter/96.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:0
 node AstStatDeclareFunction 1:50 2:0
 node AstExprTable 1:12 1:48
@@ -101706,6 +101726,7 @@ name 1:0 1:3
 end
 input snippets/Linter/98.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:0
 node AstStatDeclareGlobal 1:0 3:1
 node AstTypeTable 1:16 3:1
@@ -101776,6 +101797,7 @@ name 1:6 1:11
 end
 input snippets/Linter/100.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 9:0
 node AstStatDeclareExternType 1:20 4:3
 node AstTypeFunction 3:3 3:45
@@ -101885,6 +101907,7 @@ name 2:6 2:9
 end
 input snippets/Linter/102.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:0
 node AstStatDeclareFunction 1:12 2:0
 node AstTypeReference 1:36 1:42
@@ -101908,6 +101931,7 @@ name 1:45 1:51
 end
 input snippets/Linter/103.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:0
 node AstStatDeclareGlobal 1:0 3:1
 node AstTypeTable 1:16 3:1
@@ -101936,6 +101960,7 @@ name 2:45 2:51
 end
 input snippets/Linter/104.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 9:0
 node AstStatDeclareExternType 1:20 4:3
 node AstTypeFunction 3:3 3:45
@@ -104588,6 +104613,7 @@ name 13:6 13:7
 end
 input snippets/NonStrictTypeChecker/1.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 33:0
 node AstStatDeclareFunction 1:9 2:8
 node AstTypeReference 1:33 1:39
@@ -106618,6 +106644,7 @@ lint ImportUnused 2:6 2:7
 end
 input snippets/NonStrictTypeChecker/42.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 6:0
 node AstStatDeclareGlobal 1:0 5:1
 node AstTypeTable 1:16 5:1
@@ -112632,6 +112659,7 @@ rejected 1:16 Expected type, got 'end'
 end
 input snippets/Parser/85.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareGlobal 1:8 1:27
 node AstTypeReference 1:21 1:27
@@ -112677,6 +112705,7 @@ lint SameLineStatement 3:8 4:4
 end
 input snippets/Parser/86.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:4
 node AstStatDeclareGlobal 1:8 1:36
 node AstTypeTable 1:23 1:36
@@ -112695,6 +112724,7 @@ name 1:28 1:34
 end
 input snippets/Parser/87.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:18 2:24
@@ -112725,6 +112755,7 @@ rejected 2:12 All declaration parameters aside from 'self' must be annotated
 end
 input snippets/Parser/92.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 3:13 3:19
@@ -112833,6 +112864,7 @@ lint FunctionUnused 1:17 1:20
 end
 input snippets/Parser/95.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareFunction 1:8 2:15
 node AstTypePackVariadic 1:34 1:40
@@ -112932,6 +112964,7 @@ lint FunctionUnused 1:17 1:18
 end
 input snippets/Parser/98.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:4
 node AstStatDeclareFunction 1:8 2:4
 node AstTypePackExplicit 2:4 2:4
@@ -116001,6 +116034,7 @@ lint LocalUnused 1:14 1:15
 end
 input snippets/Parser/257.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:0
 node AstStatDeclareFunction 1:9 2:0
 node AstTypeReference 1:33 1:39
@@ -116024,6 +116058,7 @@ name 1:42 1:48
 end
 input snippets/Parser/258.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:0
 node AstStatDeclareGlobal 1:4 3:1
 node AstTypeTable 1:19 3:1
@@ -116625,6 +116660,7 @@ rejected 5:40 Expected 'function' declaration after attribute, but got '1' inste
 end
 input snippets/Parser/293.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:1
 node AstStatDeclareGlobal 1:0 3:1
 node AstTypeTable 1:15 3:1
@@ -138439,6 +138475,7 @@ lint FunctionUnused 2:17 2:19
 end
 input snippets/ToString/32.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 2:0
 node AstStatDeclareFunction 1:9 2:0
 node AstTypeReference 1:33 1:39
@@ -140398,6 +140435,7 @@ name 1:33 1:39
 end
 input snippets/TypeFunction/10.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 8:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeFunction 2:12 2:51
@@ -140484,6 +140522,7 @@ name 1:34 1:40
 end
 input snippets/TypeFunction/12.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeFunction 2:12 2:51
@@ -142661,6 +142700,7 @@ name 1:36 1:42
 end
 input snippets/TypeFunction/39.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 16:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeFunction 2:12 2:49
@@ -146389,6 +146429,7 @@ lint LocalUnused 5:14 5:15
 end
 input snippets/TypeFunction/87.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 2:17 2:24
@@ -163946,6 +163987,7 @@ lint UninitializedLocal 7:8 7:13
 end
 input snippets/TypeFunction.user/180.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:4
 node AstStatDeclareExternType 1:28 2:11
 token name 1:8 1:15
@@ -192193,6 +192235,7 @@ lint LocalUnused 6:18 6:21
 end
 input snippets/TypeInfer.classes/1.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 9:0
 node AstStatDeclareFunction 1:9 2:7
 node AstTypeReference 1:42 1:45
@@ -197037,6 +197080,7 @@ lint LocalUnused 9:10 9:11
 end
 input snippets/TypeInfer.classes/78.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:18 2:24
@@ -197444,6 +197488,7 @@ lint LocalUnused 4:14 4:15
 end
 input snippets/TypeInfer.definitions/1.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareGlobal 1:8 1:27
 node AstTypeReference 1:21 1:27
@@ -197551,6 +197596,7 @@ lint LocalUnused 3:14 3:15
 end
 input snippets/TypeInfer.definitions/3.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 6:4
 node AstStatDeclareGlobal 1:8 1:27
 node AstTypeReference 1:21 1:27
@@ -197688,6 +197734,7 @@ rejected 2:4 Expected ':' when parsing global variable declaration, got <eof>
 end
 input snippets/TypeInfer.definitions/6.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:4
 node AstStatLocal 1:8 1:31
 node AstTypeReference 1:19 1:25
@@ -197715,6 +197762,7 @@ name 2:28 2:31
 end
 input snippets/TypeInfer.definitions/7.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 15:4
 node AstStatDeclareExternType 1:28 5:11
 node AstTypeReference 2:15 2:21
@@ -197952,6 +198000,7 @@ lint LocalUnused 7:14 7:29
 end
 input snippets/TypeInfer.definitions/9.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 2:15 2:21
@@ -197976,6 +198025,7 @@ name 3:15 3:21
 end
 input snippets/TypeInfer.definitions/10.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatTypeAlias 1:8 1:27
 node AstTypeTable 1:25 1:27
@@ -197999,6 +198049,7 @@ name 3:40 3:49
 end
 input snippets/TypeInfer.definitions/11.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 6:4
 node AstStatDeclareExternType 1:28 2:11
 node AstStatDeclareExternType 4:28 5:11
@@ -198025,6 +198076,7 @@ name 4:40 4:43
 end
 input snippets/TypeInfer.definitions/12.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareFunction 1:8 2:15
 node AstTypeReference 1:36 1:37
@@ -198226,6 +198278,7 @@ lint LocalUnused 7:14 7:15
 end
 input snippets/TypeInfer.definitions/14.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 8:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeFunction 2:15 2:33
@@ -198307,6 +198360,7 @@ lint LocalUnused 2:14 2:18
 end
 input snippets/TypeInfer.definitions/16.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 11:4
 node AstStatDeclareExternType 1:28 6:11
 node AstTypeFunction 2:12 2:50
@@ -198471,6 +198525,7 @@ lint LocalUnused 4:14 4:18
 end
 input snippets/TypeInfer.definitions/18.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 12:4
 node AstStatDeclareGlobal 1:8 1:25
 node AstTypeReference 1:19 1:25
@@ -198526,6 +198581,7 @@ name 9:16 9:17
 end
 input snippets/TypeInfer.definitions/19.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 6:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeFunction 2:12 2:35
@@ -198572,6 +198628,7 @@ name 1:27 1:33
 end
 input snippets/TypeInfer.definitions/21.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:20 2:3
 node AstStatDeclareGlobal 4:0 4:27
@@ -198619,6 +198676,7 @@ lint LocalUnused 1:6 1:7
 end
 input snippets/TypeInfer.definitions/23.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 11:4
 node AstStatDeclareExternType 1:28 2:11
 node AstStatDeclareExternType 4:28 7:11
@@ -198753,6 +198811,7 @@ lint LocalUnused 3:14 3:28
 end
 input snippets/TypeInfer.definitions/25.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:28 2:34
@@ -198803,6 +198862,7 @@ rejected 2:12 String literal contains malformed escape sequence or \\0
 end
 input snippets/TypeInfer.definitions/28.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:13 2:19
@@ -198851,6 +198911,7 @@ lint UninitializedLocal 2:18 2:19
 end
 input snippets/TypeInfer.definitions/30.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 10:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeTable 2:22 2:33
@@ -198953,6 +199014,7 @@ lint LocalUnused 3:14 3:15
 end
 input snippets/TypeInfer.definitions/32.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:4
 node AstStatDeclareExternType 1:28 2:11
 token name 1:8 1:15
@@ -199285,6 +199347,7 @@ lint FunctionUnused 5:23 5:27
 end
 input snippets/TypeInfer.definitions/35.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeFunction 2:12 2:57
@@ -199453,6 +199516,7 @@ lint FunctionUnused 2:15 2:25
 end
 input snippets/TypeInfer.definitions/37.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:20 2:26
@@ -199569,6 +199633,7 @@ lint FunctionUnused 5:15 5:18
 end
 input snippets/TypeInfer.definitions/39.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:25 2:31
@@ -199687,6 +199752,7 @@ lint FunctionUnused 5:15 5:18
 end
 input snippets/TypeInfer.definitions/41.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 2:24 2:31
@@ -202851,6 +202917,7 @@ lint LocalUnused 9:10 9:14
 end
 input snippets/TypeInfer.externTypes/61.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 2:21 2:28
@@ -202969,6 +203036,7 @@ lint FunctionUnused 4:23 4:42
 end
 input snippets/TypeInfer.externTypes/63.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 7:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:23 2:30
@@ -203010,6 +203078,7 @@ name 5:29 5:33
 end
 input snippets/TypeInfer.externTypes/64.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 8:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:23 2:29
@@ -203097,6 +203166,7 @@ lint FunctionUnused 1:23 1:29
 end
 input snippets/TypeInfer.externTypes/66.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeUnion 2:23 2:39
@@ -203170,6 +203240,7 @@ lint FunctionUnused 1:23 1:29
 end
 input snippets/TypeInfer.externTypes/68.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:23 2:29
@@ -203326,6 +203397,7 @@ lint FunctionUnused 1:23 1:24
 end
 input snippets/TypeInfer.externTypes/71.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:13 2:19
@@ -203397,6 +203469,7 @@ lint FunctionUnused 1:23 1:29
 end
 input snippets/TypeInfer.externTypes/73.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:4
 node AstStatDeclareExternType 1:28 2:11
 token name 1:8 1:15
@@ -203507,6 +203580,7 @@ lint UninitializedLocal 3:10 3:11
 end
 input snippets/TypeInfer.externTypes/76.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 9:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeUnion 2:13 2:28
@@ -203688,6 +203762,7 @@ lint UninitializedLocal 6:40 6:41
 end
 input snippets/TypeInfer.externTypes/78.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 8:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:18 2:24
@@ -203843,6 +203918,7 @@ lint FunctionUnused 1:17 1:21
 end
 input snippets/TypeInfer.externTypes/81.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:4
 node AstStatDeclareExternType 1:28 2:11
 token name 1:8 1:15
@@ -203946,6 +204022,7 @@ lint UninitializedLocal 9:11 9:22
 end
 input snippets/TypeInfer.externTypes/83.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:4
 node AstStatDeclareExternType 1:28 2:11
 token name 1:8 1:15
@@ -241311,6 +241388,7 @@ lint FunctionUnused 13:17 13:18
 end
 input snippets/TypeInfer.intersectionTypes/75.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 4:4
 node AstStatDeclareExternType 1:28 3:11
 node AstTypeReference 2:23 2:30
@@ -282839,6 +282917,7 @@ lint FunctionUnused 2:23 2:26
 end
 input snippets/TypeInfer.refinements/145.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 2:29 2:36
@@ -296128,6 +296207,7 @@ lint FunctionUnused 1:23 1:24
 end
 input snippets/TypeInfer.tables/90.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:5
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 2:13 2:19
@@ -325524,6 +325604,7 @@ lint LocalUnused 1:23 1:33
 end
 input snippets/TypeInfer/118.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 5:4
 node AstStatDeclareExternType 1:28 4:11
 node AstTypeReference 2:24 2:30
@@ -339070,6 +339151,7 @@ name 5:8 5:13
 end
 input snippets/TypeInfer.typestates/29.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 3:4
 node AstStatDeclareGlobal 1:8 1:36
 node AstTypeUnion 1:21 1:36
@@ -339507,6 +339589,7 @@ lint FunctionUnused 2:17 2:21
 end
 input snippets/TypeInfer.typestates/36.luau
 accepted
+requires allowDeclarationSyntax
 node AstStatBlock 0:0 10:4
 node AstStatDeclareExternType 1:28 5:11
 node AstTypeReference 2:15 2:21

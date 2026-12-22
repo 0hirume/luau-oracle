@@ -9,9 +9,10 @@
 #include <string>
 
 namespace oracle {
-    Luau::ParseResult parse(const std::string &source, Luau::AstNameTable &names, Luau::Allocator &allocator);
+    Luau::ParseResult
+    parse(const std::string &source, Luau::AstNameTable &names, Luau::Allocator &allocator, bool declarations);
 
-    void verdict(std::ostream &output, const Luau::ParseResult &result);
+    void verdict(std::ostream &output, const std::string &source, const Luau::ParseResult &result);
 }
 
 #endif

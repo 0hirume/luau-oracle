@@ -64,7 +64,7 @@ namespace oracle {
 
                 output << "input " << input.name << "#" << operation << "-" << index << "\n";
                 output << "mutation " << input.name << " " << operation << " " << begin << " " << end << "\n";
-                verdict(output, parse(mutated, names, allocator));
+                verdict(output, mutated, parse(mutated, names, allocator, true));
                 output << "end\n";
             }
         }

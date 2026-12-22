@@ -10,10 +10,10 @@ namespace oracle {
     void record(std::ostream &output, const Input &input, Analysis &analysis) {
         Luau::Allocator allocator;
         Luau::AstNameTable names(allocator);
-        const auto result = parse(input.source, names, allocator);
+        const auto result = parse(input.source, names, allocator, true);
 
         output << "input " << input.name << "\n";
-        verdict(output, result);
+        verdict(output, input.source, result);
 
         if (!result.errors.empty()) {
             output << "end\n";
