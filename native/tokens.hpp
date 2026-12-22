@@ -5,15 +5,16 @@
 #include "Luau/Location.h"
 
 #include <string>
-#include <string_view>
 #include <vector>
 
 namespace oracle {
     struct Token {
-        std::string_view category;
+        Luau::Lexeme::Type type;
         Luau::Location location;
         const char *name;
     };
+
+    std::string kind(Luau::Lexeme::Type type);
 
     std::vector<Token> tokenize(const std::string &source, Luau::AstNameTable &names);
 }

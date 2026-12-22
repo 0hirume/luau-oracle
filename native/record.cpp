@@ -31,7 +31,7 @@ namespace oracle {
         const auto tokens = tokenize(input.source, names);
 
         for (const auto &token : tokens) {
-            output << "token " << token.category << " " << range(token.location) << "\n";
+            output << "token " << kind(token.type) << " " << range(token.location) << "\n";
         }
 
         collector.resolve(tokens);

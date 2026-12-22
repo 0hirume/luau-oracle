@@ -31,7 +31,7 @@ namespace oracle {
         std::vector<Luau::Location> code;
 
         for (const auto &token : tokens) {
-            if (token.category != "comment") {
+            if (token.type != Luau::Lexeme::Comment && token.type != Luau::Lexeme::BlockComment) {
                 code.push_back(token.location);
             }
         }
