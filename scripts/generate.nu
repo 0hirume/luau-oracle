@@ -80,10 +80,9 @@ def snippets []: nothing -> list<record<name: string, mode: string>> {
         mkdir $directory
 
         $entries
-        | enumerate
         | each {|entry|
-            let file: string = $"($entry.index + 1).luau"
-            $entry.item.body | save --raw --force ($directory | path join $file)
+            let file: string = $"($entry.body | hash sha256 | str substring 0..<16).luau"
+            $entry.body | save --raw --force ($directory | path join $file)
             {name: $"snippets/($stem)/($file)",  mode: keep}
         }
     }
