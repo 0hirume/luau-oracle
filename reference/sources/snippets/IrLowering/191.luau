@@ -1,4 +1,6 @@
 
-local function foo(a: number)
-    return math.isnan(a)
+local function foo(a: vector)
+    local x = vector.zero
+    x += a
+    return x
 end

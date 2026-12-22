@@ -1,4 +1,1 @@
-
-    print("foo \
-        bar")
-    
+ local a = 'hello world' 

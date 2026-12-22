@@ -1,4 +1,4 @@
 
-local function vec3dot(a: vector)
-    return (a:Dot(vector.create(1, 2, 3)))
+local function vec3magn(a: vector)
+    return a.Magnitude * 3
 end

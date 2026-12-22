@@ -1,1 +1,7 @@
- repeat print() until f(x) 
+
+try
+    local data = load()
+    result = process(data)
+catch err then
+    print(err)
+end

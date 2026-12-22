@@ -1,9 +1,7 @@
 
 bb_0:
-   STORE_INT R0, 2i
-   %1 = LOAD_DOUBLE R0
-   STORE_DOUBLE R1, %1
-   %3 = LOAD_INT R1
-   STORE_INT R2, %3
+   STORE_TAG R2, tnumber
+   FALLBACK_GETVARARGS 0u, R1, -1i
+   STORE_TAG R2, tnumber
    RETURN 0u
 

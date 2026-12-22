@@ -1,1 +1,1 @@
- local _: Type 
+ local _: Foo   .Type 

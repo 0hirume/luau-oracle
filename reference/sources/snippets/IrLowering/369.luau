@@ -1,44 +1,31 @@
 
-; function foo($arg0) line 2
+; function foo($arg0, $arg1, $arg2) line 2
+; R3: any from 0 to 10
 bb_bytecode_0:
-  STORE_DOUBLE R3, 1
-  STORE_TAG R3, tnumber
-  CHECK_TAG R0, ttable, bb_fallback_5
-  %4 = LOAD_POINTER R0
-  %5 = GET_HASH_NODE_ADDR %4, 228911u
-  JUMP_SLOT_MATCH %5, K0 ('Foo'), bb_3, bb_4
-bb_3:
-  STORE_POINTER R2, %4
-  STORE_TAG R2, ttable
-  %9 = LOAD_TVALUE %5, 0i
-  STORE_TVALUE R1, %9
-  JUMP bb_1
-bb_4:
-  CHECK_NODE_NO_NEXT %5, bb_fallback_2
-  %13 = TRY_CALL_FASTGETTM %4, 0i, bb_fallback_2
-  %14 = LOAD_TAG %13
-  CHECK_TAG %14, ttable, bb_fallback_2
-  %16 = LOAD_POINTER %13
-  %17 = GET_SLOT_NODE_ADDR %16, 1u, K0 ('Foo')
-  CHECK_SLOT_MATCH %17, K0 ('Foo'), bb_fallback_2
-  %19 = LOAD_POINTER R0
-  STORE_POINTER R2, %19
-  STORE_TAG R2, ttable
-  %22 = LOAD_TVALUE %17, 0i
-  STORE_TVALUE R1, %22
-  JUMP bb_1
-bb_1:
-  INTERRUPT 3u
-  SET_SAVEDPC 4u
-  CALL R1, 2i, -1i
-  JUMP bb_6
-bb_6:
-  INTERRUPT 4u
-  RETURN R1, -1i
-bb_fallback_2:
-  FALLBACK_NAMECALL 1u, R1, R0, K0 ('Foo')
-  JUMP bb_1
-bb_fallback_5:
-  INTERRUPT 1u
-  INVOKE_NAMECALL 1u, R1, R0, 2i, -1i
-  JUMP bb_6
+; successors: bb_fallback_1, bb_2
+; in regs: R0, R1, R2
+; out regs: R3
+  %0 = LOAD_TVALUE R0
+  STORE_TVALUE R3, %0
+  SET_SAVEDPC 3u
+  CONSTRUCT R4, R3, 0u
+  FALLBACK_SETTABLEKS 3u, R1, R4, K0 ('x')
+  FALLBACK_SETTABLEKS 5u, R2, R4, K1 ('y')
+  CHECK_TAG R4, tobject, bb_fallback_1
+  %9 = LOAD_TVALUE R4, 0i, tobject
+  STORE_TVALUE R3, %9
+  JUMP bb_2
+bb_2:
+; predecessors: bb_bytecode_0, bb_fallback_1
+; in regs: R3
+  INTERRUPT 9u
+  RETURN R3, 1i
+bb_fallback_1:
+; predecessors: bb_bytecode_0
+; successors: bb_2
+; in regs: R3, R4
+; out regs: R3
+  INTERRUPT 8u
+  SET_SAVEDPC 9u
+  CALL R3, 1i, 1i
+  JUMP bb_2

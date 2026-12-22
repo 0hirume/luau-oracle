@@ -1,8 +1,7 @@
 
 local function foo(buf: buffer, a: number)
-    -- trying to be helpful
-    local t1 = bit32.bor(a, 0)
-    local t2 = bit32.bor(t1 + 8, 0)
-    local t3 = bit32.bor(t1 + 16, 0)
-    return buffer.readf64(buf, t1) + buffer.readf64(buf, t2) + buffer.readf64(buf, t3)
+    math.ldexp(a, a) -- generate NUM_TO_INT early
+
+    -- range checks cannot make NUM_TO_INT exit to VM at a later location
+    return buffer.readi32(buf, a) + buffer.readi32(buf, a + 4)
 end

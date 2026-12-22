@@ -1,1 +1,1 @@
- local test = 1  ; 
+ call { x = 1 } 

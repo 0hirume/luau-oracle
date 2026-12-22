@@ -1,1 +1,1 @@
- type Foo<X, Y,   Z...> = string 
+ export    type Foo = string 

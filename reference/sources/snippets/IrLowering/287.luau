@@ -1,6 +1,8 @@
 
-local function f(...)
-    local _ = ``,_
-    _ ..= _(_()(_(_ and (...),_ .. _),_(_)),_(_(_(_(_ .. _,- _),_(_)),_()(_)),_(_,_._)))
-    _(_)
+while {_,} do
+    local _
+    repeat
+        _ = "x",_ or {}
+    until "x"
 end
+return l0

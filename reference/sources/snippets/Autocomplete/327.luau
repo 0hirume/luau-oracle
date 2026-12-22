@@ -1,10 +1,4 @@
 
-        class Bar
-            public value: number
-            function new()
-                return Bar { value = 0 }
-            end
-        end
-
-        Bar.@1
+        local function foo(_: "Val1"&"Val1") end
+        foo(@1)
     

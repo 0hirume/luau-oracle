@@ -1,1 +1,1 @@
- local function    p(o, m, ...) end 
+ local x   , y = 1, 2 

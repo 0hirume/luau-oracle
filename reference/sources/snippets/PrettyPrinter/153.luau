@@ -1,1 +1,1 @@
- local s='\\b\\t\\n\\\\' 
+ local a = 0xFFFF 

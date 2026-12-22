@@ -1,6 +1,15 @@
 --!strict
-type function test(ty: type)
-    return types.unionof(types.singleton("test"), types.singleton("test2"))
+open class Base
+    public baseValue: number
+    private _baseValue: number
 end
 
-local a: test<number> =
+class Derived extends Base
+    public derivedValue: string
+    private _derivedValue: string
+
+    function inspect(self, base: Base)
+        local a = self.@1;
+        local c = base.@2;
+    end
+end

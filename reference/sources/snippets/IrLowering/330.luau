@@ -1,62 +1,109 @@
 
-; function test($arg0, $arg1, $arg2) line 2
+; function foo($arg0) line 4
 bb_0:
-  CHECK_TAG R0, tbuffer, exit(entry)
-  CHECK_TAG R1, tnumber, exit(entry)
-  CHECK_TAG R2, tnumber, exit(entry)
-  JUMP bb_2
-bb_2:
+  CHECK_TAG R0, tnumber, exit(entry)
+  JUMP bb_4
+bb_4:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  implicit CHECK_SAFE_ENV exit(0)
-  %17 = LOAD_POINTER R0
-  CHECK_BUFFER_LEN %17, 0i, 0i, 212i, undef, bb_exit_55
-   ; exit sync: R5, {}
-  %21 = LOAD_DOUBLE R1
-  %22 = NUM_TO_UINT %21
-  BUFFER_WRITEI8 %17, 0i, %22, tbuffer
-  %33 = SEXTI8_INT %22
-  %34 = INT_TO_NUM %33
-  BUFFER_WRITEF64 %17, 100i, %34, tbuffer
-  BUFFER_WRITEI8 %17, 108i, %22, tbuffer
-  BUFFER_WRITEI8 %17, 109i, %22, tbuffer
-  BUFFER_WRITEI8 %17, 2i, %22, tbuffer
-  %133 = BITAND_UINT %22, 255i
-  %134 = INT_TO_NUM %133
-  BUFFER_WRITEF64 %17, 116i, %134, tbuffer
-  BUFFER_WRITEI8 %17, 124i, %22, tbuffer
-  BUFFER_WRITEI8 %17, 125i, %22, tbuffer
-  BUFFER_WRITEI16 %17, 4i, %22, tbuffer
-  %233 = SEXTI16_INT %22
-  %234 = INT_TO_NUM %233
-  BUFFER_WRITEF64 %17, 132i, %234, tbuffer
-  BUFFER_WRITEI16 %17, 140i, %22, tbuffer
-  BUFFER_WRITEI16 %17, 142i, %22, tbuffer
-  BUFFER_WRITEI16 %17, 8i, %22, tbuffer
-  %333 = BITAND_UINT %22, 65535i
-  %334 = INT_TO_NUM %333
-  BUFFER_WRITEF64 %17, 148i, %334, tbuffer
-  BUFFER_WRITEI16 %17, 156i, %22, tbuffer
-  BUFFER_WRITEI16 %17, 158i, %22, tbuffer
-  BUFFER_WRITEI32 %17, 12i, %22, tbuffer
-  %433 = TRUNCATE_UINT %22
-  %434 = INT_TO_NUM %433
-  BUFFER_WRITEF64 %17, 164i, %434, tbuffer
-  BUFFER_WRITEI32 %17, 172i, %22, tbuffer
-  BUFFER_WRITEI32 %17, 176i, %22, tbuffer
-  BUFFER_WRITEI32 %17, 20i, %22, tbuffer
-  %534 = UINT_TO_NUM %22
-  BUFFER_WRITEF64 %17, 180i, %534, tbuffer
-  BUFFER_WRITEI32 %17, 188i, %22, tbuffer
-  BUFFER_WRITEI32 %17, 192i, %22, tbuffer
-  %621 = LOAD_DOUBLE R2
-  %622 = NUM_TO_FLOAT %621
-  BUFFER_WRITEF32 %17, 28i, %622, tbuffer
-  %634 = FLOAT_TO_NUM %622
-  BUFFER_WRITEF64 %17, 196i, %634, tbuffer
-  BUFFER_WRITEF32 %17, 196i, %622, tbuffer
-  BUFFER_WRITEF64 %17, 32i, %621, tbuffer
-  BUFFER_WRITEF64 %17, 204i, %621, tbuffer
-  BUFFER_WRITEF32 %17, 204i, %622, tbuffer
-  INTERRUPT 372u
+  STORE_DOUBLE R3, 1
+  STORE_TAG R3, tnumber
+  %6 = GET_UPVALUE U0
+  STORE_TVALUE R4, %6
+  CHECK_TAG R4, ttable, exit(2)
+  %10 = LOAD_POINTER R4
+  CHECK_NO_METATABLE %10, bb_fallback_5
+  %12 = TABLE_LEN %10
+  %13 = INT_TO_NUM %12
+  STORE_DOUBLE R1, %13
+  STORE_TAG R1, tnumber
+  JUMP bb_6
+bb_6:
+  STORE_DOUBLE R2, 1
+  STORE_TAG R2, tnumber
+  %26 = LOAD_DOUBLE R1
+  JUMP_CMP_NUM R3, %26, not_le, bb_bytecode_3, bb_bytecode_2
+bb_bytecode_2:
+  INTERRUPT 5u
+  %30 = GET_UPVALUE U0
+  STORE_TVALUE R4, %30
+  STORE_TVALUE R7, %30
+  CHECK_TAG R7, ttable, exit(7)
+  %38 = LOAD_POINTER R7
+  %39 = LOAD_DOUBLE R3
+  %40 = TRY_NUM_TO_INDEX %39, bb_fallback_7
+  %41 = SUB_INT %40, 1i
+  CHECK_ARRAY_SIZE %38, %41, bb_fallback_7
+  CHECK_NO_METATABLE %38, bb_fallback_7
+  %44 = GET_ARR_ADDR %38, %41
+  %45 = LOAD_TVALUE %44
+  STORE_TVALUE R6, %45
+  JUMP bb_linear_17
+bb_linear_17:
+  STORE_TVALUE R8, %45
+  CHECK_TAG R8, tnumber, bb_fallback_11
+  %140 = LOAD_DOUBLE R8
+  %142 = MUL_NUM %140, R0
+  %152 = ADD_NUM %140, %142
+  STORE_DOUBLE R5, %152
+  STORE_TAG R5, tnumber
+  CHECK_READONLY %38, bb_fallback_15
+  STORE_SPLIT_TVALUE %44, tnumber, %152
+  CHECK_GC
+  %171 = LOAD_DOUBLE R1
+  %173 = ADD_NUM %39, 1
+  STORE_DOUBLE R3, %173
+  JUMP_CMP_NUM %173, %171, le, bb_bytecode_2, bb_bytecode_3
+bb_8:
+  %51 = GET_UPVALUE U0
+  STORE_TVALUE R9, %51
+  CHECK_TAG R9, ttable, exit(9)
+  %57 = LOAD_POINTER R9
+  %58 = LOAD_DOUBLE R3
+  %59 = TRY_NUM_TO_INDEX %58, bb_fallback_9
+  %60 = SUB_INT %59, 1i
+  CHECK_ARRAY_SIZE %57, %60, bb_fallback_9
+  CHECK_NO_METATABLE %57, bb_fallback_9
+  %63 = GET_ARR_ADDR %57, %60
+  %64 = LOAD_TVALUE %63
+  STORE_TVALUE R8, %64
+  JUMP bb_10
+bb_10:
+  CHECK_TAG R8, tnumber, bb_fallback_11
+  %74 = LOAD_DOUBLE R8
+  %76 = MUL_NUM %74, R0
+  STORE_DOUBLE R7, %76
+  STORE_TAG R7, tnumber
+  JUMP bb_12
+bb_12:
+  CHECK_TAG R6, tnumber, bb_fallback_13
+  CHECK_TAG R7, tnumber, bb_fallback_13
+  %87 = LOAD_DOUBLE R6
+  %89 = ADD_NUM %87, R7
+  STORE_DOUBLE R5, %89
+  STORE_TAG R5, tnumber
+  JUMP bb_14
+bb_14:
+  CHECK_TAG R4, ttable, exit(12)
+  %100 = LOAD_POINTER R4
+  %101 = LOAD_DOUBLE R3
+  %102 = TRY_NUM_TO_INDEX %101, bb_fallback_15
+  %103 = SUB_INT %102, 1i
+  CHECK_ARRAY_SIZE %100, %103, bb_fallback_15
+  CHECK_NO_METATABLE %100, bb_fallback_15
+  CHECK_READONLY %100, bb_fallback_15
+  %107 = GET_ARR_ADDR %100, %103
+  %108 = LOAD_TVALUE R5
+  STORE_TVALUE %107, %108
+  BARRIER_TABLE_FORWARD %100, R5, undef
+  JUMP bb_16
+bb_16:
+  CHECK_GC
+  %116 = LOAD_DOUBLE R1
+  %117 = LOAD_DOUBLE R3
+  %118 = ADD_NUM %117, 1
+  STORE_DOUBLE R3, %118
+  JUMP_CMP_NUM %118, %116, le, bb_bytecode_2, bb_bytecode_3
+bb_bytecode_3:
+  INTERRUPT 14u
   RETURN R0, 0i

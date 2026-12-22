@@ -1,1 +1,1 @@
- local test = 1; 
+ call'string' 

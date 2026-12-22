@@ -1,6 +1,11 @@
 
-local function f(...)
-    if buffer.readf64(_, bit32.bxor(0,_,0), function() _ += _ end) then
-    elseif ... then
-    end
+local l0:any = _(393216),# 0,n0
+while vector.sign(_ and true) do
+_ ..= nil
+do end
+for l0=_,_,vector.sign(_ + - _) do
+for l0=_,_,vector.sign() do
+do end
+end
+end
 end

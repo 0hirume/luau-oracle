@@ -1,11 +1,6 @@
 
-local v = ...
-
-local function getsum(x, c)
-    v = vector(x, 2, 3)
-    if c then
-        return v.X + v.Y
-    else
-        return v.Z
-    end
+local function foo(t: {}, v, w)
+    t[1] = v
+    t[2] = w
+    return t[1]
 end

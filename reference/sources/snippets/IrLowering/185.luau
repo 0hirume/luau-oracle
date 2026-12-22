@@ -1,4 +1,4 @@
 
-local function foo(a: vector)
-    return Vector3.xAxis * a + Vector3.yAxis
+local function foo(a: vec2, b: vec2, c: vec2)
+    return -c + a * b
 end

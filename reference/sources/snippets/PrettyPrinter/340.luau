@@ -1,1 +1,1 @@
- class l0 end 
+ type Foo = () -> (string  , number) 

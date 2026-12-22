@@ -1,1 +1,3 @@
-type foo = { ["hello"] number, ["world"] number, ["i" : "rule" }
+
+repeat
+    print("hello world")

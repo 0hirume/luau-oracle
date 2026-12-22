@@ -1,16 +1,10 @@
 
 local function f(...)
-    local _ = _
-    for l0=-1,22 do
-        for l0=512,187 do
-            for l8=16,0 do
-                repeat
-                until _
-                l0 ^= _
-                buffer.readi16(_,_)
-            end
-            integer.min(_.tanh)
-            integer.min(_.tanh)
-        end
-    end
+    local _
+    table.insert(_,insert)
+    repeat
+    table.insert(_,insert)
+    local l0 = "",{_=_,_=_,n0=_,n0=_,n0=_,n1=_,_=_,n0=_,}
+    _ = nil
+    until ...
 end

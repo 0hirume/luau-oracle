@@ -1,4 +1,4 @@
 
-local function foo(n: vector, b: vector, t: vector)
-    return n:Cross(t):Dot(b) + 1
+local function vec3dot(a: vector)
+    return (a:Dot(vector.create(1, 2, 3)))
 end

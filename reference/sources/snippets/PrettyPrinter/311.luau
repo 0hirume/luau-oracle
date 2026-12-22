@@ -1,1 +1,1 @@
- type Foo = (first: string, second: string, ...string) -> () 
+ type Foo = (x: string) -> () 

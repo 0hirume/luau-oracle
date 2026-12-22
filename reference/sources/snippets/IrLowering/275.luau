@@ -1,19 +1,30 @@
 
 ; function foo($arg0, $arg1) line 2
-bb_bytecode_0:
-  %0 = LOAD_TVALUE R0
-  %1 = LOAD_TVALUE R1
-  %2 = SELECT_IF_TRUTHY %0, %1, %0
-  STORE_TVALUE R2, %2
-  %6 = SELECT_IF_TRUTHY %0, %0, %1
-  STORE_TVALUE R3, %6
-  INTERRUPT 2u
-  RETURN R2, 2i
-; function bar() line 5
-bb_bytecode_0:
-  STORE_DOUBLE R0, 4
-  STORE_TAG R0, tnumber
-  STORE_DOUBLE R1, 3
-  STORE_TAG R1, tnumber
-  INTERRUPT 2u
-  RETURN R0, 2i
+bb_0:
+  CHECK_TAG R0, tnumber, exit(entry)
+  CHECK_TAG R1, tnumber, exit(entry)
+  JUMP bb_2
+bb_2:
+  JUMP bb_bytecode_1
+bb_bytecode_1:
+  implicit CHECK_SAFE_ENV exit(0)
+  %10 = LOAD_DOUBLE R0
+  %11 = NUM_TO_UINT %10
+  %22 = LOAD_DOUBLE R1
+  %23 = NUM_TO_UINT %22
+  %44 = SUB_INT %11, %23
+  %46 = BITAND_UINT %44, 65535i
+  %47 = UINT_TO_NUM %46
+  STORE_DOUBLE R2, %47
+  STORE_TAG R2, tnumber
+  %74 = SUB_INT %46, 127i
+  %76 = BITAND_UINT %74, 65535i
+  %77 = UINT_TO_NUM %76
+  STORE_SPLIT_TVALUE R3, tnumber, %77
+  %88 = BITOR_UINT %46, 1i
+  %104 = SUB_INT 254i, %88
+  %106 = BITAND_UINT %104, 65535i
+  %107 = UINT_TO_NUM %106
+  STORE_SPLIT_TVALUE R4, tnumber, %107
+  INTERRUPT 49u
+  RETURN R2, 3i

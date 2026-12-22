@@ -1,7 +1,5 @@
 
-local function foo(x: vector): vector
-    x *= 1.5
-    x -= x // 1
-    x -= vector.create(0.5, 0.5, 0.5)
-    return x
+local function foo(t: vector)
+    t = t * 2
+    return vector.create(t.x, t.y, t.x)
 end

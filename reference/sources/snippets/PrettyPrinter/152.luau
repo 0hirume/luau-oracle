@@ -1,1 +1,1 @@
- local a = [==[ hello world ]==] 
+ local a = 123_456_789 

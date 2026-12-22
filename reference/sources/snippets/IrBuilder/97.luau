@@ -1,6 +1,9 @@
 
 bb_0:
-; in regs: R2
-   FASTCALL 14u, R1, R2, 2i
-   RETURN R1, 2i
+   STORE_DOUBLE R1, 1000000
+   STORE_TAG R1, tnumber
+   JUMP bb_fallback_1
+
+bb_fallback_1:
+   RETURN R0, 1u
 

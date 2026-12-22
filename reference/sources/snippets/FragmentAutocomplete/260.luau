@@ -1,9 +1,11 @@
 
-type Test = {name: string, age: number}
-local function getTester(): Test? return nil end
-local function sample()
-    if local myTest = getTester() then
-    else
+class Point
+    public x
+    public y
+end
 
+local function f(v: Point | string)
+    if class.isa(v, Point) then
+        v.@1
     end
 end

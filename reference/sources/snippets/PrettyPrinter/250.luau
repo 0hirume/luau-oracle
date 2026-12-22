@@ -1,1 +1,6 @@
- type function foo(arg1, arg2) if arg1 == arg2 then return arg1 end return arg2 end 
+
+type t1 = 'hello'
+type t2 = true
+type t3 = ''
+type t4 = false
+    

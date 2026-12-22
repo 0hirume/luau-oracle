@@ -1,1 +1,1 @@
- local a = 'hello world' 
+ function foo.bar.baz:quux() end 

@@ -1,1 +1,1 @@
- for x   : number, y: number in ... do end 
+ local _:   Type 

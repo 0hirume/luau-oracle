@@ -1,4 +1,4 @@
 
-local function vec3dot(a: vector, b: vector)
-    return (a:Dot(b))
+local function foo(a: vector)
+    return a.XX + a.YY + a.ZZ
 end

@@ -1,3 +1,1 @@
-
-        local t = { x    =   1  }
-    
+ local t={['foo']='bar',quux=42} 

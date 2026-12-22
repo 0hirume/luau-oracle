@@ -1,4 +1,6 @@
 
-        local a = require(game.A)
-        export local b_val = a.a_val
+        --!strict
+        local B = require(game.B)
+        export local fromA: string | number = 1
+        export local fromB = B.fromB
     

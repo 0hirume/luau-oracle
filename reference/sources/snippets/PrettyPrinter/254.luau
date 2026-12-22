@@ -1,1 +1,5 @@
- export   type function foo() end 
+
+        error(
+            `a {b} c`
+        )
+    

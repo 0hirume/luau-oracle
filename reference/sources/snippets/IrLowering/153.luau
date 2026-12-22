@@ -1,7 +1,6 @@
 
-local function foo(a, b: vector, c)
-    local d = not a
-    local e = -b
-    local f = #c
-    return (if d then e else vector(f, 2, 3)).X
+type Vertex = {pos: vector, normal: vector}
+
+local function foo(arr: {Vertex}, i)
+    return arr[i].normal:Dot(vector(0.707, 0, 0.707))
 end

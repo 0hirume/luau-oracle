@@ -1,5 +1,4 @@
 
-local function test(x: number, y: number)
-    local vec = vector.create(x, y, 0)
-    return vec.X + vec.Y + vec.Z
+local function foo(a: vector, b: vector)
+    return a == b
 end

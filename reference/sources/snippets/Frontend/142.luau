@@ -1,7 +1,6 @@
 
-        local a = require(game.A)
-        export function getA(): number
-            return a.a_val
-        end
-        export local b_val = 42
+        --!strict
+        local d = require(game.D)
+        export type shape = { a: string }
+        export local name: string = "c"
     

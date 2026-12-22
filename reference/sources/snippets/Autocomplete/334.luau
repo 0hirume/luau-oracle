@@ -1,6 +1,6 @@
 
-        local t = {foo = 1, bar = 2}
-        if local x = t then
-            x.@1
-        end
+        local Base = { baseProp = 5 }
+        local Meta = setmetatable({ __index = Base }, {})
+        local obj = setmetatable({}, Meta)
+        obj.@1
     

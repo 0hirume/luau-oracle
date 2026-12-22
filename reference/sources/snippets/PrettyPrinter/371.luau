@@ -1,1 +1,4 @@
-type foo = { [number] number }
+
+repeat
+    print("hello world")
+(error-expr)

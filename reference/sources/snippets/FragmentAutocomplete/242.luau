@@ -1,4 +1,24 @@
+--!strict
+open class Base
+    public baseValue: number
 
-type function test(t: type)
-    return types.@1
+    function baseMethod(self): number
+        return self.baseValue
+    end
+
+    function baseStatic(): string
+        return "base"
+    end
+end
+
+class Derived extends Base
+    public derivedValue: string
+
+    function derivedMethod(self): string
+        return self.derivedValue
+    end
+
+    function derivedStatic(): string
+        return "derived"
+    end
 end

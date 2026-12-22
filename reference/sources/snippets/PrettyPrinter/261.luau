@@ -1,1 +1,1 @@
- type a = "hello world" 
+ export   type function foo() end 

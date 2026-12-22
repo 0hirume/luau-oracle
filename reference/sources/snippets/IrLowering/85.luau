@@ -1,4 +1,4 @@
 
 local function getxy(a: Point)
-    return a:GetX() + a:GetY()
+    return a.x + a.y
 end

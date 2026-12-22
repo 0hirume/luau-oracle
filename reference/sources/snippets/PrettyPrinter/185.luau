@@ -1,7 +1,5 @@
 
-        local s='str'
-        local t={a=1,b=false}
-        local function fn()
-            return 10
-        end
+        if init then
+            x = string.sub(x, utf8.offset(x, init));
+        end;
     

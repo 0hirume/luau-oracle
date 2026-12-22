@@ -1,24 +1,33 @@
 
 bb_0:
-; successors: bb_fallback_1, bb_2
+; successors: bb_2, bb_3
 ; in regs: R0
-; out regs: R1
-   %0 = LOAD_TAG R0
-   CHECK_TAG %0, tnumber, bb_fallback_1
+; out regs: R1, R2
    STORE_TAG R1, tnumber
-   STORE_DOUBLE R1, 1
-   JUMP bb_2
+   STORE_TAG R2, tnumber
+   %2 = LOAD_TAG R0
+   JUMP_EQ_TAG %2, tnumber, bb_2, bb_3
 
-bb_fallback_1:
-; predecessors: bb_0
-; successors: bb_2
-; out regs: R1
-   STORE_TAG R1, tnumber
-   STORE_DOUBLE R1, 2
-   JUMP bb_2
+bb_1:
+; successors: bb_2, bb_3
+; in regs: R0
+; out regs: R1, R2
+   STORE_TAG R1, tstring
+   STORE_TAG R2, tnumber
+   %6 = LOAD_TAG R0
+   JUMP_EQ_TAG %6, tnumber, bb_2, bb_3
 
 bb_2:
-; predecessors: bb_0, bb_fallback_1
-; in regs: R1
-   RETURN R1, 1i
+; predecessors: bb_0, bb_1
+; in regs: R1, R2
+   %8 = LOAD_TAG R1
+   CHECK_TAG %8, tnumber, exit(0)
+   RETURN R0, 0i
+
+bb_3:
+; predecessors: bb_0, bb_1
+; in regs: R1, R2
+   %13 = LOAD_TAG R1
+   CHECK_TAG %13, tnumber, exit(0)
+   RETURN R0, 0i
 

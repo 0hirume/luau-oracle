@@ -1,6 +1,11 @@
 
-        local t = {foo = 1, bar = 2}
-        if false then
-        elseif local x = t.@1 then
-        end
+        local mygame = {}
+
+        local char = (nil :: any) :: {
+            Humanoid: {
+                Animator: number
+            }
+        } & typeof(mygame.interesting)
+
+        char.Humanoid.@1
     

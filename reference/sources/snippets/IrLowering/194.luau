@@ -1,17 +1,14 @@
 
-; function foo($arg0) line 2
-bb_0:
-  CHECK_TAG R0, tnumber, exit(entry)
-  JUMP bb_2
-bb_2:
-  JUMP bb_bytecode_1
-bb_bytecode_1:
-  implicit CHECK_SAFE_ENV exit(0)
-  %7 = LOAD_DOUBLE R0
-  %8 = NUM_TO_UINT %7
-  %10 = BITAND_UINT %8, 31i
-  %11 = CMP_INT %10, 0i, not_eq
-  STORE_INT R1, %11
+; function foo() line 2
+bb_bytecode_0:
+  STORE_TAG R0, tnil
+  STORE_INT R1, 1i
   STORE_TAG R1, tboolean
-  INTERRUPT 7u
-  RETURN R1, 1i
+  STORE_DOUBLE R2, 4.75
+  STORE_TAG R2, tnumber
+  %5 = LOAD_TVALUE K1 (1, 2, 4), 0i, tvector
+  STORE_TVALUE R3, %5
+  %7 = LOAD_TVALUE K2 ('test'), 0i, tstring
+  STORE_TVALUE R4, %7
+  INTERRUPT 5u
+  RETURN R0, 5i

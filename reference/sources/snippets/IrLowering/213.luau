@@ -1,4 +1,6 @@
 
-local function foo(a: number): vector
-    return vector.create(a, a * 2.0)
+local function crossshuffle(v: vector, t: vector)
+    local tmp1 = vector.create(v.x, v.x, v.z)
+    local tmp2 = vector.create(t.y, t.z, t.x)
+    return vector.create(tmp1.z, tmp2.x, tmp1.y)
 end

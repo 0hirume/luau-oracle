@@ -1,1 +1,1 @@
- call() 
+ local a = [==[ hello world ]==] 

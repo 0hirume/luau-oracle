@@ -1,20 +1,14 @@
 
 bb_0:
-   %0 = LOAD_DOUBLE R0
-   STORE_DOUBLE R1, %0
-   STORE_DOUBLE R2, %0
-   STORE_DOUBLE R3, %0
-   %7 = ADD_NUM %0, %0
-   STORE_DOUBLE R4, %7
-   %9 = UNM_NUM %0
-   STORE_DOUBLE R5, %9
-   %11 = MUL_NUM %0, 3
-   STORE_DOUBLE R6, %11
-   STORE_DOUBLE R7, %0
-   STORE_DOUBLE R8, %9
-   %17 = MUL_NUM %0, 0.03125
-   STORE_DOUBLE R9, %17
-   %19 = DIV_NUM %0, 6
-   STORE_DOUBLE R10, %19
-   RETURN R1, 9i
+   STORE_TAG R2, tstring
+   %1 = LOAD_TVALUE R2, 0i, tstring
+   STORE_TVALUE R1, %1
+   %3 = NEW_TABLE 0u, 0u
+   STORE_POINTER R2, %3
+   STORE_TAG R2, ttable
+   STORE_TVALUE R0, %1
+   JUMP bb_fallback_1
+
+bb_fallback_1:
+   RETURN 1u
 

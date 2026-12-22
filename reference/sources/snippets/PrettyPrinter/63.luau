@@ -1,1 +1,1 @@
- local p=function(o, m, g,...)  return 77 end 
+ try f() catch    e then g() end 

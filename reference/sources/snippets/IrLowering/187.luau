@@ -1,6 +1,4 @@
 
-local function foo(a: vector)
-    local x = vector.zero
-    x += a
-    return x
+local function foo(a: mat3)
+    print(a, vec2.create(0, 0))
 end

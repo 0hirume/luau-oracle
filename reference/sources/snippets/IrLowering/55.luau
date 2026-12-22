@@ -1,4 +1,5 @@
 
-local function abs(a: vector)
-    return a:Abs()
+local function foo(a)
+    assert(type(a) == "number")
+    return a * 2
 end

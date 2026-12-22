@@ -1,22 +1,17 @@
 
-; function test($arg0, $arg1) line 2
+; function foo($arg0, $arg1) line 2
 bb_0:
-  CHECK_TAG R0, tnumber, exit(entry)
-  CHECK_TAG R1, tnumber, exit(entry)
-  JUMP bb_2
-bb_2:
+  CHECK_TAG R0, tvector, exit(entry)
+  CHECK_TAG R1, tvector, exit(entry)
+  JUMP bb_4
+bb_4:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  implicit CHECK_SAFE_ENV exit(0)
-  %15 = LOAD_DOUBLE R0
-  %16 = LOAD_DOUBLE R1
-  %18 = NUM_TO_FLOAT %15
-  %19 = NUM_TO_FLOAT %16
-  %27 = FLOAT_TO_NUM %18
-  %33 = FLOAT_TO_NUM %19
-  %42 = ADD_NUM %27, %33
-  %57 = ADD_NUM %42, 0
-  STORE_DOUBLE R3, %57
-  STORE_TAG R3, tnumber
-  INTERRUPT 16u
-  RETURN R3, 1i
+  SET_SAVEDPC 1u
+  %7 = CMP_ANY R0, R1, eq
+  STORE_INT R2, %7
+  STORE_TAG R2, tboolean
+  JUMP bb_bytecode_3
+bb_bytecode_3:
+  INTERRUPT 4u
+  RETURN R2, 1i

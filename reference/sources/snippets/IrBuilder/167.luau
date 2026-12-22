@@ -1,11 +1,15 @@
 
 bb_0:
-; in regs: R0, R2, R4
-   %0 = LOAD_DOUBLE R0
-   STORE_TAG R1, tnumber
-   STORE_DOUBLE R1, %0
-   DO_LEN R3, R2
-   %4 = LOAD_TAG R4
-   CHECK_TAG %4, tnumber, exit(1)
-   RETURN R0, 1i
+; in regs: R2, R3
+   %0 = LOAD_TAG R3
+   CHECK_TAG %0, tnumber, exit(0)
+   CALL R2, 0i, 1i
+   %5 = LOAD_TAG R2
+   CHECK_TAG %5, tnumber, bb_exit_1
+   ; exit sync: R1, {}
+   RETURN R2, 1i
+
+bb_exit_1:
+   STORE_SPLIT_TVALUE R1, tnumber, 2
+   JUMP exit(1)
 

@@ -1,12 +1,14 @@
 
-local m = 1
-
-local function foo()
-    local a = m
-    m = a
-    local b = m
-    m = b
-    return m + a + b
+--!optimize 1
+type t0 = {n0:any,[(any)&(()->true)]:Part}
+export type function t0()
 end
-
-function setm(x, y) m = x end
+for l0=0,# "DoubDoub" do
+do end
+local _ = true + l0
+for l0=47,# "Doub" do
+local _ = nil ~= not _ and ... % _
+do end
+end
+end
+do end

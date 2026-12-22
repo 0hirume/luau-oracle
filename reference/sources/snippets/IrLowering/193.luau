@@ -1,4 +1,4 @@
 
-local function foo(a: number)
-    return bit32.btest(a, 0x1f)
+local function foo()
+    return test.some_nil, test.some_boolean, test.some_number, test.some_vector, test.some_string
 end

@@ -1,26 +1,26 @@
 
-; function getsum($arg0) line 4
-; U0: vector
-; R0: vector from 0 to 14
-bb_bytecode_0:
-  CHECK_TAG R0, tvector, exit(0)
-  %2 = LOAD_FLOAT R0, 0i
-  %3 = FLOAT_TO_NUM %2
-  %8 = LOAD_FLOAT R0, 4i
-  %9 = FLOAT_TO_NUM %8
-  %18 = ADD_NUM %3, %9
-  %21 = GET_UPVALUE U0
-  STORE_TVALUE R4, %21
-  CHECK_TAG R4, tvector, bb_exit_1
-   ; exit sync: R5, R3, {%9, %18}
-  %25 = EXTRACT_VEC %21, 0i
-  %26 = FLOAT_TO_NUM %25
-  %35 = ADD_NUM %18, %26
-  STORE_TVALUE R3, %21
-  %42 = EXTRACT_VEC %21, 1i
-  %43 = FLOAT_TO_NUM %42
-  %52 = ADD_NUM %35, %43
-  STORE_DOUBLE R1, %52
-  STORE_TAG R1, tnumber
-  INTERRUPT 13u
-  RETURN R1, 1i
+; function eq($arg0, $arg1) line 2
+bb_0:
+  CHECK_TAG R0, tnumber, exit(entry)
+  %2 = LOAD_TAG R1
+  JUMP_EQ_TAG %2, tnil, bb_3, bb_4
+bb_4:
+  CHECK_TAG %2, tnumber, exit(entry)
+  JUMP bb_3
+bb_3:
+  JUMP bb_bytecode_1
+bb_bytecode_1:
+  JUMP_EQ_TAG R1, tnil, bb_bytecode_2, bb_5
+bb_5:
+  CHECK_TAG R1, tnumber, exit(2)
+  %13 = LOAD_DOUBLE R0
+  %15 = ADD_NUM %13, R1
+  STORE_DOUBLE R2, %15
+  STORE_TAG R2, tnumber
+  INTERRUPT 3u
+  RETURN R2, 1i
+bb_bytecode_2:
+  %20 = LOAD_TVALUE R0, 0i, tnumber
+  STORE_TVALUE R2, %20
+  INTERRUPT 5u
+  RETURN R2, 1i

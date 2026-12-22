@@ -1,31 +1,31 @@
 
 ; function foo($arg0, $arg1, $arg2) line 2
-; R3: any from 0 to 10
-bb_bytecode_0:
-; successors: bb_fallback_1, bb_2
-; in regs: R0, R1, R2
-; out regs: R3
-  %0 = LOAD_TVALUE R0
-  STORE_TVALUE R3, %0
-  SET_SAVEDPC 3u
-  CONSTRUCT R4, R3, 0u
-  FALLBACK_SETTABLEKS 3u, R1, R4, K0 ('x')
-  FALLBACK_SETTABLEKS 5u, R2, R4, K1 ('y')
-  CHECK_TAG R4, tobject, bb_fallback_1
-  %9 = LOAD_TVALUE R4, 0i, tobject
-  STORE_TVALUE R3, %9
+; R0: buffer [argument]
+; R1: number [argument]
+bb_0:
+  CHECK_TAG R0, tbuffer, exit(entry)
+  CHECK_TAG R1, tnumber, exit(entry)
   JUMP bb_2
 bb_2:
-; predecessors: bb_bytecode_0, bb_fallback_1
-; in regs: R3
-  INTERRUPT 9u
-  RETURN R3, 1i
-bb_fallback_1:
-; predecessors: bb_bytecode_0
-; successors: bb_2
-; in regs: R3, R4
-; out regs: R3
+  JUMP bb_bytecode_1
+bb_bytecode_1:
+  implicit CHECK_SAFE_ENV exit(0)
+  %6 = LOAD_TVALUE R0, 0i, tbuffer
+  STORE_TVALUE R4, %6
+  %8 = LOAD_TVALUE R1, 0i, tnumber
+  STORE_TVALUE R5, %8
+  %10 = LOAD_TVALUE R2
+  STORE_TVALUE R6, %10
+  STORE_DOUBLE R7, 0
+  STORE_TAG R7, tnumber
+  CHECK_TAG R2, tnumber, exit(5)
+  %22 = LOAD_POINTER R0
+  %23 = LOAD_DOUBLE R1
+  %24 = NUM_TO_INT %23
+  CHECK_BUFFER_LEN %22, %24, 0i, 4i, undef, exit(5)
+  %26 = LOAD_DOUBLE R2
+  %27 = NUM_TO_UINT %26
+  BUFFER_WRITEI32 %22, %24, %27, tbuffer
+  ADJUST_STACK_TO_REG R3, 0i
   INTERRUPT 8u
-  SET_SAVEDPC 9u
-  CALL R3, 1i, 1i
-  JUMP bb_2
+  RETURN R3, -1i

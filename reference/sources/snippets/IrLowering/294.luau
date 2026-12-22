@@ -1,5 +1,6 @@
 
-local function f(...)
-    local b, t = ...
-    t[buffer.readi8(b, -52436992 * -52436992)] /= buffer.readi8(b, -52436992 * 52436991)
+local _ = math.exp,_(),_
+local _ = math._,_(_(_),_(_ and _),_(_(_),_,_,_()),`{nil}`),_
+for l41=_,_ do
 end
+l0 -= _(0,_(# _,_(_),_(_(_),_(_),_,_()),`{nil}`))

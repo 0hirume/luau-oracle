@@ -1,4 +1,1 @@
-
-        f();
-        (g or f)()
-    
+ call "string" 

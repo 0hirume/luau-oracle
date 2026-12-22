@@ -1,6 +1,6 @@
 
-        local t = {foo = 1, bar = 2}
-        while local x = t do
-            x.@1
+        local one = 4
+        local two = "hello"
+        if local x: number = o@1 then
         end
     

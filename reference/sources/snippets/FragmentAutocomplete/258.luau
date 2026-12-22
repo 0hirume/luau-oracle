@@ -1,10 +1,12 @@
+--!strict
+local A = require(game.A)
+export class Other
+    public otherShown: number
+    private _otherSecret: number
 
-type Test = {name: string, age: number}
-local function getTester(): Test? return nil end
-local function sample()
-    if local outer = getTester() then
-        if local inner = getTester() then
-
-        end
+    function inspect(self)
+        local thing: A.Thing = A.Thing { shown = 0 }
+        local a = thing.@1;
+        local b = self.@2;
     end
 end

@@ -1,4 +1,4 @@
 
-local function foo(a: number, b: number)
-    return bit32.extract(a, b, 4)
+local function foo(a: number)
+    return math.isnan(a)
 end

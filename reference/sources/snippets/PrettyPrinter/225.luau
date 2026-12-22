@@ -1,1 +1,1 @@
- type _ = Packed<  ()> 
+ for x: number, y   : number in ... do end 

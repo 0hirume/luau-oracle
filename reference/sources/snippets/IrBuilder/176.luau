@@ -1,13 +1,11 @@
 
 bb_0:
-   %0 = LOAD_TVALUE R0
-   %1 = TAG_VECTOR %0
-   %2 = UNTAG_VECTOR %1
-   %4 = DOT_VEC %0, %2, 3i
-   %5 = DOT_VEC %1, %2, 4i
-   %6 = FLOAT_TO_NUM %4
-   STORE_DOUBLE R1, %6
-   %8 = FLOAT_TO_NUM %5
-   STORE_DOUBLE R2, %8
-   RETURN R1, 2i
+; in regs: R0, R2, R4
+   %0 = LOAD_DOUBLE R0
+   STORE_TAG R1, tnumber
+   STORE_DOUBLE R1, %0
+   DO_LEN R3, R2
+   %4 = LOAD_TAG R4
+   CHECK_TAG %4, tnumber, exit(1)
+   RETURN R0, 1i
 

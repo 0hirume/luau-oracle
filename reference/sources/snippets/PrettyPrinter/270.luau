@@ -1,1 +1,1 @@
- type Foo = {   bar: number, } 
+ type a = [==[ hello world ]==] 

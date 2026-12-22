@@ -1,7 +1,8 @@
 
-local function foo(a: number, b: number)
-    local a = bit32.band(bit32.bor(a, 0) - bit32.bor(b, 0), 0xffff)
-    local b = bit32.band(bit32.bor(a, 0) - 127, 0xffff)
-    local c = bit32.band(254 - bit32.bor(a, 1), 0xffff)
-    return a, b, c
+local function foo(buf: buffer)
+    buffer.writef64(buf, 0, 3.14)
+    local u1 = buffer.writeu8(buf, 4, 170)
+    local u2 = buffer.writeu8(buf, 5, 187)
+    local u3 = buffer.writeu8(buf, 0, 255)
+    return buffer.readf64(buf, 0), u1, u2, u3
 end

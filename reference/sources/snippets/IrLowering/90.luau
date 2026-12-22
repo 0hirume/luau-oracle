@@ -1,28 +1,26 @@
 
-; function eq($arg0, $arg1) line 2
+; function getxy($arg0) line 2
 bb_0:
-  %0 = LOAD_TAG R0
-  JUMP_EQ_TAG %0, tnil, bb_3, bb_4
-bb_4:
-  CHECK_TAG %0, tnumber, exit(entry)
-  JUMP bb_3
-bb_3:
-  CHECK_TAG R1, tnumber, exit(entry)
-  JUMP bb_5
-bb_5:
+  CHECK_TAG R0, tuserdata, exit(entry)
+  JUMP bb_2
+bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  JUMP_EQ_TAG R0, tnil, bb_bytecode_2, bb_6
-bb_6:
-  CHECK_TAG R0, tnumber, exit(2)
-  %14 = LOAD_DOUBLE R0
-  %16 = ADD_NUM %14, R1
-  STORE_DOUBLE R2, %16
-  STORE_TAG R2, tnumber
-  INTERRUPT 3u
-  RETURN R2, 1i
-bb_bytecode_2:
-  %21 = LOAD_TVALUE R1, 0i, tnumber
-  STORE_TVALUE R2, %21
-  INTERRUPT 5u
-  RETURN R2, 1i
+  FALLBACK_NAMECALL 0u, R2, R0, K0 ('GetX')
+  INTERRUPT 2u
+  SET_SAVEDPC 4u
+  CALL R2, 1i, 1i
+  FALLBACK_NAMECALL 4u, R3, R0, K1 ('GetY')
+  INTERRUPT 6u
+  SET_SAVEDPC 8u
+  CALL R3, 1i, 1i
+  CHECK_TAG R2, tnumber, bb_fallback_3
+  CHECK_TAG R3, tnumber, bb_fallback_3
+  %20 = LOAD_DOUBLE R2
+  %22 = ADD_NUM %20, R3
+  STORE_DOUBLE R1, %22
+  STORE_TAG R1, tnumber
+  JUMP bb_4
+bb_4:
+  INTERRUPT 9u
+  RETURN R1, 1i

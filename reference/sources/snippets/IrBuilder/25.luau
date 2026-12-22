@@ -1,7 +1,10 @@
 
 bb_0:
-   STORE_DOUBLE R0, 8
-   STORE_DOUBLE R0, 4
-   STORE_DOUBLE R0, 4
    RETURN 0u
+
+bb_2:
+   JUMP bb_3
+
+bb_3:
+   RETURN 1u
 

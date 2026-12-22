@@ -1,1 +1,1 @@
- call(arg1 ,arg3 ,arg3) 
+ local x = [=[\v<((do|load)file|require)\s*\(?['"]\zs[^'"]+\ze['"]]=] 

@@ -1,9 +1,6 @@
 
 bb_0:
 ; in regs: R0
-   %0 = LOAD_TAG R0
-   CHECK_TAG %0, tnumber, exit(1)
-   STORE_TAG R1, tnumber
-   STORE_DOUBLE R1, 2
-   RETURN R1, 1i
+   %0 = CMP_ANY R0, R0, eq
+   RETURN R0, 0i
 

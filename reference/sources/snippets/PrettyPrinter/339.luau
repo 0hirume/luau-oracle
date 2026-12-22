@@ -1,1 +1,1 @@
- local x: nil? 
+ type Foo = () -> (  string, number) 

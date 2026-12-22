@@ -1,3 +1,4 @@
 
-        local b = require(game.B)
+        local a = require(game.A)
+        return {b = 2}
     

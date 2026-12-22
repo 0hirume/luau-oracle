@@ -1,1 +1,3 @@
-type foo = { ["hello" number }
+
+do
+    print("hello world")

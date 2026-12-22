@@ -1,7 +1,6 @@
 
-        local t = {}
-        while local x = t do
-            @1
+        local thing = {}
+        if false then
+        elseif local x = @1 then
         end
-        @2
     

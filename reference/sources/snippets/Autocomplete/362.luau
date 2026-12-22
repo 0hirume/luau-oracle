@@ -1,7 +1,7 @@
 
-        local x = true
-        while x and @1 do
+        local t = {}
+        while local x = t do
+            @1
         end
-        while not @2 do
-        end
+        @2
     

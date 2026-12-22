@@ -1,6 +1,10 @@
 
-        local one = 4
-        local two = "hello"
-        if local x: number = o@1 then
-        end
+local ModuleTable = {}
+function ModuleTable:GenericFunctionInsideATable<T>(value: T): T
+    return value
+end
+
+local myString = "hello"
+local myNumber = 42
+ModuleTable:GenericFunctionInsideATable<<string>>(@1)
     

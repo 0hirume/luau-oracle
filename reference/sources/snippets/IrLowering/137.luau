@@ -1,13 +1,9 @@
 
-local function getsum(n)
-    local seqsum = 0
-    for i = 1,n do
-        if i < 10 then
-            seqsum += i
-        else
-            seqsum *= i
-        end
+local function getsum(x, c)
+    local v = vector(x, 2, 3)
+    if c then
+        return v.X + v.Y
+    else
+        return v.Z
     end
-
-    return seqsum
 end

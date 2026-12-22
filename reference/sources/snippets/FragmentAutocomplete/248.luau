@@ -1,6 +1,15 @@
-
-type function test(t: type)
-    return types.number
+--!strict
+open class Base
+    public baseValue: number
+    private _baseValue: number
 end
 
-local x = types.@1
+class Derived extends Base
+    public derivedValue: string
+    private _derivedValue: string
+
+    function inspect(self, base: Base)
+
+
+    end
+end

@@ -1,4 +1,5 @@
 
-        local a = require(game.A)
-        export type Shape = { x: number, y: number }
+        local b = require(game.B)
+        local x: string = 1
+        export local a = 1
     

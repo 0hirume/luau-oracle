@@ -1,4 +1,9 @@
 
-        local t = {foo = 1, bar = 2}
-        local r = if local x = t then x.@1 else nil
+        type Test = {name: string, age: number}
+        local function getTester(): Test? return nil end
+        local function sample()
+            if local myTest = getTester() then
+                @1
+            end
+        end
     

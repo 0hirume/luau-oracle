@@ -1,8 +1,17 @@
+--!strict
+class Counter
+    public value: number
+    private _count: number
 
-type Test = {name: string, age: number}
-local function getTester(): Test? return nil end
-local function sample()
-    if local myTest = getTester() then
-
+    function __init(self, count: number)
+        self.value = count
+        self._count = count
     end
 end
+
+local function inspect(counter: Counter)
+    local a = counter.@1;
+end
+
+local counter = Counter(0)
+local b = counter.@2;

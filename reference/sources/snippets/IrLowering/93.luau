@@ -1,8 +1,4 @@
 
-function eq(a: string, b: string?, c: {string}?, d: number?, e: {x: number}, f: number?)
-  if b then
-    return a
-  else
-    return c
-  end
+function eq(a: number?, b: number)
+  return if a ~= nil then a + b else b
 end

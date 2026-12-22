@@ -1,7 +1,7 @@
 
-local function foo(a, b)
-    if type(a) == "number" then
-        return a + b
-    end
-    return nil
+local function foo(name, a, b, ...)
+    name = typeof((...))
+    a = a + 1
+    a, b = ...
+    return name == "number"
 end

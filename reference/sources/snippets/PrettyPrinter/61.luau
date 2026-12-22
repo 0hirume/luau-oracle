@@ -1,5 +1,1 @@
-
-    repeat
-        print()
-    until
-        f(x) 
+ try    f() catch e then g() end 

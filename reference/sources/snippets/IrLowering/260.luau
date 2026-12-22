@@ -1,32 +1,27 @@
 
-; function foo($arg0, $arg1, $arg2, $arg3, $arg4) line 2
+; function foo($arg0, $arg1) line 2
 bb_0:
   CHECK_TAG R0, tbuffer, exit(entry)
   CHECK_TAG R1, tnumber, exit(entry)
-  CHECK_TAG R2, tnumber, exit(entry)
-  CHECK_TAG R3, tnumber, exit(entry)
-  CHECK_TAG R4, tnumber, exit(entry)
   JUMP bb_2
 bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
   implicit CHECK_SAFE_ENV exit(0)
-  %16 = LOAD_DOUBLE R1
-  %17 = LOAD_DOUBLE R2
-  %26 = LOAD_POINTER R0
-  %27 = LOAD_DOUBLE R3
-  %28 = NUM_TO_INT %27
-  CHECK_BUFFER_LEN %26, %28, 0i, 4i, undef, bb_exit_5
-   ; exit sync: R5, {%16, %17}
-  %30 = BUFFER_READI32 %26, %28, tbuffer
-  %31 = INT_TO_NUM %30
-  %41 = LOAD_DOUBLE R4
-  %42 = NUM_TO_INT %41
-  CHECK_BUFFER_LEN %26, %42, 0i, 4i, undef, bb_exit_6
-   ; exit sync: R6, R5, {%31, %16, %17}
-  %44 = BUFFER_READI32 %26, %42, tbuffer
-  %45 = INT_TO_NUM %44
-  %55 = ADD_NUM %31, %45
-  STORE_SPLIT_TVALUE R5, tnumber, %55
-  INTERRUPT 16u
-  RETURN R5, 1i
+  %13 = LOAD_POINTER R0
+  %14 = LOAD_DOUBLE R1
+  %15 = NUM_TO_INT %14
+  CHECK_BUFFER_LEN %13, %15, -1i, 7i, %14, exit(2)
+  %17 = BUFFER_READI8 %13, %15, tbuffer
+  %18 = INT_TO_NUM %17
+  %37 = ADD_INT %15, 4i
+  %39 = BUFFER_READI8 %13, %37, tbuffer
+  %40 = INT_TO_NUM %39
+  %50 = ADD_NUM %18, %40
+  %68 = ADD_INT %15, -1i
+  %70 = BUFFER_READF64 %13, %68, tbuffer
+  %80 = ADD_NUM %50, %70
+  STORE_DOUBLE R2, %80
+  STORE_TAG R2, tnumber
+  INTERRUPT 23u
+  RETURN R2, 1i

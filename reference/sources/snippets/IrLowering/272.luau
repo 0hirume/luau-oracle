@@ -1,10 +1,7 @@
 
-local function foo(a, b)
-    a = a or 0
-    b = b or 0
-    return a + b
-end
--- when a function like 'foo' is inlined, those 'default values' collapse
-local function bar()
-    return foo(3, 4)
+local function foo(a: number, b: number)
+    local a = bit32.band(bit32.bor(a, 0) + 0.75, 0xffff)
+    local b = bit32.band(bit32.bor(a, 0) + 1e30, 0xffff)
+    local c = bit32.band(1e30 + bit32.bor(a, 1), 0xffff)
+    return a, b, c
 end

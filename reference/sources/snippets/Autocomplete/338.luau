@@ -1,5 +1,10 @@
 
-        local thing = {}
-        if local x = @1 then
+        class Bar
+            public value: number
+            function new()
+                return Bar { value = 0 }
+            end
         end
+
+        Bar.@1
     

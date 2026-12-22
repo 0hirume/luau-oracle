@@ -1,4 +1,4 @@
 
-local function foo(a: vector, b)
-    return a == b
+local function test(v: vertex)
+    return v.uv.X * v.uv.Y
 end

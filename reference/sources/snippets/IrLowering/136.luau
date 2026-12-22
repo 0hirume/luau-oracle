@@ -1,38 +1,25 @@
 
-; function getsum($arg0, $arg1) line 4
-; U0: vector
-bb_bytecode_0:
-  implicit CHECK_SAFE_ENV exit(0)
-  CHECK_TAG R0, tnumber, bb_exit_4
-   ; exit sync: R5, R4, {}
-  %11 = LOAD_DOUBLE R0
-  %14 = NUM_TO_FLOAT %11
-  STORE_VECTOR R2, %14, 2, 3
-  STORE_TAG R2, tvector
-  %20 = LOAD_TVALUE R2, 0i, tvector
-  SET_UPVALUE U0, %20, tvector
-  JUMP_IF_FALSY R1, bb_bytecode_1, bb_3
-bb_3:
-  %23 = GET_UPVALUE U0
-  STORE_TVALUE R3, %23
-  CHECK_TAG R3, tvector, exit(11)
-  %27 = EXTRACT_VEC %23, 0i
-  %28 = FLOAT_TO_NUM %27
-  STORE_TVALUE R4, %23
-  %35 = EXTRACT_VEC %23, 1i
-  %36 = FLOAT_TO_NUM %35
-  %45 = ADD_NUM %28, %36
-  STORE_DOUBLE R2, %45
-  STORE_TAG R2, tnumber
-  INTERRUPT 17u
-  RETURN R2, 1i
+; function foo($arg0, $arg1, $arg2) line 2
+bb_0:
+  CHECK_TAG R0, ttable, exit(entry)
+  JUMP bb_2
+bb_2:
+  JUMP bb_bytecode_1
 bb_bytecode_1:
-  %50 = GET_UPVALUE U0
-  STORE_TVALUE R2, %50
-  CHECK_TAG R2, tvector, exit(19)
-  %54 = EXTRACT_VEC %50, 2i
-  %55 = FLOAT_TO_NUM %54
-  STORE_DOUBLE R2, %55
-  STORE_TAG R2, tnumber
-  INTERRUPT 21u
-  RETURN R2, 1i
+  %6 = LOAD_POINTER R0
+  CHECK_ARRAY_SIZE %6, 0i, bb_fallback_3
+  CHECK_NO_METATABLE %6, bb_fallback_3
+  CHECK_READONLY %6, bb_fallback_3
+  %10 = GET_ARR_ADDR %6, 0i
+  %11 = LOAD_TVALUE R1
+  STORE_TVALUE %10, %11, 0i
+  BARRIER_TABLE_FORWARD %6, R1, undef
+  JUMP bb_linear_9
+bb_linear_9:
+  CHECK_ARRAY_SIZE %6, 1i, bb_fallback_5
+  %51 = LOAD_TVALUE R2
+  STORE_TVALUE %10, %51, 16i
+  BARRIER_TABLE_FORWARD %6, R2, undef
+  STORE_TVALUE R3, %11
+  INTERRUPT 3u
+  RETURN R3, 1i

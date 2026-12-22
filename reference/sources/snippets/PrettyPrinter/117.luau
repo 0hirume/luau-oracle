@@ -1,1 +1,1 @@
- type Foo<  X, Y, Z...> = string 
+ type    Foo = string 

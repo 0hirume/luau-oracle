@@ -1,7 +1,3 @@
 
-        local s:string='str'
-        local t:{a:number,b:boolean}={a=1,b=false}
-        local function fn(): number
-            return 10
-        end
+        if (t < 1) then return c/2*t*t + b end;
     

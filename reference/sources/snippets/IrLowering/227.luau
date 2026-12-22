@@ -1,4 +1,5 @@
 
-local function foo(buf: buffer, a: number)
-    return buffer.readi32(buf, a) + buffer.readi32(buf, a + 4) + buffer.readi32(buf, a + 8)
+local function test(x: number, y: number)
+    local vec = vector.create(x, y, 0)
+    return vec.X + vec.Y + vec.Z
 end

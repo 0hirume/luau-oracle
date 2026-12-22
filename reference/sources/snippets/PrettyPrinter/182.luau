@@ -1,4 +1,1 @@
-
-        function foo()
-        end;
-    
+ local test = 1; 

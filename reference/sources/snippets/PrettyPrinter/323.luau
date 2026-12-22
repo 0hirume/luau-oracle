@@ -1,1 +1,1 @@
- type Foo = () -> (  ) 
+ type Foo = <X,   Y, Z...>() -> () 

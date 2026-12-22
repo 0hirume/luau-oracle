@@ -1,3 +1,1 @@
-
-local function foo() : (number, string -> ()
-end
+type foo = { ["hello" : number }

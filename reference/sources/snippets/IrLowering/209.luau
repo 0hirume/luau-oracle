@@ -1,4 +1,4 @@
 
-local function test(v: vertex)
-    return v.normal.X * v.normal.X + v.normal.Y * v.normal.Y
+local function shuffle(v: vector)
+    return v.x * v.x + v.y * v.y
 end

@@ -1,4 +1,4 @@
 
-        for i,v in ... do
-        end;
+        f();
+        (g or f)()
     

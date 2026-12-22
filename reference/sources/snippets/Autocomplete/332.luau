@@ -1,14 +1,8 @@
 
-        export type T = {
-            prop: number
+        local foo = {
+            Element1 = "Value1",
+            Element2 = "Value2",
         }
-        local function make(): MakeT
-            return nil :: any
-        end
-
-        type MakeT = typeof(make()) & T
-
-        local var: MakeT = nil :: any
-
-        @1
+        local function bar<T>(key: keyof<typeof(foo)>&T) end
+        bar("@1")
     

@@ -1,6 +1,7 @@
 
-local function foo(x)
-    local v: vec2? = x
-    return v
+type foo = bar
+type bar = foo
+
+local function meow(foo: foo, bar: bar)
+  return foo + bar
 end
-return foo

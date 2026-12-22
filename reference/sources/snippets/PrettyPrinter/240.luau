@@ -1,1 +1,1 @@
- a +=   1 
+ type _ = Packed<()  > 

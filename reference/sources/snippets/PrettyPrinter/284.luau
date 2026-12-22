@@ -1,6 +1,1 @@
-
-        type Foo = {
-            [number]: string,
-            property: number,
-        }
-    
+ type Foo = {    [string]: number } 

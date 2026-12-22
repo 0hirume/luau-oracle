@@ -4,7 +4,7 @@ class Point
 end
 
 local function f(v: unknown)
-    if class.isinstance(v, Point) then
+    if class.isa(v, Point) then
         local s = v
     else
         local s = v

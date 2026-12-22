@@ -1,4 +1,6 @@
 
-        while local x = @1 do
+        local t = {}
+        while const x = t do
+            @1
         end
     

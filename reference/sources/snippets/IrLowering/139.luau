@@ -1,5 +1,11 @@
 
-local function getsum(x, y)
-    x = vector(1, y, 3)
-    return x.Y + x.Z
+local v = ...
+
+local function getsum(x, c)
+    v = vector(x, 2, 3)
+    if c then
+        return v.X + v.Y
+    else
+        return v.Z
+    end
 end

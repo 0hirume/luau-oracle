@@ -11,16 +11,16 @@ bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
   implicit CHECK_SAFE_ENV exit(0)
-  %16 = FLOOR_NUM R0
-  %24 = CEIL_NUM R1
-  %34 = ADD_NUM %16, %24
-  %41 = ROUND_NUM R2
-  %51 = ADD_NUM %34, %41
-  %58 = SQRT_NUM R3
-  %68 = ADD_NUM %51, %58
-  %75 = ABS_NUM R4
-  %85 = ADD_NUM %68, %75
-  STORE_DOUBLE R5, %85
+  %17 = FLOOR_NUM R0
+  %26 = CEIL_NUM R1
+  %36 = ADD_NUM %17, %26
+  %44 = ROUND_NUM R2
+  %54 = ADD_NUM %36, %44
+  %62 = SQRT_NUM R3
+  %72 = ADD_NUM %54, %62
+  %80 = ABS_NUM R4
+  %90 = ADD_NUM %72, %80
+  STORE_DOUBLE R5, %90
   STORE_TAG R5, tnumber
   INTERRUPT 29u
   RETURN R5, 1i

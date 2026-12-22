@@ -1,1 +1,1 @@
- function p<X, Y, Z...>(o: string, m: number, ...: any):    string end 
+ function p<X, Y, Z...>(o: string  , m: number, ...: any): string end 

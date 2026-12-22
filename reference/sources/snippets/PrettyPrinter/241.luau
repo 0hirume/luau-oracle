@@ -1,4 +1,8 @@
 
-local function foo<T,S...>(a: T, ...: S...) return 1 end
-local f: <T,S...>(T, S...)->(number) = foo
+local a = 1
+local b = -1
+local c = true
+local d = not c
+local e = 'hello'
+local d = #e
     

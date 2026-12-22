@@ -1,1 +1,1 @@
- type function   foo() end 
+ local _ = `hello {name}` 

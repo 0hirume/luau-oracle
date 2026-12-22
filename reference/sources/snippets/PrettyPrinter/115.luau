@@ -1,1 +1,1 @@
- type Foo<X, Y, Z...> = string 
+ return 1,  2 

@@ -1,5 +1,10 @@
 
-        if init then
-            x = string.sub(x, utf8.offset(x, init));
-        end;
+        foo()
+
+        do
+            local bar=baz()
+            quux()
+        end
+
+        foo2()
     

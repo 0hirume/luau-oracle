@@ -1,1 +1,1 @@
- type Foo = { read string } 
+ type a = 'hello world' 

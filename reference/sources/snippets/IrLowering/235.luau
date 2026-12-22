@@ -1,11 +1,4 @@
 
-local function foo(buf: buffer, pos: number, a: number, b: number, c: number)
-    buffer.writei32(buf, pos, a)
-    pos += 4
-    buffer.writei32(buf, pos, b)
-    pos += 4
-    buffer.writei32(buf, pos, c)
-    pos += 4
-
-    return pos
+local function foo(buf: buffer, a: number)
+    return buffer.readi32(buf, a + 8) + buffer.readi32(buf, a + 4) + buffer.readi32(buf, a + 0)
 end

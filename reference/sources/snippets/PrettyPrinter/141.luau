@@ -1,1 +1,6 @@
- function foo.bar.baz:quux() end 
+
+        local t={
+            eggs='Tasty',
+            avocado='more like awesomecavo amirite'
+        }
+    

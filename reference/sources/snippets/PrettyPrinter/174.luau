@@ -1,5 +1,1 @@
-
-local test = (
-    x
-)
-    
+ call 'string' 

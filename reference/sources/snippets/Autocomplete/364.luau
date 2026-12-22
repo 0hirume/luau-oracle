@@ -1,6 +1,6 @@
 
-        if l@1 then
-        elseif l@2 then
+        local t = {foo = 1, bar = 2}
+        while local x = t do
+            x.@1
         end
-        if @3
     

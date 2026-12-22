@@ -1,40 +1,68 @@
 
-; function foo($arg0, $arg1, $arg2) line 2
+; function storeloadpreserve($arg0) line 2
 bb_0:
   CHECK_TAG R0, tbuffer, exit(entry)
-  CHECK_TAG R1, tnumber, exit(entry)
-  CHECK_TAG R2, tstring, exit(entry)
-  JUMP bb_2
-bb_2:
+  JUMP bb_26
+bb_26:
   JUMP bb_bytecode_1
 bb_bytecode_1:
   implicit CHECK_SAFE_ENV exit(0)
-  %11 = LOAD_DOUBLE R1
-  %12 = NUM_TO_UINT %11
-  %24 = LOAD_POINTER R0
-  %26 = TRUNCATE_UINT %12
-  CHECK_BUFFER_LEN %24, %26, 0i, 4i, undef, bb_exit_9
-   ; exit sync: R5, {%12}
-  %28 = BUFFER_READI32 %24, %26, tbuffer
-  %29 = INT_TO_NUM %28
-  STORE_DOUBLE R3, %29
-  STORE_TAG R3, tnumber
-  CHECK_BUFFER_LEN %24, %28, 0i, 4i, undef, exit(15)
-  %42 = BUFFER_READI32 %24, %28, tbuffer
-  %43 = UINT_TO_NUM %42
-  STORE_DOUBLE R4, %43
-  STORE_TAG R4, tnumber
-  CHECK_BUFFER_LEN %24, %42, 0i, 4i, undef, exit(22)
-  %56 = BUFFER_READI32 %24, %42, tbuffer
-  %57 = INT_TO_NUM %56
-  STORE_SPLIT_TVALUE R5, tnumber, %57
-  %64 = LOAD_POINTER R2
-  %65 = STRING_LEN %64
-  CHECK_BUFFER_LEN %24, %65, 0i, 4i, undef, bb_exit_10
-   ; exit sync: R8, {%65}
-  %79 = BUFFER_READI32 %24, %65, tbuffer
-  %80 = UINT_TO_NUM %79
-  STORE_DOUBLE R6, %80
-  STORE_TAG R6, tnumber
-  INTERRUPT 38u
-  RETURN R3, 4i
+  %18 = LOAD_POINTER R0
+  CHECK_BUFFER_LEN %18, 0i, 0i, 4i, undef, bb_exit_69
+   ; exit sync: R4, R3, {}
+  BUFFER_WRITEI32 %18, 0i, -1i, tbuffer
+  JUMP bb_bytecode_3
+bb_bytecode_3:
+  JUMP bb_30
+bb_30:
+  JUMP bb_bytecode_5
+bb_bytecode_5:
+  JUMP bb_33
+bb_33:
+  BUFFER_WRITEI32 %18, 0i, -1i, tbuffer
+  JUMP bb_bytecode_7
+bb_bytecode_7:
+  JUMP bb_37
+bb_37:
+  JUMP bb_bytecode_9
+bb_bytecode_9:
+  JUMP bb_40
+bb_40:
+  BUFFER_WRITEI16 %18, 0i, 65535i, tbuffer
+  JUMP bb_bytecode_11
+bb_bytecode_11:
+  JUMP bb_44
+bb_44:
+  JUMP bb_bytecode_13
+bb_bytecode_13:
+  JUMP bb_47
+bb_47:
+  BUFFER_WRITEI16 %18, 0i, 65535i, tbuffer
+  JUMP bb_bytecode_15
+bb_bytecode_15:
+  JUMP bb_51
+bb_51:
+  JUMP bb_bytecode_17
+bb_bytecode_17:
+  JUMP bb_54
+bb_54:
+  BUFFER_WRITEI8 %18, 0i, -1i, tbuffer
+  JUMP bb_bytecode_19
+bb_bytecode_19:
+  JUMP bb_58
+bb_58:
+  JUMP bb_bytecode_21
+bb_bytecode_21:
+  JUMP bb_61
+bb_61:
+  BUFFER_WRITEI16 %18, 0i, -1i, tbuffer
+  JUMP bb_bytecode_23
+bb_bytecode_23:
+  JUMP bb_65
+bb_65:
+  JUMP bb_bytecode_25
+bb_bytecode_25:
+  JUMP bb_68
+bb_68:
+  INTERRUPT 228u
+  RETURN R0, 0i

@@ -1,4 +1,6 @@
 
-local tbl: { onHeartbeat: (number) -> (), onSimulate: (number) -> (), everyFrame: () -> () } = {}
+type function test(t: type)
+    return types.number
+end
 
-function tbl.on@1
+local x = typ@1

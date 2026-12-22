@@ -1,6 +1,4 @@
 
-        local B = require(game.B)
-        function B.foobar()
-        end
-        export local a_val = 1
+        local a = require(game.A)
+        export local b_val = 2
     

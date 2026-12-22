@@ -1,5 +1,5 @@
 
-function eq(a: number, b: number, limit)
-  if not limit then limit = 0.125 end
-  return math.abs(a - b) <= limit
+local function setxy(a: Point)
+    a.x = 3
+    a.y = 4
 end

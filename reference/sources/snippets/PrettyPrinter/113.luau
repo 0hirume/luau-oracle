@@ -1,1 +1,1 @@
- export type Foo = string 
+ return    1 

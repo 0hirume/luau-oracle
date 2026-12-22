@@ -1,4 +1,8 @@
 
-type Packed<T = string, U = T, V... = ...boolean, W... = (T, U, V...)> = (T, U, V...)->(W...)
-local a: Packed<number>
+local _ =   -1
+local _ = -  1
+local _ =   not true
+local _ = not   true
+local _ =   #e
+local _ = #  e
     

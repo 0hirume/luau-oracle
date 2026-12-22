@@ -1,9 +1,7 @@
 
-        type Test = {name: string, age: number}
-        local function getTester(): Test? return nil end
-        local function sample()
-            while local myTest = getTester() do
-                @1
-            end
+        local one = 4
+        local two = "hello"
+        if false then
+        elseif local x: number = o@1 then
         end
     

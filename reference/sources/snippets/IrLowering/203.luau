@@ -1,4 +1,4 @@
 
-local function shuffle(v: vector)
-    return v.x * v.x + v.y * v.y
+local function foo(a: number, b: number)
+    return bit32.extract(a, b, 4)
 end

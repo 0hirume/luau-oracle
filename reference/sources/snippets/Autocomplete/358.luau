@@ -1,5 +1,4 @@
 
-        local t = {foo = 1, bar = 2}
-        while local x = t.@1 do
-        end
+        local thing = {}
+        local r = if local x = @1 then x else nil
     

@@ -1,10 +1,5 @@
 
 local function f(...)
-    local _
-    table.insert(_,insert)
-    repeat
-    table.insert(_,insert)
-    local l0 = "",{_=_,_=_,n0=_,n0=_,n0=_,n1=_,_=_,n0=_,}
-    _ = nil
-    until ...
+    local b, t = ...
+    t[buffer.readi8(b, -52436992 * -52436992)] /= buffer.readi8(b, -52436992 * 52436991)
 end

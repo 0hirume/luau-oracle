@@ -1,6 +1,1 @@
-
-        local t = {
-            ["my first value"] = "x";
-            ["my second value"] = "y";
-        }
-    
+ local t={[5]='five',[6]='six'} 

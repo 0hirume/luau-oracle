@@ -1,12 +1,11 @@
 
-local function foo(zero: number, b1: buffer, b2: buffer)
-    buffer.writei8(b1, zero + 0, buffer.readi8(b1, zero + 0))
-    buffer.writeu8(b1, zero + 0, buffer.readu8(b1, zero + 0))
+local function foo(buf: buffer, pos: number, a: number, b: number, c: number)
+    buffer.writei32(buf, pos, a)
+    pos += 4
+    buffer.writei32(buf, pos, b)
+    pos += 4
+    buffer.writei32(buf, pos, c)
+    pos += 4
 
-    buffer.writei8(b2, zero + 0, buffer.readi8(b2, zero + 0))
-    buffer.writeu8(b2, zero + 0, buffer.readu8(b2, zero + 0))
-    buffer.writei8(b2, zero + 1, buffer.readi8(b2, zero + 1))
-    buffer.writeu8(b2, zero + 1, buffer.readu8(b2, zero + 1))
-    buffer.writei16(b2, zero + 0, buffer.readi16(b2, zero + 0))
-    buffer.writeu16(b2, zero + 0, buffer.readu16(b2, zero + 0))
+    return pos
 end

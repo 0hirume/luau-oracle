@@ -1,1 +1,4 @@
-local a = { a = 1 ["b"] = 2 }
+
+        @noinline
+        local function t() end
+        

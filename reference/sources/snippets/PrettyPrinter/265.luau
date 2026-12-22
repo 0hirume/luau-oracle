@@ -1,6 +1,1 @@
-
-        type Foo = {
-            bar: number;
-            baz: number;
-        }
-    
+ type X = typeof(   x) 

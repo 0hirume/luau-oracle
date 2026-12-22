@@ -1,1 +1,1 @@
- foo.bar.baz:quux() 
+ local t={['nil']=nil,['true']=true} 

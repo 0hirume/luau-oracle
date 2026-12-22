@@ -1,4 +1,4 @@
 
-for i : number = 1 10 do
-    print(i)
+local a = function<T(x : T, y: string, ... : number)
+    return x
 end

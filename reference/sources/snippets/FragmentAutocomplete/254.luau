@@ -1,10 +1,20 @@
+--!strict
+open class Base
+    function baseStatic(): string
+        return "base"
+    end
 
-type Test = {name: string, age: number}
-local function getTester(): Test? return nil end
-local function sample()
-    if local thenBinding = getTester() then
+    private function _helper(): number
+        return 0
+    end
 
-    elseif local elseifBinding = getTester() then
+    function inspect(self)
+        local class Derived extends Base
+            function derivedStatic(): string
+                return "derived"
+            end
+        end
+
 
     end
 end

@@ -1,4 +1,1 @@
-
-        type A<T...> = () -> T...
-        local a: A<(number, string)>
-    
+{"type":"AstStatTypeAlias","location":"0,0 - 0,9","name":"T","generics":[],"genericPacks":[],"value":{"type":"AstTypeError","location":"0,8 - 0,9","types":[],"messageIndex":0},"exported":false}

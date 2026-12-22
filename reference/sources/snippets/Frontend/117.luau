@@ -1,4 +1,4 @@
 
-        local c = require(game.C)
-        export local a = 1
+        local b = require(game.B)
+        export local value = 1
     

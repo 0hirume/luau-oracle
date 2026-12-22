@@ -1,1 +1,1 @@
- call "string" 
+ call() 

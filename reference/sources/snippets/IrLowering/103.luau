@@ -1,7 +1,4 @@
 
-local function test(t: { x: number, y: number }, a: number, i: number)
-    t[i] += a
-    t[i + 1] += a * a
-
-    t[i] = t[i] - t[i + 1]
+local function test(t, a: number, b: number)
+    return t[a][b].x + t[a][b].y + t[a][b].z
 end

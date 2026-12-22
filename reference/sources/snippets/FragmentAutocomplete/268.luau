@@ -1,2 +1,6 @@
 
-local tbl = { abs = math.abs }
+type function test(t: type)
+    return types.number
+end
+
+local x = types

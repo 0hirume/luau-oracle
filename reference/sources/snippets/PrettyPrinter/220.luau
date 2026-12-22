@@ -1,5 +1,1 @@
-
-type Packed<T...> = (T...)->(T...)
-local a: Packed<>
-local b: Packed<(number, string)>
-    
+ for i   : number = 1, 10 do end 

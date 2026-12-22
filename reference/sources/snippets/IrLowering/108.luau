@@ -8,28 +8,46 @@ bb_0:
 bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  STORE_DOUBLE R3, 2
-  STORE_TAG R3, tnumber
-  %14 = LOAD_POINTER R0
-  %15 = LOAD_DOUBLE R2
-  %16 = TRY_NUM_TO_INDEX %15, bb_fallback_3
-  %17 = SUB_INT %16, 1i
-  CHECK_ARRAY_SIZE %14, %17, bb_fallback_3
-  CHECK_NO_METATABLE %14, bb_fallback_3
-  CHECK_READONLY %14, bb_fallback_3
-  %21 = GET_ARR_ADDR %14, %17
-  STORE_SPLIT_TVALUE %21, tnumber, 2
-  JUMP bb_linear_11
-bb_linear_11:
-  STORE_DOUBLE R3, 4
-  CHECK_ARRAY_SIZE %14, 1i, bb_fallback_5
-  %80 = GET_ARR_ADDR %14, 0i
-  STORE_SPLIT_TVALUE %80, tnumber, 4, 16i
-  %90 = LOAD_TVALUE %21
-  STORE_TVALUE R4, %90
-  CHECK_TAG R4, tnumber, bb_fallback_9
-  %95 = LOAD_DOUBLE R4
-  %96 = ADD_NUM %95, %95
-  STORE_DOUBLE R3, %96
-  INTERRUPT 6u
-  RETURN R3, 1i
+  %12 = LOAD_POINTER R0
+  %13 = LOAD_DOUBLE R2
+  %14 = TRY_NUM_TO_INDEX %13, bb_fallback_3
+  %15 = SUB_INT %14, 1i
+  CHECK_ARRAY_SIZE %12, %15, bb_fallback_3
+  CHECK_NO_METATABLE %12, bb_fallback_3
+  %18 = GET_ARR_ADDR %12, %15
+  %19 = LOAD_TVALUE %18
+  STORE_TVALUE R3, %19
+  JUMP bb_linear_23
+bb_linear_23:
+  CHECK_TAG R3, tnumber, bb_fallback_5
+  %193 = LOAD_DOUBLE R3
+  %194 = LOAD_DOUBLE R1
+  %195 = ADD_NUM %193, %194
+  STORE_DOUBLE R3, %195
+  CHECK_READONLY %12, bb_fallback_7
+  STORE_SPLIT_TVALUE %18, tnumber, %195
+  %211 = ADD_NUM %13, 1
+  STORE_DOUBLE R3, %211
+  %215 = TRY_NUM_TO_INDEX %211, bb_fallback_9
+  %216 = SUB_INT %215, 1i
+  CHECK_ARRAY_SIZE %12, %216, bb_fallback_9
+  %219 = GET_ARR_ADDR %12, %216
+  %220 = LOAD_TVALUE %219
+  STORE_TVALUE R4, %220
+  %224 = MUL_NUM %194, %194
+  STORE_DOUBLE R5, %224
+  STORE_TAG R5, tnumber
+  CHECK_TAG R4, tnumber, bb_fallback_11
+  %229 = LOAD_DOUBLE R4
+  %230 = ADD_NUM %229, %224
+  STORE_SPLIT_TVALUE %219, tnumber, %230
+  %252 = LOAD_TVALUE %18
+  STORE_TVALUE R4, %252
+  %265 = LOAD_TVALUE %219
+  STORE_TVALUE R5, %265
+  CHECK_TAG R4, tnumber, bb_fallback_19
+  %272 = LOAD_DOUBLE R4
+  %274 = SUB_NUM %272, %230
+  STORE_SPLIT_TVALUE %18, tnumber, %274
+  INTERRUPT 13u
+  RETURN R0, 0i

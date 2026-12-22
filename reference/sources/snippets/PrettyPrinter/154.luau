@@ -1,1 +1,1 @@
- local s="\a\b\f\n\r\t\v\'\"\\" 
+ local a = 0b0101 

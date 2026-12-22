@@ -1,18 +1,5 @@
 
-repeat
-for _ in {next=_,},_ do
+local function f(...)
+    local _ = bit32.lshift
+    local _ = nil,bit32(l0(_(_(8200202,0,_),nil),_),_),_(_,1752395619),{_=_(_,0),},_(_(_(8200202,0,_),0,""),0),_[_]
 end
-_ = _,_
-do end
-for l32 in _,{} do
-end
-until _()
-repeat
-for _ in next,{_=_,},l0(),_ do
-end
-_,n0 = l0[_],_,131072 ^ _
-for l32 in next,{} do
-end
-for l32 in next,{sort=_,} do
-end
-until l0()

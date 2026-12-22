@@ -1,11 +1,17 @@
 
 bb_0:
-   %0 = LOAD_POINTER R0
-   %1 = LOAD_TVALUE R1
-   BUFFER_WRITEF32X4 %0, 0i, %1, tuserdata
-   STORE_TVALUE R2, %1
-   BUFFER_WRITEF32 %0, 12i, 99, tuserdata
-   %6 = BUFFER_READF32X4 %0, 0i, tuserdata
-   STORE_TVALUE R3, %6
-   RETURN R2, 2i
+; in regs: R0, R2
+   %0 = LOAD_DOUBLE R0
+   %6 = LOAD_TAG R2
+   CHECK_TAG %6, tnumber, bb_exit_1
+   ; exit sync: R1, {%0}
+   RETURN R0, 1i
+
+bb_exit_1:
+   %9 = ADD_NUM %0, 1
+   %10 = ADD_NUM %9, 2
+   %11 = ADD_NUM %10, 3
+   STORE_TAG R1, tnumber
+   STORE_DOUBLE R1, %11
+   JUMP exit(1)
 

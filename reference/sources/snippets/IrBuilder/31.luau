@@ -1,8 +1,5 @@
 
 bb_0:
-   CHECK_SAFE_ENV
-   CHECK_GC
-   DO_LEN R1, R2
-   CHECK_SAFE_ENV
+   STORE_TAG R0, tnumber
    RETURN 0u
 

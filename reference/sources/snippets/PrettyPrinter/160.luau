@@ -1,1 +1,1 @@
- call(arg) 
+ local s='\\b\\t\\n\\\\' 

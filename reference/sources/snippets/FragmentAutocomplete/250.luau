@@ -1,6 +1,16 @@
 --!strict
-type function test(ty: type)
-    return types.unionof(types.singleton("test"), types.singleton("test2"))
+class Counter
+    public value: number
+    private _count: number
+
+    function __init(self, count: number)
+        self.value = count
+        self._count = count
+    end
 end
 
-local a: test<number> = "@1"
+local function inspect(counter: Counter)
+
+end
+
+local counter = Counter(0)

@@ -1,1 +1,1 @@
-{"type":"AstStatRepeat","location":"0,0 - 0,17","condition":{"type":"AstExprConstantBool","location":"0,13 - 0,17","value":true},"body":{"type":"AstStatBlock","location":"0,6 - 0,7","hasEnd":true,"body":[]}}
+{"type":"AstStatTryCatch","location":"0,0 - 0,20","tryBody":{"type":"AstStatBlock","location":"0,3 - 0,4","hasEnd":true,"body":[]},"catchVar":{"luauType":null,"name":"e","isConst":false,"type":"AstLocal","location":"0,10 - 0,11"},"catchBody":{"type":"AstStatBlock","location":"0,16 - 0,17","hasEnd":true,"body":[]}}

@@ -1,6 +1,5 @@
 
-type t1 = 'hello'
-type t2 = true
-type t3 = ''
-type t4 = false
+local _ =    1+1
+local _ = 1   +1
+local _ = 1+   1
     

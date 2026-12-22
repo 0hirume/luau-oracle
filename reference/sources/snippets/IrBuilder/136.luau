@@ -1,5 +1,6 @@
 
 bb_0:
-   STORE_SPLIT_TVALUE R0, tnumber, 1
-   RETURN R0, 1i
+; in regs: R0, R2
+   CALL R2, 0i, 1i
+   RETURN R2, 1i
 

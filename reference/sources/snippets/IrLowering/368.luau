@@ -1,4 +1,5 @@
 
-local function foo(a)
-    return a:Foo(1)
+local function foo(Class, x, y)
+    local o = Class{x = x, y = y}
+    return o
 end

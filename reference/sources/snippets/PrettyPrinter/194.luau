@@ -1,6 +1,7 @@
 
-        local function foo(x: number): number
-         return x
+        local function foo(x: unknown)
+            assert(x)
+            local b = x
+            return b
         end
-        local g: (number)->(number)=foo
     

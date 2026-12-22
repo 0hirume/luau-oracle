@@ -9,16 +9,16 @@ bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
   implicit CHECK_SAFE_ENV exit(0)
-  %15 = LOAD_TVALUE R0, 0i, tvector
-  %16 = LOAD_TVALUE R1, 0i, tvector
-  %17 = LOAD_DOUBLE R2
-  %18 = NUM_TO_FLOAT %17
-  %19 = FLOAT_TO_VEC %18
-  %20 = FLOAT_TO_VEC 1
-  %21 = SUB_VEC %16, %15
-  %22 = MULADD_VEC %21, %19, %15
-  %23 = SELECT_VEC %22, %16, %19, %20
-  %24 = TAG_VECTOR %23
-  STORE_TVALUE R3, %24
+  %18 = LOAD_TVALUE R0, 0i, tvector
+  %19 = LOAD_TVALUE R1, 0i, tvector
+  %20 = LOAD_DOUBLE R2
+  %21 = NUM_TO_FLOAT %20
+  %22 = FLOAT_TO_VEC %21
+  %23 = FLOAT_TO_VEC 1
+  %24 = SUB_VEC %19, %18
+  %25 = MULADD_VEC %24, %22, %18
+  %26 = SELECT_VEC %25, %19, %22, %23
+  %27 = TAG_VECTOR %26
+  STORE_TVALUE R3, %27
   INTERRUPT 8u
   RETURN R3, 1i

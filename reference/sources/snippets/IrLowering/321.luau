@@ -1,10 +1,7 @@
 
-local arr: {number}
-
-local function foo(a: number)
-    for i = 1,#arr do
-        arr[i] = arr[i] + arr[i] * a
-    end
+--!optimize 2
+local function f(c)
+  for i = 1, 2 do
+    assert(c, i, i .. i or zz, {["x"] = assert})
+  end
 end
-
-arr = {1, 2, 3, 4}

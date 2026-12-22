@@ -1,9 +1,9 @@
 
 bb_0:
-   %0 = LOAD_POINTER R0
-   STORE_POINTER R1, %0
-   STORE_TAG R1, ttable
-   STORE_DOUBLE R2, 1
-   STORE_TAG R2, tnumber
-   RETURN R0, 3i
+   %0 = LOAD_DOUBLE R0
+   CALL R1, 1i, R2, 1i
+   %2 = LOAD_DOUBLE R0
+   %3 = ADD_NUM %0, %2
+   STORE_DOUBLE R1, %3
+   RETURN R1, 2i
 

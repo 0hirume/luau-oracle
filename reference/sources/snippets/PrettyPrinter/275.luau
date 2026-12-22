@@ -1,1 +1,4 @@
- type Foo = { bar: number   } 
+ type Foo = {
+        read [string]: number,
+        read ["property"]: number
+    } 

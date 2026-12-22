@@ -1,1 +1,1 @@
- local    x = 1 
+ repeat print() until f(x) 

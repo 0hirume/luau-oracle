@@ -1,4 +1,4 @@
 
-local l0 = require(game.A)
-export local _ = l0
+        local d = require(game.D)
+        export local c = d.d
     

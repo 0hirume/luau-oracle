@@ -1,7 +1,4 @@
 
-local y: vector = ...
-
-local function getsum(t)
-    local x: vector = t
-    return x.X + x.Y + y.X + y.Y
+function eq(a: number, b: number?)
+  return if b ~= nil then a + b else a
 end

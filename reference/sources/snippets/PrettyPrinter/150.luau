@@ -1,1 +1,1 @@
- local a = `hello world` 
+ local a=2510238627 

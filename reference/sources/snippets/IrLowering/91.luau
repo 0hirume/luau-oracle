@@ -1,4 +1,5 @@
 
-function eq(a: number, b: number?)
-  return if b ~= nil then a + b else a
+function eq(a: number, b: number, limit)
+  if not limit then limit = 0.125 end
+  return math.abs(a - b) <= limit
 end

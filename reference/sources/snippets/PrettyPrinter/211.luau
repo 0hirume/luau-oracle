@@ -1,1 +1,1 @@
- local x  : Type, y = 1 
+ local _: Type<  number> 

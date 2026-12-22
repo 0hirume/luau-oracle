@@ -1,4 +1,7 @@
 
-local function test(t: { u: number, a: { b: number, c: { x: number, y: number } } })
-    return t.a.b + t.a.c.x + t.a.c.y
+local function test(t: { x: number, y: number })
+    t[1] = 14
+    t[2] = 28
+
+    t[1] = t[1] - t[2]
 end

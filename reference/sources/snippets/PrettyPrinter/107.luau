@@ -1,1 +1,1 @@
- return 1   , 2 
+ function p<X, Y, Z...>(o: string, m: number,   ...: any): string end 

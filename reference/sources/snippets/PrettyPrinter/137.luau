@@ -1,3 +1,1 @@
-
-        local t = { x = 1  , y = 2 }
-    
+ local t={['Content-Type']='text/plain'} 

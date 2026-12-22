@@ -1,9 +1,17 @@
+--!strict
+open class Base
+    function identify(self): string | number
+        return 0
+    end
+end
 
-        local mygame = {}
+class Derived extends Base
+    function identify(self): string
+        return "derived"
+    end
+end
 
-        local char = (nil :: any) :: {
-            Humanoid: {
-                Animator: number
-            }
-        } & typeof(mygame.interesting)
-    
+local function inspect(base: Base, derived: Derived)
+
+
+end

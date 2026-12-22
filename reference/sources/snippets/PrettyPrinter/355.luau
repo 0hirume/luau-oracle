@@ -1,9 +1,4 @@
 
-@native
-export function foo()
-end
-
-@native
-export                 function tabbed_attribute()
-end
+        @checked local function foo()
+        end
     

@@ -1,1 +1,1 @@
- type X = typeof(   x) 
+ type   function foo() end 

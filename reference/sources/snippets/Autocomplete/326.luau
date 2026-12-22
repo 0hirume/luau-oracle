@@ -1,9 +1,4 @@
 
-        local function ToggleButton<T>(Table: T, Key: keyof<T>)
-            -- don't need to do anything here.
-        end
-
-        local tbl: { Changed: bool, RemoveTag: bool } = nil :: any
-
-        ToggleButton(tbl, "@1")
+        local function foo(...: "Val1" | "Val2") end
+        foo(@1)
     

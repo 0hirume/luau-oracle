@@ -1,4 +1,1 @@
-
-    call([[
-        testing
-    ]]) 
+ local a = `hello world` 

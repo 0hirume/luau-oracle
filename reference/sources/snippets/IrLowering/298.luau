@@ -1,14 +1,5 @@
 
 local function f(...)
-    local _ = true
-    if tanh then
-        l242,_,_,_._ = _,tanh,_,_
-        _(...)
-        _ = {}
-    elseif _ then
-        l242,_,_,_._ = _,{_=_,_=_,},_
-        _(...)
-        _ = {}
-    elseif _ then
-    end
+    local _ = bit32.arshift
+    local _ = (_),_(_(# # true,0),30),_(l158(true,_),0),_(_(l9,8258560),_)(_),_ + _,_
 end

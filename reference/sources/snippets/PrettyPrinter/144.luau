@@ -1,1 +1,3 @@
- local a = 1e500    local b = 1e400 
+
+        local t = { x = 1  , y = 2 }
+    

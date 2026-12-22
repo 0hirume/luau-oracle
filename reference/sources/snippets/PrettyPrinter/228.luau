@@ -1,1 +1,1 @@
- type _ = Packed<(string  , number)> 
+ type _ = Packed<  T...> 

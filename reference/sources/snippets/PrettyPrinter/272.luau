@@ -1,1 +1,6 @@
- type Foo = { bar:   number, } 
+
+        type Foo = {
+            bar: number;
+            baz: number;
+        }
+    

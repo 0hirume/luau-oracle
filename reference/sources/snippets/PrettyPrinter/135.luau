@@ -1,3 +1,1 @@
-
-        local t = { x = 1; y = 2 }
-    
+ type Foo<X = string, Z... =   ...any> = string 

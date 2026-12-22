@@ -1,38 +1,42 @@
 
-; function test($arg0, $arg1) line 2
+; function foo($arg0, $arg1, $arg2) line 2
 bb_0:
-  CHECK_TAG R0, ttable, exit(entry)
-  CHECK_TAG R1, tnumber, exit(entry)
+  CHECK_TAG R0, tnumber, exit(entry)
+  CHECK_TAG R1, ttable, exit(entry)
+  CHECK_TAG R2, ttable, exit(entry)
   JUMP bb_2
 bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  %8 = LOAD_POINTER R0
-  CHECK_ARRAY_SIZE %8, 0i, bb_fallback_3
-  CHECK_NO_METATABLE %8, bb_fallback_3
-  %11 = GET_ARR_ADDR %8, 0i
-  %12 = LOAD_TVALUE %11, 0i
-  STORE_TVALUE R2, %12
-  JUMP bb_linear_23
-bb_linear_23:
-  CHECK_TAG R2, tnumber, bb_fallback_5
-  %144 = LOAD_DOUBLE R2
-  %145 = LOAD_DOUBLE R1
-  %146 = ADD_NUM %144, %145
-  STORE_DOUBLE R2, %146
-  CHECK_READONLY %8, bb_fallback_7
-  STORE_SPLIT_TVALUE %11, tnumber, %146, 0i
-  CHECK_ARRAY_SIZE %8, 1i, bb_fallback_9
-  %162 = LOAD_TVALUE %11, 16i
-  STORE_TVALUE R2, %162
-  %166 = MUL_NUM %145, %145
-  STORE_DOUBLE R3, %166
+  %12 = LOAD_POINTER R1
+  %13 = LOAD_DOUBLE R0
+  %14 = TRY_NUM_TO_INDEX %13, bb_fallback_3
+  %15 = SUB_INT %14, 1i
+  CHECK_ARRAY_SIZE %12, %15, bb_fallback_3
+  CHECK_NO_METATABLE %12, bb_fallback_3
+  %18 = GET_ARR_ADDR %12, %15
+  %19 = LOAD_TVALUE %18
+  STORE_TVALUE R5, %19
+  JUMP bb_linear_17
+bb_linear_17:
+  STORE_TVALUE R6, %19
+  CHECK_TAG R5, tnumber, bb_fallback_7
+  %131 = LOAD_DOUBLE R5
+  %133 = MUL_NUM %131, %131
+  STORE_DOUBLE R4, %133
+  STORE_TAG R4, tnumber
+  %137 = LOAD_POINTER R2
+  CHECK_ARRAY_SIZE %137, %15, bb_fallback_9
+  CHECK_NO_METATABLE %137, bb_fallback_9
+  %143 = GET_ARR_ADDR %137, %15
+  %144 = LOAD_TVALUE %143
+  STORE_TVALUE R6, %144
+  STORE_TVALUE R7, %144
+  CHECK_TAG R6, tnumber, bb_fallback_13
+  %161 = LOAD_DOUBLE R6
+  %163 = MUL_NUM %161, %161
+  %173 = ADD_NUM %133, %163
+  STORE_DOUBLE R3, %173
   STORE_TAG R3, tnumber
-  CHECK_TAG R2, tnumber, bb_fallback_11
-  %171 = LOAD_DOUBLE R2
-  %172 = ADD_NUM %171, %166
-  STORE_SPLIT_TVALUE %11, tnumber, %172, 16i
-  %204 = SUB_NUM %146, %172
-  STORE_SPLIT_TVALUE %11, tnumber, %204, 0i
-  INTERRUPT 11u
-  RETURN R0, 0i
+  INTERRUPT 7u
+  RETURN R3, 1i

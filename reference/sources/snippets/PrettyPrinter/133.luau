@@ -1,1 +1,1 @@
- local t={['nil']=nil,['true']=true} 
+ type Foo<X =   string, Z... = ...any> = string 

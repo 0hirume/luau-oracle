@@ -1,35 +1,31 @@
 
-; function foo($arg0, $arg1, $arg2) line 2
+; function foo($arg0, $arg1, $arg2, $arg3) line 2
 bb_0:
-  CHECK_TAG R0, tbuffer, exit(entry)
-  CHECK_TAG R1, tbuffer, exit(entry)
-  CHECK_TAG R2, tnumber, exit(entry)
-  JUMP bb_2
-bb_2:
+  CHECK_TAG R0, tstring, exit(entry)
+  CHECK_TAG R1, tstring, exit(entry)
+  CHECK_TAG R2, ttable, exit(entry)
+  CHECK_TAG R3, ttable, exit(entry)
+  JUMP bb_4
+bb_4:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  implicit CHECK_SAFE_ENV exit(0)
-  %13 = LOAD_POINTER R0
-  %14 = LOAD_DOUBLE R2
-  %15 = NUM_TO_INT %14
-  CHECK_BUFFER_LEN %13, %15, 0i, 4i, undef, exit(2)
-  %17 = BUFFER_READI32 %13, %15, tbuffer
-  %18 = INT_TO_NUM %17
-  %33 = LOAD_POINTER R1
-  %35 = NUM_TO_INT %18
-  CHECK_BUFFER_LEN %33, %35, 0i, 12i, %18, bb_exit_7
-   ; exit sync: R8, R3, {%18}
-  %37 = BUFFER_READF32 %33, %35, tbuffer
-  %38 = FLOAT_TO_NUM %37
-  %55 = ADD_INT %35, 4i
-  %57 = BUFFER_READF32 %33, %55, tbuffer
-  %58 = FLOAT_TO_NUM %57
-  %68 = MUL_NUM %38, %58
-  %84 = ADD_INT %35, 8i
-  %86 = BUFFER_READF32 %33, %84, tbuffer
-  %87 = FLOAT_TO_NUM %86
-  %97 = MUL_NUM %68, %87
-  STORE_DOUBLE R4, %97
-  STORE_TAG R4, tnumber
-  INTERRUPT 30u
+  STORE_INT R4, 0i
+  STORE_TAG R4, tboolean
+  SET_SAVEDPC 2u
+  %13 = CMP_ANY R1, R0, lt
+  JUMP_CMP_INT %13, 0i, eq, bb_bytecode_3, bb_5
+bb_5:
+  SET_SAVEDPC 4u
+  %16 = CMP_ANY R3, R2, lt
+  JUMP_CMP_INT %16, 0i, eq, bb_6, bb_bytecode_2
+bb_6:
+  STORE_INT R4, 0i
+  STORE_TAG R4, tboolean
+  JUMP bb_bytecode_3
+bb_bytecode_2:
+  STORE_INT R4, 1i
+  STORE_TAG R4, tboolean
+  JUMP bb_bytecode_3
+bb_bytecode_3:
+  INTERRUPT 7u
   RETURN R4, 1i

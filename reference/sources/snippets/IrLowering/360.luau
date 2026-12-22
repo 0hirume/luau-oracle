@@ -1,5 +1,4 @@
 
-local function foo(Class, x, y)
-    local o = Class{x = x, y = y}
-    return o
+local function foo(b: buffer, offset: number, val)
+    return buffer.writeu32(b, offset, val, 0) -- unused extra argument
 end

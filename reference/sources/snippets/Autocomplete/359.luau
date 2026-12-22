@@ -1,6 +1,4 @@
 
-        local one = 4
-        local two = "hello"
-        while local x: number = o@1 do
-        end
+        local t = {}
+        local r = if const x = t then tostring(@1) else nil
     

@@ -1,1 +1,1 @@
- type a = [[ hello world ]] 
+ type X = typeof(x) 

@@ -1,1 +1,1 @@
- local t={['foo']='bar',quux=42} 
+ type Foo<X = string, Z... = ...any> = string 

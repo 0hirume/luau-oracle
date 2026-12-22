@@ -1,9 +1,4 @@
 
-local _ = 5633,5633
-while _ do
-    _ ^= _
-    for l0=_,_,{[# {}]=_,} do
-        repeat
-        until _
-    end
-end
+repeat
+local _ = # {} < # {} < _ < _ < _ ^ _ ^ ""
+until ""

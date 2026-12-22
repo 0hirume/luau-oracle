@@ -1,12 +1,4 @@
 
-local function foo(one: number, b1: buffer, b2: buffer)
-    buffer.writei8(b1, one - 1, buffer.readi8(b1, one - 1))
-    buffer.writeu8(b1, one - 1, buffer.readu8(b1, one - 1))
-
-    buffer.writei8(b2, one - 1, buffer.readi8(b2, one - 1))
-    buffer.writeu8(b2, one - 1, buffer.readu8(b2, one - 1))
-    buffer.writei8(b2, one - 0, buffer.readi8(b2, one - 0))
-    buffer.writeu8(b2, one - 0, buffer.readu8(b2, one - 0))
-    buffer.writei16(b2, one - 1, buffer.readi16(b2, one - 1))
-    buffer.writeu16(b2, one - 1, buffer.readu16(b2, one - 1))
+local function foo(buf: buffer, a: number)
+    return buffer.readi32(buf, a - 8) + buffer.readi32(buf, a - 4) + buffer.readi32(buf, a - 0)
 end

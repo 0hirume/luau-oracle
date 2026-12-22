@@ -1,4 +1,4 @@
 
-        local c = require(game.C)
-        export local d = "hello"
+        local a = require(game.A)
+        return {}
     

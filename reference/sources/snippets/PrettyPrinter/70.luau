@@ -1,1 +1,1 @@
- local x   , y = 1, 2 
+ local p=function(o, m, g,...)  return 77 end 

@@ -1,4 +1,6 @@
 
-local function foo(a, b)
-    return a + b
+local function foo(x)
+    local v: vec2? = x
+    return v
 end
+return foo

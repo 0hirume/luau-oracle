@@ -1,1 +1,1 @@
- type a = "\\b\\t\\n\\\\" 
+ type X = typeof   (x) 

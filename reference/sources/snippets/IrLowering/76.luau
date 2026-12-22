@@ -6,15 +6,13 @@ bb_0:
 bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
+  implicit CHECK_SAFE_ENV exit(0)
   %6 = LOAD_TVALUE R0, 0i, tvector
-  %8 = FLOAT_TO_VEC 1.5
+  %8 = FLOAT_TO_VEC 2
   %9 = MUL_VEC %6, %8
-  %16 = FLOAT_TO_VEC 1
-  %17 = IDIV_VEC %9, %16
-  %26 = SUB_VEC %9, %17
-  %29 = LOAD_TVALUE K2 (0.5, 0.5, 0.5), 0i, tvector
-  %37 = SUB_VEC %26, %29
-  %38 = TAG_VECTOR %37
-  STORE_TVALUE R0, %38
-  INTERRUPT 5u
-  RETURN R0, 1i
+  %14 = EXTRACT_VEC %9, 0i
+  %20 = EXTRACT_VEC %9, 1i
+  STORE_VECTOR R1, %14, %20, %14
+  STORE_TAG R1, tvector
+  INTERRUPT 11u
+  RETURN R1, 1i

@@ -1,6 +1,8 @@
 
-        local thing = {}
-        if false then
-        elseif local x = @1 then
+        class Bar
+            public value: number
+            function new()
+                return B@1
+            end
         end
     

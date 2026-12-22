@@ -1,1 +1,1 @@
- type Foo = (number, info: string) -> () 
+ type Foo = (string, number) ->   ()  

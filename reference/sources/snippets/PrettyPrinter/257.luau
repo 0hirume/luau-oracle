@@ -1,1 +1,1 @@
- type X = typeof   (x) 
+ type function foo(arg1, arg2) if arg1 == arg2 then return arg1 end return arg2 end 

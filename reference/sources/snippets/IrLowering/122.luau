@@ -1,26 +1,67 @@
 
-; function test($arg0) line 2
+; function test($arg0, $arg1) line 2
 bb_0:
   CHECK_TAG R0, ttable, exit(entry)
+  CHECK_TAG R1, tvector, exit(entry)
   JUMP bb_2
 bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  %6 = LOAD_POINTER R0
-  %7 = GET_SLOT_NODE_ADDR %6, 0u, K0 ('y')
-  CHECK_SLOT_MATCH %7, K0 ('y'), bb_fallback_3
-  %9 = LOAD_TVALUE %7, 0i
-  STORE_TVALUE R1, %9
-  JUMP bb_linear_11
-bb_linear_11:
-  %51 = GET_SLOT_NODE_ADDR %6, 2u, K1 ('x')
-  CHECK_SLOT_MATCH %51, K1 ('x'), bb_fallback_5
-  %53 = LOAD_TVALUE %51, 0i
-  STORE_TVALUE R2, %53
-  CHECK_READONLY %6, bb_fallback_7
-  STORE_TVALUE %51, %9, 0i
-  BARRIER_TABLE_FORWARD %6, R1, undef
-  STORE_TVALUE %7, %53, 0i
-  BARRIER_TABLE_FORWARD %6, R2, undef
-  INTERRUPT 8u
-  RETURN R0, 0i
+  %8 = LOAD_POINTER R0
+  %9 = GET_SLOT_NODE_ADDR %8, 0u, K0 ('w')
+  CHECK_SLOT_MATCH %9, K0 ('w'), bb_fallback_3
+  %11 = LOAD_TVALUE %9, 0i
+  STORE_TVALUE R3, %11
+  JUMP bb_linear_34
+bb_linear_34:
+  %254 = GET_SLOT_NODE_ADDR %8, 2u, K1 ('h')
+  CHECK_SLOT_MATCH %254, K1 ('h'), bb_fallback_5
+  %256 = LOAD_TVALUE %254, 0i
+  STORE_TVALUE R4, %256
+  CHECK_SAFE_ENV exit(4)
+  CHECK_TAG R3, tnumber, exit(6)
+  CHECK_TAG R4, tnumber, exit(6)
+  %266 = LOAD_DOUBLE R3
+  %267 = LOAD_DOUBLE R4
+  %268 = NUM_TO_FLOAT %266
+  %269 = NUM_TO_FLOAT %267
+  STORE_VECTOR R2, %268, %269, 0
+  STORE_TAG R2, tvector
+  %273 = LOAD_TVALUE R1, 0i, tvector
+  %274 = LOAD_TVALUE R2, 0i, tvector
+  %275 = MUL_VEC %273, %274
+  %278 = LOAD_TVALUE K5 (0.5, 0.5, 0), 0i, tvector
+  %280 = SUB_VEC %275, %278
+  %284 = FLOOR_VEC %280
+  %289 = CEIL_VEC %280
+  %293 = SUB_VEC %280, %284
+  %294 = TAG_VECTOR %293
+  STORE_TVALUE R4, %294
+  %296 = EXTRACT_VEC %284, 0i
+  %297 = FLOAT_TO_NUM %296
+  STORE_TVALUE R7, %11
+  %310 = MOD_NUM %297, %266
+  STORE_DOUBLE R5, %310
+  STORE_TAG R5, tnumber
+  %314 = EXTRACT_VEC %289, 0i
+  %315 = FLOAT_TO_NUM %314
+  STORE_DOUBLE R7, %315
+  STORE_TVALUE R8, %11
+  %328 = MOD_NUM %315, %266
+  STORE_SPLIT_TVALUE R6, tnumber, %328
+  %332 = EXTRACT_VEC %284, 1i
+  %333 = FLOAT_TO_NUM %332
+  %346 = MOD_NUM %333, %267
+  STORE_DOUBLE R8, %346
+  STORE_TVALUE R9, %11
+  %362 = MUL_NUM %346, %266
+  STORE_DOUBLE R7, %362
+  %366 = EXTRACT_VEC %289, 1i
+  %367 = FLOAT_TO_NUM %366
+  STORE_DOUBLE R9, %367
+  %380 = MOD_NUM %367, %267
+  STORE_DOUBLE R8, %380
+  %396 = MUL_NUM %380, %266
+  STORE_SPLIT_TVALUE R8, tnumber, %396
+  INTERRUPT 50u
+  RETURN R4, 5i

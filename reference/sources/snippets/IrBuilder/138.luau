@@ -1,7 +1,6 @@
 
 bb_0:
-; in regs: R1, R2
-   %3 = LOAD_DOUBLE R2
-   STORE_SPLIT_TVALUE R0, tnumber, %3
+   CHECK_GC
+   STORE_TAG R0, tnil
    RETURN R0, 1i
 

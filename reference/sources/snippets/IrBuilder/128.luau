@@ -1,5 +1,9 @@
 
 bb_0:
-; in regs: R0
-   RETURN R0, 1i
+   %0 = LOAD_POINTER R0
+   STORE_POINTER R1, %0
+   STORE_TAG R1, ttable
+   STORE_DOUBLE R2, 1
+   STORE_TAG R2, tnumber
+   RETURN R0, 3i
 

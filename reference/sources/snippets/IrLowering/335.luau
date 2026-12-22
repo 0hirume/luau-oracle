@@ -1,8 +1,26 @@
 
-local function foo(b: buffer, a: number, s: string)
-    local r1 = buffer.readi32(b, bit32.bor(a, 0))
-    local r2 = buffer.readu32(b, r1)
-    local r3 = buffer.readi32(b, r2)
-    local r4 = buffer.readu32(b, string.len(s))
-    return r1, r2, r3, r4
+local function storeloadpreserve(b: buffer)
+    buffer.writeu32(b, 0, 0xffffffff)
+    assert(buffer.readi32(b, 0) == -1)
+    assert(buffer.readu32(b, 0) == 4294967295)
+
+    buffer.writei32(b, 0, -1)
+    assert(buffer.readi32(b, 0) == -1)
+    assert(buffer.readu32(b, 0) == 4294967295)
+
+    buffer.writei16(b, 0, 65535)
+    assert(buffer.readi16(b, 0) == -1)
+    assert(buffer.readu16(b, 0) == 65535)
+
+    buffer.writeu16(b, 0, 65535)
+    assert(buffer.readi16(b, 0) == -1)
+    assert(buffer.readu16(b, 0) == 65535)
+
+    buffer.writeu8(b, 0, 0xffffffff)
+    assert(buffer.readi8(b, 0) == -1)
+    assert(buffer.readu8(b, 0) == 255)
+
+    buffer.writeu16(b, 0, 0xffffffff)
+    assert(buffer.readi16(b, 0) == -1)
+    assert(buffer.readu16(b, 0) == 65535)
 end

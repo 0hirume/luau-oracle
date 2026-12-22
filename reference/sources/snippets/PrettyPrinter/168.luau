@@ -1,1 +1,1 @@
- call'string' 
+ call(arg1, arg3, arg3) 

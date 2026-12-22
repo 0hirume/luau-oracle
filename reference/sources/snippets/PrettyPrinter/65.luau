@@ -1,1 +1,1 @@
- local x, y, z = 1, 2, 3 
+ try f() catch e then g()    end 

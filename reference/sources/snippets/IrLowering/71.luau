@@ -1,5 +1,4 @@
 
-local function foo(t: vector)
-    t = t * 2
-    return vector.create(t.x, t.y, t.x)
+local function foo(n: vector, b: vector, t: vector)
+    return n:Cross(t):Dot(b) + 1
 end

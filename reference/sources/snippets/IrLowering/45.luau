@@ -1,4 +1,6 @@
 
 local function foo(a)
-    return typeof(a) == "User"
+    local name = typeof(a)
+    a = 1
+    return name == "number"
 end

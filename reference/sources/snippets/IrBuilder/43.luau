@@ -1,9 +1,9 @@
 
 bb_0:
-   STORE_DOUBLE R1, 4
-   JUMP bb_2
-; glued to: bb_2
+   STORE_INT R1, 5i
+   JUMP bb_1
+; glued to: bb_1
 
-bb_2:
-   RETURN 2u
+bb_1:
+   RETURN 1u
 

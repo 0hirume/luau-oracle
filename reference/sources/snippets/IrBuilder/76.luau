@@ -18,7 +18,7 @@ bb_fallback_3:
    JUMP bb_4
 
 bb_4:
-   INVOKE_FASTPCALL R0, 0i, 1i, 1i
+   CALL R0, 1i, 1i
    JUMP bb_5
 ; glued to: bb_5
 

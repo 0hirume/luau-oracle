@@ -1,15 +1,11 @@
 
 bb_0:
-; successors: bb_1
-; in regs: R0, R1, R2, R3
-; out regs: R1, R2, R3
-   %0 = LOAD_POINTER R0
-   CHECK_READONLY %0, exit(1)
-   FALLBACK_FORGPREP 2u, R1, bb_1
+   %0 = LOAD_TVALUE R0
+   STORE_TVALUE R2, %0
+   %2 = LOAD_POINTER R0
+   CHECK_BUFFER_LEN %2, 0i, 0i, 4i, undef, bb_fallback_1
+   JUMP bb_fallback_1
 
-bb_1:
-; predecessors: bb_0
-; in regs: R1, R2, R3
-   CHECK_READONLY %0, exit(2)
-   RETURN R1, 3i
+bb_fallback_1:
+   RETURN R0, 1u
 

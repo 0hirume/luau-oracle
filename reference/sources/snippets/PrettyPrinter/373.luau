@@ -1,1 +1,2 @@
-type foo = { [number  number }
+
+x , y 1, 2

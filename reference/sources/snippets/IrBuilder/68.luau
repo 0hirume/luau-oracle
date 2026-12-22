@@ -1,28 +1,24 @@
 
 bb_0:
-; successors: dead_1, bb_2
-; in regs: R2
-; out regs: R2
-   STORE_TAG R0, tnumber
-   STORE_TAG R1, tnumber
+; successors: bb_fallback_1
+; in regs: R1, R2
+; out regs: R1, R2
+   STORE_TAG R0, tboolean
+   %1 = LOAD_TAG R1
+   CHECK_TAG %1, tnumber, exit(0)
+   JUMP bb_fallback_1
+
+bb_fallback_1:
+; predecessors: bb_0
+; successors: bb_2
+; in regs: R1
+; out regs: R1, R2
+   STORE_TAG R2, tnumber
+   STORE_DOUBLE R2, 42
    JUMP bb_2
-; glued to: bb_2
 
 bb_2:
-; predecessors: bb_0
-; successors: bb_3, bb_4
-; in regs: R2
-; out regs: R0
-   %7 = LOAD_TAG R2
-   JUMP_EQ_TAG %7, tstring, bb_3, bb_4
-
-bb_3:
-; predecessors: dead_1, bb_2
-; in regs: R0
-   RETURN R0, 1i
-
-bb_4:
-; predecessors: bb_2
-; in regs: R0
-   RETURN R0, 1i
+; predecessors: bb_fallback_1
+; in regs: R1, R2
+   RETURN R2, 1i
 

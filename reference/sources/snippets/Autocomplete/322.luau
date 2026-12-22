@@ -1,19 +1,22 @@
 
+        open class Base
+            function baseStatic(): string
+                return "base"
+            end
 
-local t0 = { thing = 5 }
+            private function _helper(): number
+                return 0
+            end
 
-type function evil(x)
-    local tbl = types.newtable(nil, nil, nil)
-    tbl:setwriteproperty(types.singleton("__index"), types.any)
-    return tbl
-end
+            function inspect(self)
+                local class Derived extends Base
+                    function derivedStatic(): string
+                        return "derived"
+                    end
+                end
 
-type BadMTType = evil<{ thing : number}>
-local function foo(t : BadMTType)
-        local t2 = setmetatable({}, t)
-        return t2
-end
-
-local x = foo(nil :: any)
-x.@1
+                local a = Base.@1;
+                local b = Derived.@2;
+            end
+        end
     

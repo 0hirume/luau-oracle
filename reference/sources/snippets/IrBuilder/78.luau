@@ -1,78 +1,43 @@
 
 bb_0:
-; predecessors: bb_5
-; successors: bb_1
-; in regs: R0, R1
-; out regs: R0, R1
-   STORE_TAG R2, tnumber
-   JUMP bb_linear_6
-; glued to: bb_linear_6
+   %0 = LOAD_TAG R2
+   CHECK_TAG %0, tnumber, bb_fallback_1
+   JUMP bb_2
 
-bb_1:
-; predecessors: bb_0, bb_fallback_2
-; successors: bb_fallback_2, bb_3
-; in regs: R0, R1
-; out regs: R0, R1
-   %2 = LOAD_TAG R0
-   CHECK_TAG %2, ttable, exit(0)
-   %4 = LOAD_TAG R1
-   CHECK_TAG %4, tnumber, bb_fallback_2
-   %6 = LOAD_POINTER R0
-   STORE_POINTER R3, %6
-   JUMP bb_3
-; glued to: bb_3
+bb_fallback_1:
+   DO_LEN R1, R2
+   JUMP bb_2
 
-bb_fallback_2:
-; predecessors: bb_1
-; successors: bb_1
-; in regs: R0, R1
-; out regs: R0, R1
-   JUMP bb_1
-
-bb_3:
-; predecessors: bb_1
-; successors: bb_4
-; in regs: R0, R1
-; out regs: R0, R1
-   STORE_DOUBLE R4, 1
-   STORE_TAG R4, tnumber
+bb_2:
+   %5 = LOAD_TAG R2
+   CHECK_TAG %5, tnumber, bb_fallback_3
    JUMP bb_4
-; glued to: bb_4
+
+bb_fallback_3:
+   DO_LEN R1, R2
+   JUMP bb_4
 
 bb_4:
-; predecessors: bb_3
-; successors: bb_5
-; in regs: R0, R1
-; out regs: R0, R1
-   STORE_DOUBLE R5, 2
-   STORE_TAG R5, tnumber
-   JUMP bb_5
-; glued to: bb_5
+   %10 = LOAD_TAG R2
+   CHECK_TAG %10, tnumber, bb_fallback_5
+   JUMP bb_6
 
-bb_5:
-; predecessors: bb_4
-; successors: bb_0
-; in regs: R0, R1
-; out regs: R0, R1
-   STORE_DOUBLE R6, 3
-   STORE_TAG R6, tnumber
-   JUMP bb_0
+bb_fallback_5:
+   DO_LEN R1, R2
+   JUMP bb_6
 
-bb_linear_6:
-; predecessors: bb_0
-; in regs: R0, R1
-; out regs: R0, R1
-   %19 = LOAD_TAG R0
-   CHECK_TAG %19, ttable, exit(0)
-   %21 = LOAD_TAG R1
-   CHECK_TAG %21, tnumber, bb_fallback_2
-   %23 = LOAD_POINTER R0
-   STORE_POINTER R3, %23
-   STORE_DOUBLE R4, 1
-   STORE_TAG R4, tnumber
-   STORE_DOUBLE R5, 2
-   STORE_TAG R5, tnumber
-   STORE_DOUBLE R6, 3
-   STORE_TAG R6, tnumber
-   JUMP bb_0
+bb_6:
+   %15 = LOAD_DOUBLE R4
+   STORE_DOUBLE R5, %15
+   JUMP bb_7
+; glued to: bb_7
+
+bb_7:
+   STORE_DOUBLE R6, %15
+   CALL R0, 1i, 1i
+   JUMP bb_8
+; glued to: bb_8
+
+bb_8:
+   RETURN R0, 0i
 

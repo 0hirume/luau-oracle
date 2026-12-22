@@ -1,9 +1,5 @@
 
-        type Test = {name: string, age: number}
-        local function getTester(): Test? return nil end
-        local function sample()
-            while local myTest = getTester() do
-                myTest.@1
-            end
+        local t = {foo = 1, bar = 2}
+        if const x = t.@1 then
         end
     

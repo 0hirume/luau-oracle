@@ -1,4 +1,4 @@
 
-local function foo(a: vector)
-    return a.XX + a.YY + a.ZZ
+local function vecrcp(a: vector)
+    return vector(1, 2, 3) + a
 end

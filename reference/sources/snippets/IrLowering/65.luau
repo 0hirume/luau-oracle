@@ -1,4 +1,4 @@
 
-local function foo(a: vector, b: vector)
-    return a.Unit * b.Magnitude
+local function vec3dot(a: vector, b: vector)
+    return (a:Dot(b))
 end

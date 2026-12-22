@@ -8,13 +8,13 @@ bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
   implicit CHECK_SAFE_ENV exit(0)
-  %11 = LOAD_TVALUE R0, 0i, tvector
-  %12 = LOAD_TVALUE R1, 0i, tvector
-  %13 = MIN_VEC %12, %11
-  %14 = TAG_VECTOR %13
-  STORE_TVALUE R2, %14
-  %24 = MAX_VEC %12, %11
-  %25 = TAG_VECTOR %24
-  STORE_TVALUE R3, %25
+  %13 = LOAD_TVALUE R0, 0i, tvector
+  %14 = LOAD_TVALUE R1, 0i, tvector
+  %15 = MIN_VEC %14, %13
+  %16 = TAG_VECTOR %15
+  STORE_TVALUE R2, %16
+  %28 = MAX_VEC %14, %13
+  %29 = TAG_VECTOR %28
+  STORE_TVALUE R3, %29
   INTERRUPT 14u
   RETURN R2, 2i

@@ -1,14 +1,9 @@
 
 bb_0:
-; successors: bb_1
-; out regs: R0...
-   FALLBACK_GETVARARGS 0u, R1, -1i
-   %1 = INVOKE_FASTCALL 0u, R0, R1, R2, undef, -1i, -1i
-   ADJUST_STACK_TO_REG R0, %1
-   JUMP bb_1
-
-bb_1:
-; predecessors: bb_0
-; in regs: R0...
-   RETURN R0, -1i
+   STORE_INT R0, 1i
+   %1 = LOAD_TAG R0
+   CHECK_TAG %1, tnumber, exit(1)
+   %3 = LOAD_TVALUE R0, 0i, tnumber
+   STORE_TVALUE R1, %3
+   RETURN R1, 1i
 

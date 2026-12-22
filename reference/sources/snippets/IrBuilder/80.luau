@@ -1,7 +1,11 @@
 
 bb_0:
-   STORE_TAG R2, tnumber
-   FALLBACK_GETVARARGS 0u, R1, -1i
-   STORE_TAG R2, tnumber
+   %0 = LOAD_TVALUE R0
+   STORE_TVALUE R1, %0
+   STORE_DOUBLE R0, 0.5
+   %3 = LOAD_TVALUE R0
+   STORE_TVALUE R1, %3
+   STORE_TAG R0, tnumber
+   STORE_SPLIT_TVALUE R1, tnumber, 0.5
    RETURN 0u
 

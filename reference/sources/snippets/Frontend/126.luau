@@ -1,4 +1,4 @@
 
         local b = require(game.B)
-        return {c = b.b}
+        export local a = b.b
     

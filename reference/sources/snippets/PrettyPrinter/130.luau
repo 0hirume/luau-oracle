@@ -1,1 +1,1 @@
- local t={['Content-Type']='text/plain'} 
+ type Foo<X, Y, Z...  > = string 

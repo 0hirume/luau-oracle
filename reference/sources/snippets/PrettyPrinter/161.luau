@@ -1,1 +1,1 @@
- call(arg1, arg3, arg3) 
+ local s="\a\b\f\n\r\t\v\'\"\\" 

@@ -1,5 +1,14 @@
 
 local function f(...)
-    vector.sign(vector.create(3080192,vector.dot(_,_)))
-    vector.sign(vector.create(3080192,vector.dot(_,_)))
+    local _ = true
+    if tanh then
+        l242,_,_,_._ = _,tanh,_,_
+        _(...)
+        _ = {}
+    elseif _ then
+        l242,_,_,_._ = _,{_=_,_=_,},_
+        _(...)
+        _ = {}
+    elseif _ then
+    end
 end

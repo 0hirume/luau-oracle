@@ -1,5 +1,5 @@
 
-local _ = ...
-bit32.replace(_ + _ + _ + _,_,_,_);
-bit32.replace(0,bit32.replace(_,_,_,_),28257,_);
-(0)(28257,bit32.replace(_,bit32.replace((_),_ + _,(_),_,_),_,_ + _),_);
+local function f(...)
+    local _ = (_)._,math.abs(...)._,_._
+    local _ = `{string.byte("",0,_)}`,math.abs(...,...).n8,_._
+end

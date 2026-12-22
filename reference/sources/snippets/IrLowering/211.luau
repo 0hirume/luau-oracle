@@ -1,4 +1,4 @@
 
-local function test(v: vertex)
-    return v.uv.X * v.uv.Y
+local function shuffle(v: vector)
+    return vector.create(v.z, v.x, v.y)
 end

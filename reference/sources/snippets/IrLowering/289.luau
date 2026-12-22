@@ -1,9 +1,6 @@
 
-local _ = 32768
-while "" do
-    n0 ..= 0
-    for l0=`{-2013233152}`,65535 do
-        local l0 = vector.create(`{-2013233152}`,-2147450880,_,_)
-        _ = _,_ // 0,_ // _
+local function f(...)
+    if bit32.btest(538976288,4,4,4,262144) then
+    elseif bit32.btest(538976288,4,_,4,67108864) then
     end
 end

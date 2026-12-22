@@ -1,1 +1,1 @@
- type X =    typeof(x) 
+ local _ = ` bracket = \{, backtick = \` = {'ok'} ` 

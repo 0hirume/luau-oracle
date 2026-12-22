@@ -1,38 +1,34 @@
 
-; function foo($arg0, $arg1, $arg2) line 2
+; function foo($arg0, $arg1, $arg2, $arg3, $arg4) line 2
 bb_0:
-  CHECK_TAG R0, tnumber, exit(entry)
-  CHECK_TAG R1, tbuffer, exit(entry)
-  CHECK_TAG R2, tbuffer, exit(entry)
+  CHECK_TAG R0, tbuffer, exit(entry)
+  CHECK_TAG R1, tnumber, exit(entry)
+  CHECK_TAG R2, tnumber, exit(entry)
+  CHECK_TAG R3, tnumber, exit(entry)
+  CHECK_TAG R4, tnumber, exit(entry)
   JUMP bb_2
 bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
   implicit CHECK_SAFE_ENV exit(0)
-  %10 = LOAD_DOUBLE R0
-  %25 = LOAD_POINTER R1
-  %27 = NUM_TO_INT %10
-  CHECK_BUFFER_LEN %25, %27, 0i, 1i, undef, bb_exit_19
-   ; exit sync: R8, R5, {%10}
-  %29 = BUFFER_READI8 %25, %27, tbuffer
-  BUFFER_WRITEI8 %25, %27, %29, tbuffer
-  %70 = BUFFER_READU8 %25, %27, tbuffer
-  BUFFER_WRITEI8 %25, %27, %70, tbuffer
-  %107 = LOAD_POINTER R2
-  CHECK_BUFFER_LEN %107, %27, 0i, 2i, %10, bb_exit_20
-   ; exit sync: R8, R5, {%10}
-  %111 = BUFFER_READI8 %107, %27, tbuffer
-  BUFFER_WRITEI8 %107, %27, %111, tbuffer
-  %152 = BUFFER_READU8 %107, %27, tbuffer
-  BUFFER_WRITEI8 %107, %27, %152, tbuffer
-  %191 = ADD_INT %27, 1i
-  %193 = BUFFER_READI8 %107, %191, tbuffer
-  BUFFER_WRITEI8 %107, %191, %193, tbuffer
-  %234 = BUFFER_READU8 %107, %191, tbuffer
-  BUFFER_WRITEI8 %107, %191, %234, tbuffer
-  %275 = BUFFER_READI16 %107, %27, tbuffer
-  BUFFER_WRITEI16 %107, %27, %275, tbuffer
-  %316 = BUFFER_READU16 %107, %27, tbuffer
-  BUFFER_WRITEI16 %107, %27, %316, tbuffer
-  INTERRUPT 112u
-  RETURN R0, 0i
+  %22 = LOAD_POINTER R0
+  %23 = LOAD_DOUBLE R1
+  %24 = NUM_TO_INT %23
+  CHECK_BUFFER_LEN %22, %24, 0i, 12i, %23, exit(2)
+  %26 = LOAD_DOUBLE R2
+  %27 = NUM_TO_UINT %26
+  BUFFER_WRITEI32 %22, %24, %27, tbuffer
+  %33 = ADD_NUM %23, 4
+  %47 = ADD_INT %24, 4i
+  %49 = LOAD_DOUBLE R3
+  %50 = NUM_TO_UINT %49
+  BUFFER_WRITEI32 %22, %47, %50, tbuffer
+  %56 = ADD_NUM %33, 4
+  %70 = ADD_INT %24, 8i
+  %72 = LOAD_DOUBLE R4
+  %73 = NUM_TO_UINT %72
+  BUFFER_WRITEI32 %22, %70, %73, tbuffer
+  %79 = ADD_NUM %56, 4
+  STORE_DOUBLE R1, %79
+  INTERRUPT 27u
+  RETURN R1, 1i

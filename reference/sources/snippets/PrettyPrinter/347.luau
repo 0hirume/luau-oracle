@@ -1,5 +1,1 @@
-
-        @native
-        local function foo()
-        end
-    
+ class l0 end 

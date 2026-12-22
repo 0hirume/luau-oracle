@@ -1,6 +1,6 @@
 
-        --!strict
-        local A = require(game.A)
-        export local fromB = 2
-        export local fromA = A.fromA
+        --!nocheck
+        local Modules = game:GetService('Gui').Modules
+        local B = require(Modules.B)
+        export local hello = B.hello
     

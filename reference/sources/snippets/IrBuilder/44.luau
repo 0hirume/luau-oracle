@@ -1,10 +1,9 @@
 
 bb_0:
-   STORE_TAG R0, tnumber
-   JUMP bb_1
-; glued to: bb_1
+   STORE_DOUBLE R1, 4
+   JUMP bb_2
+; glued to: bb_2
 
-bb_1:
-   STORE_TAG R1, tnumber
-   RETURN 1u
+bb_2:
+   RETURN 2u
 

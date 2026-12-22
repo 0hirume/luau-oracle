@@ -1,1 +1,1 @@
-type foo = { ["hello" : number }
+local a = { ["b" = 2, ["c"] 3, ["d" 4 }

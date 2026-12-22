@@ -1,5 +1,6 @@
 
-local function foo(t: { y: { z: number } })
-    t.y[1] = t.y.z
-    t.y[2] = 20
+local function foo(a: number, b: number)
+    x = a
+    y = b
+    x = b
 end

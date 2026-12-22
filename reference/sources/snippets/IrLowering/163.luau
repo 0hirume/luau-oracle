@@ -1,4 +1,11 @@
 
-local function foo(v: vec2, x: mat3)
-    return v.X * x
+type Vertex = {pos: vector, normal: vector}
+
+local function foo(a: {[string]: Vertex})
+    local sum = 0
+    for k, v in pairs(a) do
+        local n = v.pos.X
+        sum += n
+    end
+    return sum
 end

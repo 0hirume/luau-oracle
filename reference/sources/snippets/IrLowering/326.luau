@@ -1,25 +1,26 @@
 
-; function test($arg0) line 2
+; function foo($arg0, $arg1) line 4
 bb_0:
-  CHECK_TAG R0, tbuffer, exit(entry)
-  JUMP bb_4
-bb_4:
+  CHECK_TAG R0, tnumber, exit(entry)
+  CHECK_TAG R1, tnumber, exit(entry)
+  JUMP bb_2
+bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  implicit CHECK_SAFE_ENV exit(0)
-  %15 = LOAD_POINTER R0
-  CHECK_BUFFER_LEN %15, 10i, 0i, 5i, undef, bb_exit_17
-   ; exit sync: R4, R3, {}
-  BUFFER_WRITEI8 %15, 10i, 32i, tbuffer
-  JUMP bb_bytecode_3
-bb_bytecode_3:
-  JUMP bb_8
-bb_8:
-  BUFFER_WRITEI8 %15, 14i, 4i, tbuffer
-  BUFFER_WRITEI8 %15, 13i, 3i, tbuffer
-  BUFFER_WRITEI8 %15, 12i, 2i, tbuffer
-  BUFFER_WRITEI8 %15, 11i, 1i, tbuffer
-  STORE_DOUBLE R1, 10
-  STORE_TAG R1, tnumber
-  INTERRUPT 86u
-  RETURN R1, 1i
+  %10 = LOAD_DOUBLE R0
+  %11 = LOAD_DOUBLE R1
+  %12 = SUB_NUM %10, %11
+  STORE_DOUBLE R2, %12
+  STORE_TAG R2, tnumber
+  %15 = LOAD_TVALUE R2, 0i, tnumber
+  SET_UPVALUE U0, %15, tnumber
+  %25 = MUL_NUM %12, %10
+  %36 = MUL_NUM %12, %11
+  %45 = ADD_NUM %25, %36
+  STORE_DOUBLE R2, %45
+  %48 = LOAD_TVALUE R2, 0i, tnumber
+  SET_UPVALUE U0, %48, tnumber
+  %58 = ADD_NUM %45, %10
+  STORE_DOUBLE R2, %58
+  INTERRUPT 10u
+  RETURN R2, 1i

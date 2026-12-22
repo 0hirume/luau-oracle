@@ -4,7 +4,7 @@ class Point
 end
 
 local function f(t: { x: Point })
-    if class.isinstance(t.x, Point) then
+    if class.isa(t.x, Point) then
         local s = t.x
     end
 end

@@ -5,17 +5,20 @@ bb_0:
    CHECK_SLOT_MATCH %1, K1, bb_fallback_1
    %3 = LOAD_TVALUE %1, 0i
    STORE_TVALUE R3, %3
-   CHECK_GC
-   %6 = GET_SLOT_NODE_ADDR %0, 8u, K1
+   %5 = LOAD_POINTER R2
+   %6 = GET_SLOT_NODE_ADDR %5, 6u, K1
    CHECK_SLOT_MATCH %6, K1, bb_fallback_1
-   %8 = LOAD_TVALUE %6, 0i
-   STORE_TVALUE R4, %8
-   %10 = LOAD_DOUBLE R3
-   %11 = LOAD_DOUBLE R4
-   %12 = ADD_NUM %10, %11
-   STORE_DOUBLE R2, %12
-   RETURN R2, 1u
+   CHECK_READONLY %5, bb_fallback_1
+   STORE_TAG R4, tnil
+   %10 = LOAD_TVALUE R4, 0i, tnil
+   STORE_TVALUE %6, %10, 0i
+   CHECK_NODE_VALUE %1, bb_fallback_1
+   %14 = LOAD_TVALUE %1, 0i
+   STORE_TVALUE R3, %14
+   CHECK_NODE_VALUE %6, bb_fallback_1
+   STORE_SPLIT_TVALUE %6, tnumber, 1, 0i
+   RETURN R3, 2u
 
 bb_fallback_1:
-   RETURN R0, 1u
+   RETURN R1, 2u
 

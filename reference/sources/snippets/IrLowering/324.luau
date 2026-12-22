@@ -1,22 +1,26 @@
 
-; function test($arg0) line 2
+; function foo($arg0, $arg1) line 4
 bb_0:
-  CHECK_TAG R0, tbuffer, exit(entry)
+  CHECK_TAG R0, tnumber, exit(entry)
+  CHECK_TAG R1, tnumber, exit(entry)
   JUMP bb_2
 bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  implicit CHECK_SAFE_ENV exit(0)
-  %7 = LOAD_POINTER R0
-  CHECK_BUFFER_LEN %7, 0i, 0i, 8i, undef, exit(2)
-  %10 = BUFFER_READF32 %7, 0i, tbuffer
-  %11 = FLOAT_TO_NUM %10
-  %32 = MUL_NUM %11, %11
-  %41 = BUFFER_READF32 %7, 4i, tbuffer
-  %42 = FLOAT_TO_NUM %41
-  %63 = MUL_NUM %42, %42
-  %72 = ADD_NUM %32, %63
-  STORE_DOUBLE R1, %72
-  STORE_TAG R1, tnumber
-  INTERRUPT 31u
-  RETURN R1, 1i
+  %6 = GET_UPVALUE U0
+  STORE_TVALUE R4, %6
+  CHECK_TAG R4, tnumber, exit(1)
+  %12 = LOAD_DOUBLE R4
+  %14 = MUL_NUM %12, R0
+  %25 = MUL_NUM %12, R1
+  %34 = ADD_NUM %14, %25
+  STORE_DOUBLE R2, %34
+  STORE_TAG R2, tnumber
+  INTERRUPT 5u
+  RETURN R2, 1i
+; function setm($arg0) line 8
+bb_bytecode_0:
+  %0 = LOAD_TVALUE R0
+  SET_UPVALUE U0, %0, undef
+  INTERRUPT 1u
+  RETURN R0, 0i

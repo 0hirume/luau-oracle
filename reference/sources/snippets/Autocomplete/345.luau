@@ -1,4 +1,6 @@
 
-        local t = {}
-        local r = if local x = t then tostring(@1) else nil
+        local t = {foo = 1, bar = 2}
+        if local x = t then
+            x.@1
+        end
     

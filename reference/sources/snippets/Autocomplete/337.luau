@@ -1,9 +1,9 @@
 
-        type Test = {name: string, age: number}
-        local function getTester(): Test? return nil end
-        local function sample()
-            if local myTest = getTester() then
-                print(myTest.@1)
-            end
+        local function ToggleButton<T>(Table: T, Key: keyof<T>)
+            -- don't need to do anything here.
         end
+
+        local tbl: { Changed: bool, RemoveTag: bool } = nil :: any
+
+        ToggleButton(tbl, "@1")
     

@@ -1,6 +1,1 @@
-
-        local t={
-            eggs='Tasty',
-            avocado='more like awesomecavo amirite'
-        }
-    
+ type Foo<X = string, Z...   = ...any> = string 

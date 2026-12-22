@@ -1,4 +1,6 @@
 
-        local b = require(game.B)
-        export local a_val = 1
+        --!strict
+        local c = require(game.C)
+        local x: c.shape = { a = "hello" }
+        export local val = x
     

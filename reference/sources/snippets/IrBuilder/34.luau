@@ -1,16 +1,13 @@
 
 bb_0:
-   STORE_TAG R0, tnumber
-   STORE_INT R1, 10i
-   STORE_DOUBLE R2, 0.5
-   STORE_DOUBLE R3, 2
-   CONCAT R0, 3u
-   %5 = LOAD_TAG R0
-   STORE_TAG R4, %5
-   %7 = LOAD_INT R1
-   STORE_INT R5, %7
-   %9 = LOAD_DOUBLE R2
-   STORE_DOUBLE R6, %9
-   STORE_DOUBLE R7, 2
+   %0 = NEW_TABLE 16u, 32u
+   STORE_POINTER R0, %0
+   SET_TABLE R1, R0, 13u
+   CHECK_NO_METATABLE %0, bb_fallback_1
+   CHECK_READONLY %0, bb_fallback_1
+   CHECK_ARRAY_SIZE %0, 14i, bb_fallback_1
    RETURN 0u
+
+bb_fallback_1:
+   RETURN 1u
 

@@ -1,6 +1,7 @@
 
-local function foo(a: number, b: number)
-    x = a
-    y = b
-    x = b
+local function test(t: { x: number, y: number })
+    t.x = 14
+    t.y = 28
+
+    t.x = t.x - t.y
 end

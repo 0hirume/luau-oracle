@@ -1,8 +1,5 @@
 
-local m
-
-local function foo(a: number, b: number)
-    m = a - b
-    m = m * a + m * b
-    return m + a
-end
+local _ = ...
+bit32.replace(_ + _ + _ + _,_,_,_);
+bit32.replace(0,bit32.replace(_,_,_,_),28257,_);
+(0)(28257,bit32.replace(_,bit32.replace((_),_ + _,(_),_,_),_,_ + _),_);

@@ -1,5 +1,6 @@
 
-_[_](_)
-local _ = 538976256,_()()
-do end
-_ = 28672,false,_ ~= _ - _ - _ / _ >= _ - _ - _ / _ - _ - _ - "" - _ - _ - _,not _ - "",not _ - _ - _,_
+local function f(...)
+    if buffer.readf64(_, bit32.bxor(0,_,0), function() _ += _ end) then
+    elseif ... then
+    end
+end

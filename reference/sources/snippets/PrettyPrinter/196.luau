@@ -1,7 +1,7 @@
 
-    return
-        if a then "was a" else
-        if b then "was b" else
-        if c then "was c" else
-        "was nothing!"
+        local common: {foo:string} = {foo = 'foo'}
+
+        local t = {}
+        t.x = common
+        t.y = common
     

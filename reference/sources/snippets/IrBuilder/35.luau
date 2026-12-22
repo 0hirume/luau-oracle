@@ -1,15 +1,16 @@
 
 bb_0:
-   STORE_DOUBLE R0, 0.5
-   %1 = LOAD_POINTER R0
-   CHECK_NO_METATABLE %1, bb_fallback_1
-   CHECK_READONLY %1, bb_fallback_1
-   %4 = INVOKE_FASTCALL 61u, R1, R2, R3, undef, 3i, 1i
-   CHECK_NO_METATABLE %1, bb_fallback_1
-   CHECK_READONLY %1, bb_fallback_1
-   STORE_DOUBLE R1, 0.5
+   STORE_TAG R0, tnumber
+   STORE_INT R1, 10i
+   STORE_DOUBLE R2, 0.5
+   STORE_DOUBLE R3, 2
+   CONCAT R0, 3u
+   %5 = LOAD_TAG R0
+   STORE_TAG R4, %5
+   %7 = LOAD_INT R1
+   STORE_INT R5, %7
+   %9 = LOAD_DOUBLE R2
+   STORE_DOUBLE R6, %9
+   STORE_DOUBLE R7, 2
    RETURN 0u
-
-bb_fallback_1:
-   RETURN 1u
 

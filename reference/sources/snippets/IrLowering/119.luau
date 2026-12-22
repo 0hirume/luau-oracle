@@ -1,7 +1,6 @@
 
-local function test(t: { x: number, y: number })
-    t.x = 14
-    t.y = 28
-
-    t.x = t.x - t.y
+local function test(t: { x: number, y: number }, a: string)
+    t.x = 2
+    t[1] = nil
+    return t.x * 2
 end

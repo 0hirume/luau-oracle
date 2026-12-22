@@ -1,4 +1,11 @@
+--!strict
+class Counter
+    public value: number
+    private _count: number
+    private _label: string
 
-type function test(t: type)
-    return typ@1
+    function inspect(self, other: Counter)
+
+
+    end
 end

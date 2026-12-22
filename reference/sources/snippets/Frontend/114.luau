@@ -1,4 +1,5 @@
 
+        --!nocheck
         local a = require(game.A)
-        export local other = "hi"
+        export local b_val = 42
     

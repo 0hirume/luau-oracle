@@ -1,11 +1,31 @@
+--!strict
+open class Base
+    public baseValue: number
 
-class Point
-    public x
-    public y
+    function baseMethod(self): number
+        return self.baseValue
+    end
 end
 
-local function f(v: Point | string)
-    if class.isinstance(v, Point) then
+open class Middle extends Base
+    public middleValue: string
+
+    function middleMethod(self): string
+        return self.middleValue
+    end
+end
+
+class Derived extends Middle
+    public derivedValue: boolean
+
+    function derivedMethod(self)
 
     end
+end
+
+local function inspect(base: Base, middle: Middle, derived: Derived)
+
+
+
+
 end

@@ -1,8 +1,17 @@
 
-        local foo = {
-            Element1 = "Value1",
-            Element2 = "Value2",
-        }
-        local function bar<T>(key: keyof<typeof(foo)>&T) end
-        bar("@1")
+        open class Base
+            public baseValue: number
+            private _baseValue: number
+
+            function inspect(self)
+                local class Derived extends Base
+                    public derivedValue: string
+                end
+
+                local function peek(derived: Derived)
+                    local a = self.@1;
+                    local b = derived.@2;
+                end
+            end
+        end
     

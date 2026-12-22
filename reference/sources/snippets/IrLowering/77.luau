@@ -1,5 +1,4 @@
 
-local function foo(vectors: {vector}, i)
-    local t = i / 100
-    return vectors[i] * (1 - t)
+local function foo(a: vector, b: vector)
+    return vector.normalize(a) * (vector.magnitude(b) + vector.dot(a, b))
 end

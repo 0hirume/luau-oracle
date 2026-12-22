@@ -1,1 +1,1 @@
- local x, y = 1,    2 
+ local x 

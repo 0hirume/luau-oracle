@@ -1,1 +1,1 @@
- local a = 0b0101 
+ foo.bar.baz:quux() 

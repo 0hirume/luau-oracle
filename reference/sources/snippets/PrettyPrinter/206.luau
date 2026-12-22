@@ -1,1 +1,1 @@
- local _: Type<number,  string  > 
+ local _: Foo.Type 

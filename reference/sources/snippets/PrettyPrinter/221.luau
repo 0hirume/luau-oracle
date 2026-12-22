@@ -1,1 +1,1 @@
- type _ = Packed<  T...> 
+ for i:    number = 1, 10 do end 

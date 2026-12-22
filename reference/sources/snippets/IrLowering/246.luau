@@ -8,17 +8,21 @@ bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
   implicit CHECK_SAFE_ENV exit(0)
-  %11 = LOAD_DOUBLE R1
-  %13 = NUM_TO_INT %11
-  %23 = LOAD_POINTER R0
-  CHECK_BUFFER_LEN %23, %13, 0i, 8i, %11, bb_exit_6
-   ; exit sync: R2, {%11, %13}
-  %27 = BUFFER_READI32 %23, %13, tbuffer
-  %28 = INT_TO_NUM %27
-  %45 = ADD_INT %13, 4i
-  %47 = BUFFER_READI32 %23, %45, tbuffer
-  %48 = INT_TO_NUM %47
-  %58 = ADD_NUM %28, %48
-  STORE_SPLIT_TVALUE R2, tnumber, %58
-  INTERRUPT 22u
+  %13 = LOAD_POINTER R0
+  %14 = LOAD_DOUBLE R1
+  %15 = NUM_TO_INT %14
+  CHECK_BUFFER_LEN %13, %15, -4i, 8i, %14, exit(2)
+  %17 = BUFFER_READI32 %13, %15, tbuffer
+  %18 = INT_TO_NUM %17
+  %37 = ADD_INT %15, -4i
+  %39 = BUFFER_READI32 %13, %37, tbuffer
+  %40 = INT_TO_NUM %39
+  %50 = ADD_NUM %18, %40
+  %68 = ADD_INT %15, 4i
+  %70 = BUFFER_READI32 %13, %68, tbuffer
+  %71 = INT_TO_NUM %70
+  %81 = ADD_NUM %50, %71
+  STORE_DOUBLE R2, %81
+  STORE_TAG R2, tnumber
+  INTERRUPT 23u
   RETURN R2, 1i

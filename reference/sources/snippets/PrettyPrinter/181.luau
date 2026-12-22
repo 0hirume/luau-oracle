@@ -1,4 +1,5 @@
 
-        while true do
-        end;
+local test = (
+    x
+)
     

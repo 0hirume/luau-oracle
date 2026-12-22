@@ -1,5 +1,1 @@
-
-        @native
-        function foo()
-        end
-    
+ local x: nil? 

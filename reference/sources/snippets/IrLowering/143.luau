@@ -1,8 +1,5 @@
 
-type Vertex = {pos: vector, normal: vector}
-
-local function foo(arr: {Vertex}, i)
-    local v = arr[i]
-
-    return v.pos.Y
+local function getsum(x, y)
+    x = vector(1, y, 3)
+    return x.Y + x.Z
 end

@@ -1,23 +1,14 @@
 
-; function live($arg0) line 5
-bb_bytecode_0:
-  STORE_DOUBLE R1, 1
-  STORE_TAG R1, tnumber
-  INTERRUPT 1u
-  RETURN R1, 1i
-; function _hidden($arg0) line 8
-bb_bytecode_0:
-  STORE_DOUBLE R1, 2
-  STORE_TAG R1, tnumber
-  INTERRUPT 1u
-  RETURN R1, 1i
-; function foo() line 2
-bb_bytecode_0:
-  FALLBACK_NEWCLASS 0u, R0, undef
-  FALLBACK_DUPCLOSURE 2u, R1, K2 ()
-  FALLBACK_NEWCLASSMEMBER 3u, R0, R1
-  FALLBACK_DUPCLOSURE 5u, R1, K4 ()
-  FALLBACK_NEWCLASSMEMBER 6u, R0, R1
-  FALLBACK_NEWCLASS 8u, R1, R0
-  INTERRUPT 10u
-  RETURN R1, 1i
+; function foo($arg0) line 2
+; R0: vec2? [argument]
+bb_0:
+  %0 = LOAD_TAG R0
+  JUMP_EQ_TAG %0, tnil, bb_2, bb_3
+bb_3:
+  CHECK_TAG %0, tuserdata, exit(entry)
+  JUMP bb_2
+bb_2:
+  JUMP bb_bytecode_1
+bb_bytecode_1:
+  INTERRUPT 0u
+  RETURN R0, 1i

@@ -1,1 +1,1 @@
- local x 
+ try try catch a then end catch b then end 

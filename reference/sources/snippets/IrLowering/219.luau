@@ -1,7 +1,4 @@
 
-local function foo(a, b)
-    local x = type(b)
-    local y = (not a) ~= b
-    local z = type(b)
-    return x, y, z
+local function foo(a: number): vector
+    return vector.create(a, a * 2.0)
 end

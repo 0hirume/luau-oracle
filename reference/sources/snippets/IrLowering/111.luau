@@ -1,7 +1,6 @@
 
-local function test(t: { x: number, y: number }, a: number)
-    t.x += a
-    t.y += a * a
-
-    t.x = t.x - t.y
+local function test(t: { x: number, y: number }, a: number, i: number)
+    t[i] = 2
+    t[2] = 4
+    return t[i] * 2
 end

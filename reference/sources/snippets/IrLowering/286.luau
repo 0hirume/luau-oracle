@@ -1,9 +1,9 @@
 
 local _
-while true ~= _ do
-    _ = nil
-end
-_ = _,{},16711935 ~= _,{["" ~= _]=16711935,},_ ~= _
-while {} ~= _ do
-    _ = nil
+
+for l0={[1]=(_),},_ do
+    _ += _
+    for l0={[1]=(_),},_ do
+        break
+    end
 end

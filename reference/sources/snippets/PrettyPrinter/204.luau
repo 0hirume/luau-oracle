@@ -1,1 +1,4 @@
- local _: Type<  number> 
+
+export type Type = { a: number }
+return {}
+    

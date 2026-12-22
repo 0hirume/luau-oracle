@@ -1,8 +1,6 @@
-
-type Test = {name: string, age: number}
-local function getTester(): Test? return nil end
-local function sample()
-    while local myTest = getTester() do
-
-    end
+--!strict
+type function test(ty: type)
+    return types.unionof(types.singleton("test"), types.singleton("test2"))
 end
+
+local a: test<number> =

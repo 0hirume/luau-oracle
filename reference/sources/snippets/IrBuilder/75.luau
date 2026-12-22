@@ -9,18 +9,18 @@ bb_fallback_1:
    JUMP bb_2
 
 bb_2:
-   %5 = LOAD_TAG R2
-   CHECK_TAG %5, tnumber, bb_fallback_3
+   CALL R0, 1i, 1i
    JUMP bb_4
+; glued to: bb_4
 
 bb_fallback_3:
    DO_LEN R0, R2
-   JUMP bb_4
+   JUMP bb_5
 
 bb_4:
-   CALL R0, 1i, 1i
+   %7 = LOAD_TAG R2
+   CHECK_TAG %7, tnumber, bb_fallback_3
    JUMP bb_5
-; glued to: bb_5
 
 bb_5:
    JUMP bb_6

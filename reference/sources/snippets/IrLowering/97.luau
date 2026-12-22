@@ -1,4 +1,8 @@
 
-local function foo(n: number, t: {number}, u: {number})
-    return t[n] * t[n] + u[n] * u[n]
+function eq(a: string, b: string?, c: {string}?, d: number?, e: {x: number}, f: number?)
+  if b then
+    return a
+  else
+    return c
+  end
 end

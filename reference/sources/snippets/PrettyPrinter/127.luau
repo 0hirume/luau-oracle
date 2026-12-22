@@ -1,1 +1,1 @@
- type Foo<X = string, Z...   = ...any> = string 
+ type Foo<X, Y  , Z...> = string 

@@ -1,5 +1,6 @@
 
-        local t = {foo = 1, bar = 2}
-        if const x = t.@1 then
+        local t = {}
+        if local x = t then
+            @1
         end
     

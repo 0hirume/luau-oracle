@@ -2,66 +2,31 @@
 ; function test($arg0, $arg1) line 2
 bb_0:
   CHECK_TAG R0, ttable, exit(entry)
-  CHECK_TAG R1, tvector, exit(entry)
+  CHECK_TAG R1, tstring, exit(entry)
   JUMP bb_2
 bb_2:
   JUMP bb_bytecode_1
 bb_bytecode_1:
-  %8 = LOAD_POINTER R0
-  %9 = GET_SLOT_NODE_ADDR %8, 0u, K0 ('w')
-  CHECK_SLOT_MATCH %9, K0 ('w'), bb_fallback_3
-  %11 = LOAD_TVALUE %9, 0i
-  STORE_TVALUE R3, %11
-  JUMP bb_linear_34
-bb_linear_34:
-  %250 = GET_SLOT_NODE_ADDR %8, 2u, K1 ('h')
-  CHECK_SLOT_MATCH %250, K1 ('h'), bb_fallback_5
-  %252 = LOAD_TVALUE %250, 0i
-  STORE_TVALUE R4, %252
-  CHECK_SAFE_ENV exit(4)
-  CHECK_TAG R3, tnumber, exit(6)
-  CHECK_TAG R4, tnumber, exit(6)
-  %260 = LOAD_DOUBLE R3
-  %261 = LOAD_DOUBLE R4
-  %262 = NUM_TO_FLOAT %260
-  %263 = NUM_TO_FLOAT %261
-  STORE_VECTOR R2, %262, %263, 0
-  STORE_TAG R2, tvector
-  %267 = LOAD_TVALUE R1, 0i, tvector
-  %268 = LOAD_TVALUE R2, 0i, tvector
-  %269 = MUL_VEC %267, %268
-  %272 = LOAD_TVALUE K5 (0.5, 0.5, 0), 0i, tvector
-  %274 = SUB_VEC %269, %272
-  %277 = FLOOR_VEC %274
-  %281 = CEIL_VEC %274
-  %285 = SUB_VEC %274, %277
-  %286 = TAG_VECTOR %285
-  STORE_TVALUE R4, %286
-  %288 = EXTRACT_VEC %277, 0i
-  %289 = FLOAT_TO_NUM %288
-  STORE_TVALUE R7, %11
-  %302 = MOD_NUM %289, %260
-  STORE_DOUBLE R5, %302
-  STORE_TAG R5, tnumber
-  %306 = EXTRACT_VEC %281, 0i
-  %307 = FLOAT_TO_NUM %306
-  STORE_DOUBLE R7, %307
-  STORE_TVALUE R8, %11
-  %320 = MOD_NUM %307, %260
-  STORE_SPLIT_TVALUE R6, tnumber, %320
-  %324 = EXTRACT_VEC %277, 1i
-  %325 = FLOAT_TO_NUM %324
-  %338 = MOD_NUM %325, %261
-  STORE_DOUBLE R8, %338
-  STORE_TVALUE R9, %11
-  %354 = MUL_NUM %338, %260
-  STORE_DOUBLE R7, %354
-  %358 = EXTRACT_VEC %281, 1i
-  %359 = FLOAT_TO_NUM %358
-  STORE_DOUBLE R9, %359
-  %372 = MOD_NUM %359, %261
-  STORE_DOUBLE R8, %372
-  %388 = MUL_NUM %372, %260
-  STORE_SPLIT_TVALUE R8, tnumber, %388
-  INTERRUPT 50u
-  RETURN R4, 5i
+  STORE_DOUBLE R2, 2
+  STORE_TAG R2, tnumber
+  %10 = LOAD_POINTER R0
+  %11 = GET_SLOT_NODE_ADDR %10, 1u, K0 ('x')
+  CHECK_SLOT_MATCH %11, K0 ('x'), bb_fallback_3
+  CHECK_READONLY %10, bb_fallback_3
+  STORE_SPLIT_TVALUE %11, tnumber, 2, 0i
+  JUMP bb_linear_9
+bb_linear_9:
+  STORE_DOUBLE R2, 4
+  SET_SAVEDPC 5u
+  SET_TABLE R2, R0, R1
+  %50 = LOAD_POINTER R0
+  %51 = GET_SLOT_NODE_ADDR %50, 5u, K0 ('x')
+  CHECK_SLOT_MATCH %51, K0 ('x'), bb_fallback_5
+  %53 = LOAD_TVALUE %51, 0i
+  STORE_TVALUE R3, %53
+  CHECK_TAG R3, tnumber, bb_fallback_7
+  %58 = LOAD_DOUBLE R3
+  %59 = ADD_NUM %58, %58
+  STORE_DOUBLE R2, %59
+  INTERRUPT 8u
+  RETURN R2, 1i

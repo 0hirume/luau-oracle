@@ -1,6 +1,12 @@
 
 bb_0:
-   ADJUST_STACK_TO_REG R1, 1i
-   STORE_SPLIT_TVALUE R1, tnumber, 1
-   RETURN R1, 1i
+; in regs: R2
+   %0 = NEW_TABLE 16u, 0u
+   STORE_POINTER R1, %0
+   STORE_TAG R1, ttable
+   DO_LEN R3, R2
+   %4 = LOAD_POINTER R1
+   STORE_POINTER R2, %4
+   STORE_TAG R2, ttable
+   RETURN R2, 2i
 

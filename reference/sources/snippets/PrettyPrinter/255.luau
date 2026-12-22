@@ -1,1 +1,2 @@
- type X = typeof(x) 
+ local _ = `hello \
+        world!` 

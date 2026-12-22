@@ -1,8 +1,4 @@
 
-local function foo(n: number)
-    local s = 0
-    for i = 1,n do
-        s += i
-    end
-    return s
+local function test(b: buffer)
+    return buffer.readf32(b, 0) * buffer.readf32(b, 0) + buffer.readf32(b, 4) * buffer.readf32(b, 4)
 end

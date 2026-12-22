@@ -1,1 +1,1 @@
- call(  ) 
+ return point and math.ceil(point* 100000* 100)/ 100000 .. '%'or '' 

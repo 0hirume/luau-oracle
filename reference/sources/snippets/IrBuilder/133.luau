@@ -1,12 +1,12 @@
 
 bb_0:
-; in regs: R2
-   %0 = NEW_TABLE 16u, 0u
-   STORE_POINTER R1, %0
-   STORE_TAG R1, ttable
-   DO_LEN R3, R2
-   %4 = LOAD_POINTER R1
-   STORE_POINTER R2, %4
-   STORE_TAG R2, ttable
-   RETURN R2, 2i
+; in regs: R0
+   STORE_SPLIT_TVALUE R1, tnumber, 2
+   STORE_SPLIT_TVALUE R2, tboolean, 4i
+   STORE_TAG R3, tnumber
+   STORE_DOUBLE R3, 4
+   STORE_SPLIT_TVALUE R4, tnumber, 2
+   %13 = LOAD_TVALUE R0
+   STORE_TVALUE R5, %13
+   RETURN R1, 5i
 

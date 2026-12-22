@@ -1,1 +1,1 @@
- local t={[5]='five',[6]='six'} 
+ type Foo<X   = string, Z... = ...any> = string 

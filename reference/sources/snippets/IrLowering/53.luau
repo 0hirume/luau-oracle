@@ -1,4 +1,7 @@
 
-local function vecrcp(a: vector)
-    return vector(1, 2, 3) + a
+local function foo(a, b)
+    if type(a) == "number" and type(b) == "number" then
+        return a + b
+    end
+    return nil
 end

@@ -1,4 +1,4 @@
 
-local function foo(a: mat3)
-    return a.Row1 + a.Row1
+local function foo(v: vec2, x: mat3)
+    return v.X * x
 end

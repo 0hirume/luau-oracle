@@ -1,6 +1,11 @@
 
-local _ = math.exp,_(),_
-local _ = math._,_(_(_),_(_ and _),_(_(_),_,_,_()),`{nil}`),_
-for l41=_,_ do
+local _ = 5633,5633
+while "" do
+    _ += bit32.replace(_,function() end,0)
+    for l0=_,{_,} do
+        do
+            _ += bit32.replace(_,nil,0)
+            local _
+        end
+    end
 end
-l0 -= _(0,_(# _,_(_),_(_(_),_(_),_,_()),`{nil}`))

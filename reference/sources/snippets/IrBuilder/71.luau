@@ -1,30 +1,14 @@
 
 bb_0:
-   %0 = LOAD_TAG R2
-   CHECK_TAG %0, tnumber, bb_fallback_1
-   JUMP bb_linear_6
-; glued to: bb_linear_6
+   %0 = LOAD_POINTER R0
+   %1 = GET_SLOT_NODE_ADDR %0, 0u, K1
+   CHECK_SLOT_MATCH %1, K1, bb_fallback_1
+   %3 = LOAD_TVALUE %1, 0i
+   STORE_TVALUE R2, %3
+   STORE_SPLIT_TVALUE R1, ttable, %0
+   STORE_TVALUE R3, %3
+   RETURN R2, 2i
 
 bb_fallback_1:
-   DO_LEN R1, R2
-   JUMP bb_2
-
-bb_2:
-   %5 = LOAD_TAG R2
-   CHECK_TAG %5, tnumber, bb_fallback_3
-   JUMP bb_4
-
-bb_fallback_3:
-   DO_LEN R0, R2
-   JUMP bb_4
-
-bb_4:
-   JUMP bb_5
-; glued to: bb_5
-
-bb_5:
-   RETURN R0, 0i
-
-bb_linear_6:
-   RETURN R0, 0i
+   RETURN R0, 1i
 

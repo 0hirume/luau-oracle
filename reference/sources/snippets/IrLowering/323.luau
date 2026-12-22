@@ -1,4 +1,8 @@
 
-local function test(b: buffer)
-    return buffer.readf32(b, 0) * buffer.readf32(b, 0) + buffer.readf32(b, 4) * buffer.readf32(b, 4)
+local m = 1
+
+local function foo(a: number, b: number)
+    return m * a + m * b
 end
+
+function setm(x) m = x end

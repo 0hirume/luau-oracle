@@ -1,1 +1,1 @@
- function p(o, m, g) return 77 end 
+ local x,    y = 1, 2 

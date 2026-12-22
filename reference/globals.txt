@@ -44,7 +44,7 @@ member buffer.writeu8
 member buffer.writevectorf32x2
 member buffer.writevectorf32x3
 member class.classof
-member class.isinstance
+member class.isa
 member coroutine.close
 member coroutine.create
 member coroutine.finally
