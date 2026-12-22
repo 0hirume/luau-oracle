@@ -3,6 +3,7 @@
 #include "format.hpp"
 
 #include <cstring>
+#include <stdexcept>
 #include <unordered_map>
 
 namespace oracle {
@@ -72,7 +73,13 @@ namespace oracle {
 
             const auto found = kinds.find(node->classIndex);
 
-            return found == kinds.end() ? "AstUnknown" : found->second;
+            if (found == kinds.end()) {
+                throw std::runtime_error(
+                    "unknown AST node class " + std::to_string(node->classIndex) + " at " + range(node->location)
+                );
+            }
+
+            return found->second;
         }
     }
 
